@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Kiedy polowanie?</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f6f5f0;--card:#fff;--tx:#1d2420;--mu:#5d675f;--ac:#2f6b3f;--wa:#b4531a;--bd:#dcdad0;--soft:#e8efe6;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#171b18;--card:#212622;--tx:#e8ebe6;--mu:#9aa59c;--ac:#7fc08f;--wa:#e8925a;--bd:#33392f;--soft:#26302a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.5rem;margin:0 0 4px}h2{font-size:1rem;margin:22px 0 6px;text-transform:capitalize}
+.mu{color:var(--mu);font-size:.9rem}.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin:10px 0}
+input{width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx);font:inherit}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chips button{padding:7px 12px;border:1px solid var(--bd);border-radius:99px;background:var(--card);color:var(--tx);font:inherit;font-size:.9rem;cursor:pointer}
+.chips button.on{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.hunt{padding:10px 12px;border-radius:8px;background:var(--soft);margin:8px 0}.hunt.past{opacity:.7}
+.top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.top b{font-size:1.05rem}
+.l{margin:2px 0;font-size:.95rem}.l span{color:var(--mu)}
+.tag{font-size:.75rem;padding:2px 8px;border-radius:99px;border:1px solid var(--wa);color:var(--wa)}
+a{color:var(--ac)}.warn{border-left:4px solid var(--wa)}
+</style>
+</head>
+<body>
+<main>
+<h1>Kiedy polowanie?</h1>
+<p class="mu">Terminy polowań zbiorowych odczytane z ogłoszeń urzędów gmin. <span id="upd"></span></p>
+<input id="q" placeholder="Szukaj: miejscowość, koło, obwód, leśnictwo…" aria-label="Szukaj">
+<div class="chips" id="chips"></div>
+<div id="list"></div>
+<div class="card warn"><b>Ważne.</b> Dane odczytuje automatycznie model AI z ogłoszeń i skanów, więc mogą zawierać błędy lub braki. Zawsze sprawdź oryginalne ogłoszenie (link przy każdym polowaniu). Brak polowania na liście nie oznacza, że go nie będzie. Właściciel gruntu może zgłosić sprzeciw wobec polowania do Wójta, najpóźniej 3 dni przed jego początkiem.</div>
+</main>
+<script>
+var RANGES=[["up","Nadchodzące"],["7","Najbliższe 7 dni"],["30","Najbliższe 30 dni"],["past","Minione"]],range="up",all=[];
+function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+function norm(s){return String(s||"").toLowerCase().replace(/ł/g,"l").normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function plus(n){var d=new Date();d.setDate(d.getDate()+n);return iso(d)}
+function longDate(s){var d=new Date(s+"T12:00:00");return isNaN(d)?s:d.toLocaleDateString("pl-PL",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}
+function merge(data){
+  var m={};
+  Object.keys(data.gminy).forEach(function(k){var g=data.gminy[k];
+    (g.hunts||[]).forEach(function(h){
+      if(!h.data)return;
+      var ob=String(h.obwod||"").match(/\d+/);var key=[h.data,ob?ob[0]:norm(h.kolo)].join("|");
+      var e=m[key]||(m[key]=Object.assign({},h,{src:[],gm:[]}));
+      if(!e.src.some(function(s){return s.u===h.zrodlo})){e.src.push({u:h.zrodlo,g:g.name})}
+      if(e.gm.indexOf(g.name)<0)e.gm.push(g.name);
+      ["godziny","miejsce","uwaga"].forEach(function(f){if(!e[f]&&h[f])e[f]=h[f]});
+    })});
+  return Object.keys(m).map(function(k){return m[k]});
+}
+function line(p,l,v){var d=el("div",null,"l");d.appendChild(el("span",l+": "));d.appendChild(document.createTextNode(v||"brak w ogłoszeniu"));p.appendChild(d)}
+function card(h,past){
+  var d=el("div",null,"hunt"+(past?" past":"")),t=el("div",null,"top");
+  t.appendChild(el("b",h.godziny||"godziny nie podano"));
+  if(h.pewnosc==="niska"||h.pewnosc==="srednia"||h.odczyt==="skan")t.appendChild(el("span",h.pewnosc==="wysoka"||!h.pewnosc?"odczyt ze skanu – sprawdź oryginał":"do sprawdzenia","tag"));
+  d.appendChild(t);
+  line(d,"Miejsce",h.miejsce);line(d,"Koło łowieckie",h.kolo);line(d,"Obwód łowiecki",h.obwod);
+  if(h.uwaga)line(d,"Uwagi",h.uwaga);
+  var s=el("div",null,"l");s.appendChild(el("span","Źródło: "));
+  h.src.forEach(function(x,i){if(i)s.appendChild(document.createTextNode(", "));var a=el("a","ogłoszenie ("+x.g+")");a.href=x.u;a.target="_blank";a.rel="noopener";s.appendChild(a)});
+  d.appendChild(s);return d}
+function render(){
+  var q=norm(document.getElementById("q").value),today=iso(new Date()),out=document.getElementById("list");out.textContent="";
+  var rows=all.filter(function(h){
+    var inr=range==="up"?h.data>=today:range==="past"?h.data<today:(h.data>=today&&h.data<=plus(+range));
+    var txt=norm([h.miejsce,h.kolo,h.obwod,h.uwaga,h.gm.join(" ")].join(" "));
+    return inr&&(!q||txt.indexOf(q)>-1)});
+  rows.sort(function(a,b){return range==="past"?(a.data<b.data?1:-1):(a.data<b.data?-1:1)});
+  if(range==="past")rows=rows.slice(0,60);
+  if(!rows.length){out.appendChild(el("div","Nic nie znaleziono dla tych filtrów.","card mu"));return}
+  var cur="";rows.forEach(function(h){if(h.data!==cur){cur=h.data;out.appendChild(el("h2",longDate(cur)))}out.appendChild(card(h,h.data<today))})}
+function chips(){
+  var c=document.getElementById("chips");c.textContent="";
+  RANGES.forEach(function(r){var b=el("button",r[1],range===r[0]?"on":"");b.onclick=function(){range=r[0];chips();render()};c.appendChild(b)})}
+document.getElementById("q").oninput=render;chips();
+fetch("data/hunts.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
+  all=merge(d);document.getElementById("upd").textContent="Dane z "+new Date(d.generated).toLocaleDateString("pl-PL")+" · miejscowości: "+Object.keys(d.gminy).map(function(k){return d.gminy[k].name}).join(", ")+".";render()
+}).catch(function(){document.getElementById("list").appendChild(el("div","Nie udało się wczytać danych (data/hunts.json).","card"))});
+</script>
+</body>
+</html>

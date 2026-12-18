@@ -1,0 +1,4 @@
+[
+  {"id": "ceglow", "name": "Cegłów", "start": ["https://ceglow.pl/kola-lowieckie.html", "https://ceglow.pl/aktualnosci/"]},
+  {"id": "minsk-mazowiecki", "name": "Mińsk Mazowiecki (gmina)", "start": ["https://www.minskmazowiecki.pl/"]}
+]
