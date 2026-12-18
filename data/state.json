@@ -1,0 +1,1922 @@
+{
+ "ceglow": {
+  "https://ceglow.pl/files/image/Ko%C5%82a_%C5%82owieckie/Grafik_polowa%C5%84_K%C5%81_Mi%C5%84sko_Mazowieckie_2024_25.pdf": {
+   "sha": "c31cc29407a5db673884190c63b7edf1c656f5e3884ea7875a80a671019d4694",
+   "title": "Grafik polowań zbiorowych 2026_2027..pdf",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Mińsko Mazowieckie Koło Łowieckie",
+    "obwod": null,
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-11-10",
+      "godziny": "8:00-16:00",
+      "miejsce": "Dom Koła, Groszki",
+      "kolo": "Mińsko Mazowieckie Koło Łowieckie",
+      "obwod": "368",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: Tereny pow. siedleckiego i mińskiego. Zwierzyna do pozyskania: dzik, lis, jeleń. Prowadzący: Artur Trzaskoma."
+     },
+     {
+      "data": "2024-11-24",
+      "godziny": "8:00-16:00",
+      "miejsce": "Zadaszenie Pełczanka",
+      "kolo": "Mińsko Mazowieckie Koło Łowieckie",
+      "obwod": "368",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: Tereny pow. siedleckiego i mińskiego. Zwierzyna do pozyskania: dzik, lis, jeleń. Prowadzący: Sylwester Bziuk."
+     },
+     {
+      "data": "2024-12-01",
+      "godziny": "8:00-16:00",
+      "miejsce": "Dom Koła, Groszki",
+      "kolo": "Mińsko Mazowieckie Koło Łowieckie",
+      "obwod": "368",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: Tereny pow. siedleckiego i mińskiego. Zwierzyna do pozyskania: dzik, lis, jeleń. Prowadzący: Konrad Rek."
+     },
+     {
+      "data": "2024-12-15",
+      "godziny": "8:00-16:00",
+      "miejsce": "Dom Koła, Groszki",
+      "kolo": "Mińsko Mazowieckie Koło Łowieckie",
+      "obwod": "368",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: Tereny pow. siedleckiego i mińskiego. Zwierzyna do pozyskania: dzik, lis, jeleń. Prowadzący: Piotr Obłoza."
+     },
+     {
+      "data": "2025-01-05",
+      "godziny": "8:00-16:00",
+      "miejsce": "Miejsce zamieszkania Kol. Krzysztofa Żydkiewicza - Łukówiec",
+      "kolo": "Mińsko Mazowieckie Koło Łowieckie",
+      "obwod": "405",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: Tereny pow. siedleckiego i mińskiego. Zwierzyna do pozyskania: dzik, lis, jeleń. Prowadzący: Krzysztof Żydkiewicz."
+     },
+     {
+      "data": "2025-01-19",
+      "godziny": "8:00-16:00",
+      "miejsce": "Dom Koła, Groszki",
+      "kolo": "Mińsko Mazowieckie Koło Łowieckie",
+      "obwod": "368",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: Tereny pow. siedleckiego i mińskiego. Zwierzyna do pozyskania: dzik, lis, jeleń. Prowadzący: Maciej Gujski."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://ceglow.pl/files/image/Ko%C5%82a_%C5%82owieckie/plan_polowa%C5%84_-_K%C5%81_WATAHA.pdf": {
+   "sha": "f99718f8a5375bb6229a8291bb703b2ee52ec0f783fadd664b47aeb5be08fddb",
+   "title": "plan_polowań_-_KŁ_WATAHA",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowań",
+    "kolo": "Koło Łowieckie Służb Mundurowych Wataha w Siennicy",
+    "obwod": "377",
+    "sezon": null,
+    "polowania": [
+     {
+      "data": "2025-11-15",
+      "godziny": "7:00 – 13:00",
+      "miejsce": "kompleks leśny położony pomiędzy miejscowościami Mienia – Pełczanka – Jędrzejów – Ignaców – Tyborów",
+      "kolo": "Koło Łowieckie Służb Mundurowych Wataha w Siennicy",
+      "obwod": "377 (woj. mazowieckie)",
+      "pewnosc": "wysoka",
+      "uwaga": "Zawiadomienie o planowanym polowaniu zbiorowym na podstawie art. 42ab ustawy Prawo łowieckie, wysłane e-mailem 2025-10-30 (wpływ do Urzędu Miasta i Gminy Cegłów 30.10.2025). Nazwa koła wynika z podpisu (Sekretarz Koła Łowieckiego Służb Mundurowych Wataha w Siennicy); nadawca e-maila to KOŁO WATAHA."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://ceglow.pl/files/image/Ko%C5%82a_%C5%82owieckie/plan_polowan_watha.pdf": {
+   "sha": "f2135870bb6216ed362ce35b6f264aa9f2b8991c11d1a14bbac96b460ef764be",
+   "title": "plan_polowan_KŁ_wataha",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowań",
+    "kolo": "KOŁO WATAHA (Koło Łowieckie Służb Mundurowych Wataha w Siennicy)",
+    "obwod": "377",
+    "sezon": null,
+    "polowania": [
+     {
+      "data": "2025-12-06",
+      "godziny": "7:00 – 13:00",
+      "miejsce": "kompleks leśny położony pomiędzy miejscowościami Mienia – Pełczanka – Jędrzejów – Ignaców – Tyborów",
+      "kolo": "Koło Łowieckie Służb Mundurowych Wataha w Siennicy",
+      "obwod": "obwód łowiecki 377 (woj. mazowieckie)",
+      "pewnosc": "wysoka",
+      "uwaga": "Zawiadomienie o planowanym polowaniu zbiorowym na podstawie art. 42ab ustawy Prawo łowieckie. Sezon łowiecki nie został podany w dokumencie. Dokument wysłano e-mailem 2025-11-19, a wpłynął do Urzędu Miasta i Gminy Cegłów 19.11.2025."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://ceglow.pl/files/image/Ko%C5%82a_%C5%82owieckie/plan_polowa%C5%84_-_K%C5%81_WATAHA_19-10-2026.pdf": {
+   "sha": "cad9e03fb412017837a9f05a673be42ff129ce8d3b2b01d4ef891f48c254e27e",
+   "title": "Plan Polowań_19-10-2026.pdf",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "KŁSM WATAHA w Siennicy",
+    "obwod": "377",
+    "sezon": null,
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "7:00 - 16:00",
+      "miejsce": "kompleks leśny położony pomiędzy miejscowościami Mienia – Pełczanka – Jędrzejów – Ignaców – Tyborów",
+      "kolo": "KŁSM WATAHA w Siennicy",
+      "obwod": "377",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "7:00 - 16:00",
+      "miejsce": "kompleks leśny położony pomiędzy miejscowościami Mienia – Pełczanka – Jędrzejów – Ignaców – Tyborów",
+      "kolo": "KŁSM WATAHA w Siennicy",
+      "obwod": "377",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-16",
+      "godziny": "7:00 - 16:00",
+      "miejsce": "kompleks leśny położony pomiędzy miejscowościami Mienia – Pełczanka – Jędrzejów – Ignaców – Tyborów",
+      "kolo": "KŁSM WATAHA w Siennicy",
+      "obwod": "377",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://ceglow.pl/files/image/Aktualnosci/plan_polowa%C5%84-__K%C5%81_Batalion.pdf": {
+   "sha": "06e34b51f5fc6ca5b44dbd93d7bf2df9ec3deac2f3f297c75eea2642268837e5",
+   "title": "plan_polowań-__KŁ_Batalion",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Batalion”",
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-10-19",
+      "godziny": "8:00-16:00",
+      "miejsce": "Altanka koła w Kamionce",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "402",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: cały obwód. Zwierzyna: dziki, kaczki, bażanty, drapieżniki. Prowadzący: Dąbrowski Dariusz, Małecki Adam. Tytuł dokumentu podaje sezon 2024/2025, ale treść pisma mówi o sezonie 2025/2026, a wszystkie daty przypadają na lata 2025-2026."
+     },
+     {
+      "data": "2025-10-25",
+      "godziny": "8:00-16:00",
+      "miejsce": "Małe Jeziorko",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: cały obwód. Zwierzyna: płowa, dziki, drapieżniki. Prowadzący: Baszczuk Zbigniew."
+     },
+     {
+      "data": "2025-11-08",
+      "godziny": "8:00-16:00",
+      "miejsce": "Małe Jeziorko",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: cały obwód (Hubertowskie). Zwierzyna: płowa, dziki, drapieżniki. Prowadzący: Baszczuk Zbigniew."
+     },
+     {
+      "data": "2025-11-15",
+      "godziny": "08:00-16:00",
+      "miejsce": "Działka Koła w Natolinie",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "199",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: cały obwód. Zwierzyna: płowa, dziki, drapieżniki. Prowadzący: Kierył Szymon."
+     },
+     {
+      "data": "2025-11-23",
+      "godziny": "8:00-16:00",
+      "miejsce": "Altanka koła w Kamionce",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "402",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: cały obwód. Zwierzyna: dziki, kaczki, bażanty, drapieżniki. Prowadzący: Dąbrowski Dariusz, Małecki Adam."
+     },
+     {
+      "data": "2025-12-06",
+      "godziny": "8:00-16:00",
+      "miejsce": "Małe Jeziorko",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "W jednej komórce tabeli podano dwie daty (06.12.2025 i 07.12.2025). Łowisko: cały obwód. Zwierzyna: płowa, dziki, drapieżniki. Prowadzący: Lamtschek Krzysztof."
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "8:00-16:00",
+      "miejsce": "Małe Jeziorko",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "W jednej komórce tabeli podano dwie daty (06.12.2025 i 07.12.2025). Łowisko: cały obwód. Zwierzyna: płowa, dziki, drapieżniki. Prowadzący: Lamtschek Krzysztof."
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "8:00-16:00",
+      "miejsce": "Altanka koła w Kamionce",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "402",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: cały obwód. Zwierzyna: dziki, kaczki, bażanty, zające, drapieżniki. Prowadzący: Sadowski Marek."
+     },
+     {
+      "data": "2025-12-13",
+      "godziny": "08:00-16:00",
+      "miejsce": "Działka Koła w Natolinie",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "199",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: cały obwód (Polowanie Wigilijne). Zwierzyna: płowa, dziki, drapieżniki. Prowadzący: Kierył Szymon."
+     },
+     {
+      "data": "2025-12-27",
+      "godziny": "8:00-16:00",
+      "miejsce": "Małe Jeziorko",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: cały obwód. Zwierzyna: płowa, dziki, drapieżniki, zające. Prowadzący: Lamtschek Krzysztof."
+     },
+     {
+      "data": "2026-01-10",
+      "godziny": "8:00-16:00",
+      "miejsce": "Małe Jeziorko",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "W jednej komórce tabeli podano dwie daty (10.01.2026 i 11.01.2026). Łowisko: cały obwód. Zwierzyna: płowa, dziki, drapieżniki. Prowadzący: Baszczuk Zbigniew."
+     },
+     {
+      "data": "2026-01-11",
+      "godziny": "8:00-16:00",
+      "miejsce": "Małe Jeziorko",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "W jednej komórce tabeli podano dwie daty (10.01.2026 i 11.01.2026). Łowisko: cały obwód. Zwierzyna: płowa, dziki, drapieżniki. Prowadzący: Baszczuk Zbigniew."
+     },
+     {
+      "data": "2026-01-10",
+      "godziny": "08:00-16:00",
+      "miejsce": "Działka Koła w Natolinie",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "199",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowisko: cały obwód. Zwierzyna: płowa, dziki, drapieżniki (rezerwowe). Prowadzący: Ruciński Artur."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://ceglow.pl/files/image/Ko%C5%82a_%C5%82owieckie/plan_polowa%C5%84-__K%C5%81_Batalion_2026-27.pdf": {
+   "sha": "47ec4215f9e9a88bfbbd1734b74c3839c31b82a9764f3c45b5e784c4076ae0ca",
+   "title": "plan polowań- KŁ Batalion 2026-27.pdf",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowań",
+    "kolo": "Koło Łowieckie „Batalion”",
+    "obwod": null,
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-10-24",
+      "godziny": "8:00–16:00",
+      "miejsce": "Działka w sektorze 18",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód; zwierzyna: płowa, dziki, drapieżniki; prowadzący: Baszczuk Zbigniew / Lamtschek Krzysztof"
+     },
+     {
+      "data": "2026-11-07",
+      "godziny": "08:00–16:00",
+      "miejsce": "Działka Koła w Natolinie",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "199",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód (Hubertowskie); zwierzyna: płowa, dziki, drapieżniki; prowadzący: Kierył Szymon; w dokumencie jedna pozycja z datami 07.11.2026 i 08.11.2026"
+     },
+     {
+      "data": "2026-11-08",
+      "godziny": "08:00–16:00",
+      "miejsce": "Działka Koła w Natolinie",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "199",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód (Hubertowskie); zwierzyna: płowa, dziki, drapieżniki; prowadzący: Kierył Szymon; w dokumencie jedna pozycja z datami 07.11.2026 i 08.11.2026"
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": "8:00–16:00",
+      "miejsce": "Altanka koła w Kamionce",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "402",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód; zwierzyna: dziki, kaczki, bażanty, drapieżniki; prowadzący: Małecki Adam / Sadowski Marek"
+     },
+     {
+      "data": "2026-11-21",
+      "godziny": "8:00–16:00",
+      "miejsce": "Działka w sektorze 18",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód; zwierzyna: płowa, dziki, drapieżniki; prowadzący: Baszczuk Zbigniew / Lamtschek Krzysztof"
+     },
+     {
+      "data": "2026-12-05",
+      "godziny": "8:00–16:00",
+      "miejsce": "Działka w sektorze 18",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód; zwierzyna: płowa, dziki, drapieżniki; prowadzący: Baszczuk Zbigniew / Lamtschek Krzysztof; w dokumencie jedna pozycja z datami 5.12.2026 i 6.12.2026"
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": "8:00–16:00",
+      "miejsce": "Działka w sektorze 18",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód; zwierzyna: płowa, dziki, drapieżniki; prowadzący: Baszczuk Zbigniew / Lamtschek Krzysztof; w dokumencie jedna pozycja z datami 5.12.2026 i 6.12.2026"
+     },
+     {
+      "data": "2026-12-05",
+      "godziny": "08:00–16:00",
+      "miejsce": "Działka Koła w Natolinie",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "199",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie data zapisana z błędem: „05.12.206r”. Rok 2026 przyjęto z sezonu łowieckiego. Cały obwód; zwierzyna: płowa, dziki, drapieżniki; prowadzący: Ruciński Artur"
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": "8:00–16:00",
+      "miejsce": "Altanka koła w Kamionce",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "402",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód (Polowanie Wigilijne); zwierzyna: dziki, kaczki, bażanty, zające, drapieżniki; prowadzący: Reda Jan / Reda Jarosław"
+     },
+     {
+      "data": "2027-01-09",
+      "godziny": "8:00–16:00",
+      "miejsce": "Działka w sektorze 18",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód; zwierzyna: płowa, dziki, drapieżniki; prowadzący: Baszczuk Zbigniew / Lamtschek Krzysztof; w dokumencie jedna pozycja z datami 09.01.2027 i 10.01.2027"
+     },
+     {
+      "data": "2027-01-10",
+      "godziny": "8:00–16:00",
+      "miejsce": "Działka w sektorze 18",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "26",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód; zwierzyna: płowa, dziki, drapieżniki; prowadzący: Baszczuk Zbigniew / Lamtschek Krzysztof; w dokumencie jedna pozycja z datami 09.01.2027 i 10.01.2027"
+     },
+     {
+      "data": "2027-01-09",
+      "godziny": "08:00–16:00",
+      "miejsce": "Działka Koła w Natolinie",
+      "kolo": "Koło Łowieckie „Batalion”",
+      "obwod": "199",
+      "pewnosc": "wysoka",
+      "uwaga": "Cały obwód; zwierzyna: płowa, dziki, drapieżniki; prowadzący: Ruciński Artur"
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://ceglow.pl/files/image/zalaczniki_strony/plan_polowa%C5%84-__K%C5%81_Jedlina_w_Piasecznie.pdf": {
+   "sha": "449782aaa8267347e7a2cbdf71f8d8422aeaa67f94d49324356b3796a522087f",
+   "title": "plan_polowań-__KŁ_Jedlina_w_Piasecznie",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie \"Jedlina\" w Piasecznie",
+    "obwod": "obwód łowiecki nr 388",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-09",
+      "godziny": "8:00 - 15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie \"Jedlina\" w Piasecznie",
+      "obwod": "obwód łowiecki nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-11-23",
+      "godziny": "8:00 - 15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie \"Jedlina\" w Piasecznie",
+      "obwod": "obwód łowiecki nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "8:00 - 15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie \"Jedlina\" w Piasecznie",
+      "obwod": "obwód łowiecki nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-12-21",
+      "godziny": "8:00 - 15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie \"Jedlina\" w Piasecznie",
+      "obwod": "obwód łowiecki nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-01-04",
+      "godziny": "8:00 - 15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie \"Jedlina\" w Piasecznie",
+      "obwod": "obwód łowiecki nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-01-18",
+      "godziny": "8:00 - 15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie \"Jedlina\" w Piasecznie",
+      "obwod": "obwód łowiecki nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://ceglow.pl/files/image/Ko%C5%82a_%C5%82owieckie/plan_polowa%C5%84-__K%C5%81_Jedlina_w_Piasecznie_17-09-2026.pdf": {
+   "sha": "694f3b1ff443e3d29c8bc10f817230d2e2ab7abfbbb2952d1fb80881513f7d39",
+   "title": "plan_polowań-__KŁ_Jedlina_w_Piasecznie_17-09-2026",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „JEDLINA” w Piasecznie",
+    "obwod": "obwód łowiecki nr 388",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-08",
+      "godziny": "8:00-15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „JEDLINA” w Piasecznie",
+      "obwod": "388",
+      "pewnosc": "wysoka",
+      "uwaga": "Obwód obejmuje swoim obszarem Nadleśnictwo Mińsk."
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "8:00-15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „JEDLINA” w Piasecznie",
+      "obwod": "388",
+      "pewnosc": "wysoka",
+      "uwaga": "Obwód obejmuje swoim obszarem Nadleśnictwo Mińsk."
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": "8:00-15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „JEDLINA” w Piasecznie",
+      "obwod": "388",
+      "pewnosc": "wysoka",
+      "uwaga": "Obwód obejmuje swoim obszarem Nadleśnictwo Mińsk."
+     },
+     {
+      "data": "2026-12-20",
+      "godziny": "8:00-15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „JEDLINA” w Piasecznie",
+      "obwod": "388",
+      "pewnosc": "wysoka",
+      "uwaga": "Obwód obejmuje swoim obszarem Nadleśnictwo Mińsk."
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "8:00-15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „JEDLINA” w Piasecznie",
+      "obwod": "388",
+      "pewnosc": "wysoka",
+      "uwaga": "Obwód obejmuje swoim obszarem Nadleśnictwo Mińsk."
+     },
+     {
+      "data": "2027-01-10",
+      "godziny": "8:00-15:00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „JEDLINA” w Piasecznie",
+      "obwod": "388",
+      "pewnosc": "wysoka",
+      "uwaga": "Obwód obejmuje swoim obszarem Nadleśnictwo Mińsk."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  }
+ },
+ "minsk-mazowiecki": {
+  "https://www.minskmazowiecki.pl/plik,21043,obwieszczenie-kolo-lowieckie-zbik.pdf": {
+   "sha": "d44303201a796ef6314f4d0261fb1bb788cc5d27046ef6f83714d7af4f3dc28d",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „ŻBIK”",
+    "obwod": "nr 362 Mińsk Mazowiecki",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 76 – Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 76 – Kaplonosy",
+      "pewnosc": "srednia",
+      "uwaga": "Termin 7-8.11.2026 rozpisany na dwa dni. Zwierzyna: dziki, płowa, lisy. Prowadzący: A. Chuk, E. Bedenak, R. Grudziąż. Data jest wcześniejsza niż data informacji Koła (16.11.2026). Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2026-11-08",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 76 – Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 76 – Kaplonosy",
+      "pewnosc": "srednia",
+      "uwaga": "Termin 7-8.11.2026 rozpisany na dwa dni. Zwierzyna: dziki, płowa, lisy. Prowadzący: A. Chuk, E. Bedenak, R. Grudziąż. Data jest wcześniejsza niż data informacji Koła (16.11.2026). Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2026-11-14",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 314 – Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 314 – Mały Lipowiec",
+      "pewnosc": "srednia",
+      "uwaga": "Termin 14–15.11.2026 rozpisany na dwa dni. Zwierzyna: dziki, płowa, zające, lisy. Prowadzący: Sł. Piankowski, W. Wojciechowski. Data jest wcześniejsza niż data informacji Koła (16.11.2026). Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 314 – Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 314 – Mały Lipowiec",
+      "pewnosc": "srednia",
+      "uwaga": "Termin 14–15.11.2026 rozpisany na dwa dni. Zwierzyna: dziki, płowa, zające, lisy. Prowadzący: Sł. Piankowski, W. Wojciechowski. Data jest wcześniejsza niż data informacji Koła (16.11.2026). Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2026-11-29",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 362 – Mińsk Maz.",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 362 – Mińsk Maz.",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: zające, dziki, bażanty, lisy. Prowadzący: A. Popis, M. Lisiowski."
+     },
+     {
+      "data": "2026-12-05",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 76 – Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 76 – Kaplonosy",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 05-06.12.2026 rozpisany na dwa dni. Zwierzyna: dziki, płowa, lisy. Prowadzący: A. Chuk, E. Bedenak, R. Grudziąż. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 76 – Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 76 – Kaplonosy",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 05-06.12.2026 rozpisany na dwa dni. Zwierzyna: dziki, płowa, lisy. Prowadzący: A. Chuk, E. Bedenak, R. Grudziąż. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 314 – Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 314 – Mały Lipowiec",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 12–13.12.2026 rozpisany na dwa dni. Zwierzyna: dziki, płowa, zające, lisy. Prowadzący: S. Piankowski, W. Wojciechowski. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 314 – Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 314 – Mały Lipowiec",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 12–13.12.2026 rozpisany na dwa dni. Zwierzyna: dziki, płowa, zające, lisy. Prowadzący: S. Piankowski, W. Wojciechowski. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 314 – Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 314 – Mały Lipowiec",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażanty, dziki, lisy. Prowadzący: S. Piankowski, W. Wojciechowski. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2027-01-09",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 76 – Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 76 – Kaplonosy",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 09–10.01.2027 rozpisany na dwa dni. Zwierzyna: bażanty, dziki, lisy. Prowadzący: A. Chuk, E. Bedenak. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2027-01-10",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 76 – Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 76 – Kaplonosy",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 09–10.01.2027 rozpisany na dwa dni. Zwierzyna: bażanty, dziki, lisy. Prowadzący: A. Chuk, E. Bedenak. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2027-01-24",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 362 – Mińsk Maz.",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 362 – Mińsk Maz.",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażanty, dziki, lisy. Prowadzący: A. Popis, M. Lisiowski."
+     },
+     {
+      "data": "2027-02-06",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 76 – Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 76 – Kaplonosy",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 06-07.02.2027 rozpisany na dwa dni. Zwierzyna: lisy, kuny, jenoty. Prowadzący: A. Chuk, E. Bedenak. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2027-02-07",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 76 – Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 76 – Kaplonosy",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 06-07.02.2027 rozpisany na dwa dni. Zwierzyna: lisy, kuny, jenoty. Prowadzący: A. Chuk, E. Bedenak. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2027-02-13",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 314 – Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 314 – Mały Lipowiec",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 13-14.02.2027 rozpisany na dwa dni. Zwierzyna: lisy, kuny, jenoty. Prowadzący: S. Piankowski, W. Wojciechowski. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2027-02-14",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 314 – Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 314 – Mały Lipowiec",
+      "pewnosc": "wysoka",
+      "uwaga": "Termin 13-14.02.2027 rozpisany na dwa dni. Zwierzyna: lisy, kuny, jenoty. Prowadzący: S. Piankowski, W. Wojciechowski. Obwód inny niż nr 362 wskazany w treści obwieszczenia."
+     },
+     {
+      "data": "2027-02-21",
+      "godziny": "zbiórka 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Nr 362 – Mińsk Maz.",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 362 – Mińsk Maz.",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: lisy, kuny, jenoty. Prowadzący: A. Popis, M. Lisiowski."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,21042,obwieszczenie-kolo-lowieckie-zryw.pdf": {
+   "sha": "051eb9cfbc6bf4540ab69632a2b21b388be1d5b5f040d4075a8e3ee54ec729d5",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „ZRYW”",
+    "obwod": "382 i 401 Mińsk Mazowiecki",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-22",
+      "godziny": null,
+      "miejsce": "Grzebowilk, Władzin, Rudno",
+      "kolo": "Koło Łowieckie „ZRYW”",
+      "obwod": "401",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Gromulski Andrzej"
+     },
+     {
+      "data": "2026-11-29",
+      "godziny": null,
+      "miejsce": "Mikanów, Marianka, Julianów, Chmielew",
+      "kolo": "Koło Łowieckie „ZRYW”",
+      "obwod": "382",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Rokicki Piotr"
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": null,
+      "miejsce": "Grzebowilk, Chełst, Zalesie",
+      "kolo": "Koło Łowieckie „ZRYW”",
+      "obwod": "401",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Piętka Marcin"
+     },
+     {
+      "data": "2026-12-20",
+      "godziny": null,
+      "miejsce": "Mikanów, Julianów, Grabina, Chmielew, Marianka",
+      "kolo": "Koło Łowieckie „ZRYW”",
+      "obwod": "382",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Śmigielski Marcin"
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": null,
+      "miejsce": "Krzywica, Siennica, Pogorzel",
+      "kolo": "Koło Łowieckie „ZRYW”",
+      "obwod": "401",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Wiącek Paweł"
+     },
+     {
+      "data": "2027-01-10",
+      "godziny": null,
+      "miejsce": "Mikanów, Julianów, Grabina, Chmielew, Marianka",
+      "kolo": "Koło Łowieckie „ZRYW”",
+      "obwod": "382",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Mroczek Robert"
+     },
+     {
+      "data": "2027-01-17",
+      "godziny": null,
+      "miejsce": "Chełst, Rudno, Rudzienko, Kołbiel, Władzin",
+      "kolo": "Koło Łowieckie „ZRYW”",
+      "obwod": "401",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Piętka Marcin"
+     },
+     {
+      "data": "2027-01-24",
+      "godziny": null,
+      "miejsce": "Mikanów, Julianów, Grabina, Chmielew, Marianka",
+      "kolo": "Koło Łowieckie „ZRYW”",
+      "obwod": "382",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Rokicki Piotr"
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,21041,obwieszczenie-kolo-lowieckie-nadswidrzanskie.pdf": {
+   "sha": "069416d4320fc1cb624b1429043f4c307364ac1ce8793f1b3054ff0c7ffec6da",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+    "obwod": "376",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-14",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-21",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-05",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-02",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-09",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-16",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-23",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-30",
+      "godziny": "08:00-16:00",
+      "miejsce": "obwód łowiecki nr 376",
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "376",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,20882,obwieszczenie-kolo-lowieckie-jedlina.pdf": {
+   "sha": "3d901b763a22e0725098049420e86c12f9a154a86a159a70ff6cf8efc499d53f",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Jedlina”",
+    "obwod": "nr 388",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-08",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-20",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-10",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,20881,obwieszczenie-kolo-lowieckie-wataha.pdf": {
+   "sha": "3e15c3d29ff33ca80fa7f5f9860188be52c974eb3dbc2f121dbb0aebaa74293f",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Wataha”",
+    "obwod": "nr 377",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "7:00–16:00",
+      "miejsce": "kompleks leśny położony pomiędzy miejscowościami Mienia – Pełczanka – Jędrzejów – Ignaców – Tyborów, w części obwodu łowieckiego nr 377 na obszarze Gminy Mińsk Mazowiecki",
+      "kolo": "Koło Łowieckie „Wataha”",
+      "obwod": "nr 377",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "7:00–16:00",
+      "miejsce": "kompleks leśny położony pomiędzy miejscowościami Mienia – Pełczanka – Jędrzejów – Ignaców – Tyborów, w części obwodu łowieckiego nr 377 na obszarze Gminy Mińsk Mazowiecki",
+      "kolo": "Koło Łowieckie „Wataha”",
+      "obwod": "nr 377",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-16",
+      "godziny": "7:00–16:00",
+      "miejsce": "kompleks leśny położony pomiędzy miejscowościami Mienia – Pełczanka – Jędrzejów – Ignaców – Tyborów, w części obwodu łowieckiego nr 377 na obszarze Gminy Mińsk Mazowiecki",
+      "kolo": "Koło Łowieckie „Wataha”",
+      "obwod": "nr 377",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,20880,obwieszczenie-kolo-lowieckie-jelen.pdf": {
+   "sha": "4a502fa8aa9c3a945b327d09523c74ca29df746e9d0b9d345365d7b2f7da1743",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Jeleń”",
+    "obwod": "nr 350 Mińsk Mazowiecki i nr 81 Ostrołęka",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "8:00",
+      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki); rejon polowania: Dzwonek",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "81",
+      "pewnosc": "wysoka",
+      "uwaga": "Przy dacie jest dopisek „Hubertowskie”. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialni za organizację: Krzysztof Zienkiewicz, Kamil Kleczkowski. Zarząd Koła zastrzega możliwość zmiany terminu lub miejsca."
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": "8.00",
+      "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Czarna",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Paweł Nowak. Zarząd Koła zastrzega możliwość zmiany terminu lub miejsca."
+     },
+     {
+      "data": "2026-11-21",
+      "godziny": "8.00",
+      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki); rejon polowania: Rępki",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "81",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialny za organizację: Mariusz Klec. Zarząd Koła zastrzega możliwość zmiany terminu lub miejsca."
+     },
+     {
+      "data": "2026-11-29",
+      "godziny": "8.00",
+      "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Wólka Czernińska",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Jacek Lewicki. Zarząd Koła zastrzega możliwość zmiany terminu lub miejsca."
+     },
+     {
+      "data": "2026-12-05",
+      "godziny": "8.00",
+      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki); rejon polowania: Stare Janki",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "81",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialny za organizację: Janusz Rybak. Zarząd Koła zastrzega możliwość zmiany terminu lub miejsca."
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": "8.00",
+      "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Porąb",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Kamil Ryniewicz. Zarząd Koła zastrzega możliwość zmiany terminu lub miejsca."
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "8.00",
+      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki); rejon polowania: Borek Gaj",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "81",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie przy dacie widnieje „19 grudnia 2026 r- Wigilia.” Wigilia przypada 24 grudnia, więc dopisek jest niespójny z datą. Data podana tak, jak w dokumencie. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialni za organizację: Krzysztof Zienkiewicz, Kamil Kleczkowski, Mariusz Klec. Zarząd Koła zastrzega możliwość zmiany terminu lub miejsca."
+     },
+     {
+      "data": "2027-01-10",
+      "godziny": "8.00",
+      "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Kępa Lubomińska",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Marcin Ciszkowski. Zarząd Koła zastrzega możliwość zmiany terminu lub miejsca."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,20879,obwieszczenie-kolo-lowieckie-diana.pdf": {
+   "sha": "563605195813148a0abf8fcc49e3acdce179a7f219dcf8ed3daf912dc597af6a",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie \"DIANA\"",
+    "obwod": "nr 348 Mińsk Mazowiecki",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-08",
+      "godziny": "7:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Kamil Jaworski"
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": "7:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Damian Jaworski"
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "7:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Dawid Kędzierski"
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": "7:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Ryszard Ślusarczyk"
+     },
+     {
+      "data": "2026-12-20",
+      "godziny": "7:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Kamil Jaworski"
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "7:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Damian Jaworski"
+     },
+     {
+      "data": "2027-02-10",
+      "godziny": "7:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Dawid Kędzierski"
+     },
+     {
+      "data": "2027-02-17",
+      "godziny": "7:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Kamil Jaworski"
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,18872,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-wataha.pdf": {
+   "sha": "e376b925d93e32b36e00ff95e72bdc54a1f16a73082dc3464e4cce89b5c786bd",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Wataha”",
+    "obwod": "nr 377",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-12-06",
+      "godziny": "7:00–13:00",
+      "miejsce": "teren kompleksu leśnego położonego pomiędzy miejscowościami Mienia – Pełczanka – Jędrzejów – Ignaców – Tyborów, w części obwodu łowieckiego nr 377 na obszarze Gminy Mińsk Mazowiecki",
+      "kolo": "Koło Łowieckie „Wataha”",
+      "obwod": "nr 377",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe planowane; zarząd koła zastrzega, że może się nie odbyć z przyczyn niezależnych, takich jak niekorzystne warunki pogodowe lub zbyt niska frekwencja uczestników. Sprzeciw właściciela, posiadacza lub zarządcy gruntu można zgłosić w terminie nie krótszym niż 3 dni przed planowanym rozpoczęciem polowania."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,18870,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-zbik.pdf": {
+   "sha": "4a469ba38b22d0bd9fad3739bf7d1ee1c166212047cee787eb1b5afdab59aa62",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „ŻBIK”",
+    "obwod": "nr 362 Mińsk Mazowiecki",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-30",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Mińsk Maz.",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 362 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: zające, dziki, bażanty, lisy. Prowadzący: A. Popis, M. Lisiowski."
+     },
+     {
+      "data": "2025-12-06",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 314 Mały Lipowiec",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 06–07.12.2025, więc to pierwszy dzień zakresu. Polowanie wigilijne: dziki, płowa, zające, lisy. Prowadzący: Sł. Piankowski, W. Wojciechowski. Obwód nr 314 różni się od obwodu nr 362, który wskazano we wstępie jako miejsce polowań."
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 314 Mały Lipowiec",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 06–07.12.2025, więc to drugi dzień zakresu. Polowanie wigilijne: dziki, płowa, zające, lisy. Prowadzący: Sł. Piankowski, W. Wojciechowski. Obwód nr 314 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2025-12-13",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 76 Kaplonosy",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 13–14.12.2025, więc to pierwszy dzień zakresu. Polowanie wigilijne: dziki, płowa, lisy. Prowadzący: A. Chuk, E. Bedenak. Obwód nr 76 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2025-12-14",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 76 Kaplonosy",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 13–14.12.2025, więc to drugi dzień zakresu. Polowanie wigilijne: dziki, płowa, lisy. Prowadzący: A. Chuk, E. Bedenak. Obwód nr 76 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 314 Mały Lipowiec",
+      "pewnosc": "srednia",
+      "uwaga": "Zwierzyna: dziki, płowa, lisy. Prowadzący: Sł. Piankowski, W. Wojciechowski. Obwód nr 314 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2026-01-10",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 76 Kaplonosy",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 10–11.01.2026, więc to pierwszy dzień zakresu. Zwierzyna: dziki, płowa, lisy. Prowadzący: A. Chuk, E. Bedenak. Obwód nr 76 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2026-01-11",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 76 Kaplonosy",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 10–11.01.2026, więc to drugi dzień zakresu. Zwierzyna: dziki, płowa, lisy. Prowadzący: A. Chuk, E. Bedenak. Obwód nr 76 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2026-01-25",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Mińsk Maz.",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 362 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażanty, dziki, lisy. Prowadzący: A. Popis, M. Lisiowski."
+     },
+     {
+      "data": "2026-02-07",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 76 Kaplonosy",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 07–08.02.2026, więc to pierwszy dzień zakresu. Zwierzyna: lisy, kuny. Prowadzący: J. Nowicki, E. Bedenak. Obwód nr 76 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2026-02-08",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Kaplonosy",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 76 Kaplonosy",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 07–08.02.2026, więc to drugi dzień zakresu. Zwierzyna: lisy, kuny. Prowadzący: J. Nowicki, E. Bedenak. Obwód nr 76 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2026-02-14",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 314 Mały Lipowiec",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 14–15.02.2026, więc to pierwszy dzień zakresu. Zwierzyna: lisy, kuny. Prowadzący: Sł. Piankowski, W. Wojciechowski. Obwód nr 314 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2026-02-15",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Mały Lipowiec",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 314 Mały Lipowiec",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie termin podano jako zakres 14–15.02.2026, więc to drugi dzień zakresu. Zwierzyna: lisy, kuny. Prowadzący: Sł. Piankowski, W. Wojciechowski. Obwód nr 314 różni się od obwodu nr 362, który wskazano we wstępie."
+     },
+     {
+      "data": "2026-02-22",
+      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": "Mińsk Maz.",
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "nr 362 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: lisy, kuny. Prowadzący: A. Popis, M. Lisiowski. Zarząd Koła zastrzega możliwość zmian planu ze względu na warunki atmosferyczne."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,18825,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-nadswidrzanskie-w-rudzie.pdf": {
+   "sha": "42835398770c7f1c620a145baa8b095712ce817305121c256c2a20bc7e9d8bb6",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+    "obwod": "nr 376 Mińsk Mazowiecki",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-12-06",
+      "godziny": null,
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "nr 376 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": null,
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "nr 376 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": null,
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "nr 376 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-01-10",
+      "godziny": null,
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "nr 376 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-01-17",
+      "godziny": null,
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "nr 376 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-01-24",
+      "godziny": null,
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "nr 376 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-01-31",
+      "godziny": null,
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "nr 376 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-02-07",
+      "godziny": null,
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+      "obwod": "nr 376 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie zapisano „7 luty 2026 r.” (błędna forma gramatyczna); data jednoznaczna."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,18787,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-wataha.pdf": {
+   "sha": "b0a52996bf85ef60d3551b4ee54152967571aa98ef39dc90652102b65e42808b",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Wataha”",
+    "obwod": "nr 377",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-15",
+      "godziny": "7:00–13:00",
+      "miejsce": "część obwodu łowieckiego nr 377 położona na obszarze Gminy Mińsk Mazowiecki",
+      "kolo": "Koło Łowieckie „Wataha”",
+      "obwod": "nr 377",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,18573,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jedlina.pdf": {
+   "sha": "7f075052aff60cbb91ecffb2ebe367f91cbd77d26a61d8624712c2604c03fcbb",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Jedlina”",
+    "obwod": "obwód łowiecki nr 388",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-09",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-11-23",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-12-21",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-01-04",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "wysoka",
+      "uwaga": "Ten sam termin (4 stycznia 2026 r.) występuje w kalendarzu dwukrotnie, z identycznymi godzinami i rejonem – prawdopodobnie duplikat lub błąd w dokumencie; nie można ustalić, czy chodzi o dwa odrębne polowania."
+     },
+     {
+      "data": "2026-01-04",
+      "godziny": "8.00 - 15.00",
+      "miejsce": "Leśnictwo Piaseczno i Mienia",
+      "kolo": "Koło Łowieckie „Jedlina”",
+      "obwod": "nr 388",
+      "pewnosc": "niska",
+      "uwaga": "Powtórzony wpis tego samego terminu (4 stycznia 2026 r.) w kalendarzu; możliwy duplikat lub błąd w dokumencie."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,18572,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf": {
+   "sha": "33bf01aebdb370f09909355646f5dd24036c78ace9e9a2a4dc2fde92c7508e3e",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie \"DIANA\"",
+    "obwod": "nr 348 Mińsk Mazowiecki",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-10-19",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Damian Jaworski"
+     },
+     {
+      "data": "2025-10-26",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Kamil Jaworski"
+     },
+     {
+      "data": "2025-11-16",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Damian Jaworski"
+     },
+     {
+      "data": "2025-11-23",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Ryszard Ślusarczyk"
+     },
+     {
+      "data": "2025-11-30",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Damian Jaworski"
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Rafał Mirek"
+     },
+     {
+      "data": "2025-12-14",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Damian Jaworski"
+     },
+     {
+      "data": "2025-12-21",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Kamil Jaworski"
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Rafał Mirek"
+     },
+     {
+      "data": "2026-01-04",
+      "godziny": "8:00–16:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie \"DIANA\"",
+      "obwod": "nr 348 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Damian Jaworski"
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,18571,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf": {
+   "sha": "b2bdae00160d1713c93beb35eb2511c2bf379fac76ad5e88ec717d6da655806d",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Jeleń”",
+    "obwod": "nr 350 Mińsk Mazowiecki i nr 81 Ostrołęka",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-10-11",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Bagno Mataki (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Wólka Czarnińska. Zwierzyna: bażant, lis, dzik. Odpowiedzialny: Jacek Lewicki. W dokumencie podano tylko godzinę zbiórki, bez godzin zakończenia."
+     },
+     {
+      "data": "2025-11-08",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "81 Ostrołęka",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Dzwonek. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialni: Krzysztof Zienkiewicz, Kamil Kleczkowski."
+     },
+     {
+      "data": "2025-11-16",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Bagno Mataki (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Czarna. Zwierzyna: bażant, lis, dzik. Odpowiedzialny: Paweł Nowak."
+     },
+     {
+      "data": "2025-11-22",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "81 Ostrołęka",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Repki. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialny: Mariusz Klec."
+     },
+     {
+      "data": "2025-11-30",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Bagno Mataki (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Wólka Czarnińska. Zwierzyna: bażant, lis, dzik. Odpowiedzialny: Michał Ławecki."
+     },
+     {
+      "data": "2025-12-06",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "81 Ostrołęka",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Stare Janki. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialny: Janusz Rybak."
+     },
+     {
+      "data": "2025-12-14",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Bagno Mataki (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Porąb. Zwierzyna: bażant, lis, dzik. Odpowiedzialny: Kamil Ryniewicz."
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "81 Ostrołęka",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Borek Gaj. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialni: Krzysztof Zienkiewicz, Kamil Kleczkowski, Mariusz Klec."
+     },
+     {
+      "data": "2025-12-28",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Bagno Mataki (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Kępa Lubomińska. Zwierzyna: bażant, lis, dzik. Odpowiedzialny: Marcin Ciszkowski."
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "81 Ostrołęka",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Borek Gaj. Zwierzyna: bażant, lis, dzik. Odpowiedzialny: Mariusz Klec."
+     },
+     {
+      "data": "2026-01-11",
+      "godziny": "8.00 (godzina zbiórki)",
+      "miejsce": "Bagno Mataki (miejsce zbiórki)",
+      "kolo": "Koło Łowieckie „Jeleń”",
+      "obwod": "350 Mińsk Mazowiecki",
+      "pewnosc": "wysoka",
+      "uwaga": "Rejon polowania: Wola Polska. Zwierzyna: bażant, lis, dzik. Odpowiedzialny: Jacek Lewicki."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,16387,plan-polowan-zbiorowych-w-obwodzie-lowieckim-348.pdf": {
+   "sha": "62e956ff74997cbed4f132e67edb1be7bbe4791889f2f48093c1eca3dfcd6638",
+   "title": "Pobierz",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie nr 128 „DIANA”",
+    "obwod": "348",
+    "sezon": null,
+    "polowania": [
+     {
+      "data": "2024-11-16",
+      "godziny": "8.00-16.00",
+      "miejsce": "Teren obwodu łowieckiego nr 348",
+      "kolo": "Koło Łowieckie nr 128 „DIANA”",
+      "obwod": "348",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Kamil Jaworski"
+     },
+     {
+      "data": "2024-11-17",
+      "godziny": "8.00-16.00",
+      "miejsce": "Teren obwodu łowieckiego nr 348",
+      "kolo": "Koło Łowieckie nr 128 „DIANA”",
+      "obwod": "348",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Damian Jaworski"
+     },
+     {
+      "data": "2024-12-14",
+      "godziny": "8.00-16.00",
+      "miejsce": "Teren obwodu łowieckiego nr 348",
+      "kolo": "Koło Łowieckie nr 128 „DIANA”",
+      "obwod": "348",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Rafał Mirek"
+     },
+     {
+      "data": "2024-12-15",
+      "godziny": "8.00-16.00",
+      "miejsce": "Teren obwodu łowieckiego nr 348",
+      "kolo": "Koło Łowieckie nr 128 „DIANA”",
+      "obwod": "348",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Ryszard Ślusarczyk"
+     },
+     {
+      "data": "2024-12-21",
+      "godziny": "8.00-16.00",
+      "miejsce": "Teren obwodu łowieckiego nr 348",
+      "kolo": "Koło Łowieckie nr 128 „DIANA”",
+      "obwod": "348",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Kamil Jaworski"
+     },
+     {
+      "data": "2025-01-04",
+      "godziny": "8.00-16.00",
+      "miejsce": "Teren obwodu łowieckiego nr 348",
+      "kolo": "Koło Łowieckie nr 128 „DIANA”",
+      "obwod": "348",
+      "pewnosc": "wysoka",
+      "uwaga": "Osoba prowadząca: Damian Jaworski"
+     },
+     {
+      "data": "2024-01-05",
+      "godziny": "8.00-16.00",
+      "miejsce": "Teren obwodu łowieckiego nr 348",
+      "kolo": "Koło Łowieckie nr 128 „DIANA”",
+      "obwod": "348",
+      "pewnosc": "niska",
+      "uwaga": "W dokumencie wpisano rok 2024 (05.01.2024 r.), co jest prawdopodobnie błędem (poprzedni termin to 04.01.2025), ale podano zgodnie z dokumentem i nie poprawiano. Osoba prowadząca: Kamil Jaworski"
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,16386,plan-polowan-kola-lowieckiego-zbik.pdf": {
+   "sha": "b92af5b5f8a026d123a4c772d6d1f5a5ce8e568cccf0a2c5be78e4b93b909d22",
+   "title": "Pobierz",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „ŻBIK”",
+    "obwod": "Nr 362 – Mińsk Maz.",
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-12-22",
+      "godziny": "zbiórka o godz. 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 362 – Mińsk Maz.",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: zające, dziki, bażanty, lisy. Prowadzący: A. Popis, M. Lisiowski. Zarząd koła zastrzega możliwość zmian ze względu na warunki atmosferyczne. Zgłoszenia przyjmuje do czwartku poprzedzającego termin polowania łowczy Ryszard Grudziąż, tel. 603179518."
+     },
+     {
+      "data": "2025-01-26",
+      "godziny": "zbiórka o godz. 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 362 – Mińsk Maz.",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: bażanty, dziki, lisy. Prowadzący: A. Popis, M. Lisiowski. Zarząd koła zastrzega możliwość zmian ze względu na warunki atmosferyczne. Zgłoszenia przyjmuje do czwartku poprzedzającego termin polowania łowczy Ryszard Grudziąż, tel. 603179518."
+     },
+     {
+      "data": "2025-02-23",
+      "godziny": "zbiórka o godz. 8.00; zakończenie najpóźniej o zachodzie słońca",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie „ŻBIK”",
+      "obwod": "Nr 362 – Mińsk Maz.",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: lisy, kuny. Prowadzący: A. Popis, M. Lisiowski. Zarząd koła zastrzega możliwość zmian ze względu na warunki atmosferyczne. Zgłoszenia przyjmuje do czwartku poprzedzającego termin polowania łowczy Ryszard Grudziąż, tel. 603179518."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  },
+  "https://www.minskmazowiecki.pl/plik,16385,plan-polowan-zbiorowych-w-sezonie-2024-2025-na-wszystkich-obwodach-dzierzawionych-przez-kolo-lowieckie.pdf": {
+   "sha": "cc32bc2319f1f97bcca70cb91ab434a28b5d92d668652417abb7c3087350949e",
+   "title": "Pobierz",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie ZRYW",
+    "obwod": null,
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-11-24",
+      "godziny": null,
+      "miejsce": "Mikanów, Julianów, Grabina, Chmielew",
+      "kolo": "Koło Łowieckie ZRYW",
+      "obwod": "382",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Piętka Marcin. Gatunki zwierzyny: dzik, lis, sarna koza, sarna koźlę, jeleń łania i cielę, daniel łania i cielę."
+     },
+     {
+      "data": "2024-12-08",
+      "godziny": null,
+      "miejsce": "Krzywica, Siennica, Pogorzel",
+      "kolo": "Koło Łowieckie ZRYW",
+      "obwod": "401",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Śmigielski Marcin. Gatunki zwierzyny: dzik, lis, sarna koza, sarna koźlę, jeleń łania i cielę, daniel łania i cielę, bażant."
+     },
+     {
+      "data": "2024-12-22",
+      "godziny": null,
+      "miejsce": "Grzebowilk, Grębiszew, Teresin",
+      "kolo": "Koło Łowieckie ZRYW",
+      "obwod": "401",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Gromulski Andrzej. Gatunki zwierzyny: dzik, lis, sarna koza, sarna koźlę, jeleń łania i cielę, daniel łania i cielę, bażant."
+     },
+     {
+      "data": "2025-01-05",
+      "godziny": null,
+      "miejsce": "Chełst, Rudno, Rudzienko",
+      "kolo": "Koło Łowieckie ZRYW",
+      "obwod": "401",
+      "pewnosc": "wysoka",
+      "uwaga": "Prowadzący: Rokicki Piotr. Gatunki zwierzyny: dzik, lis, sarna koza, sarna koźlę, jeleń łania i cielę, daniel łania i cielę, bażant."
+     }
+    ]
+   },
+   "checked": "2026-12-18"
+  }
+ }
+}
