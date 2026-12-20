@@ -33,7 +33,7 @@ input{width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;backg
 <div class="card warn"><b>Ważne.</b> Dane odczytuje automatycznie model AI z ogłoszeń i skanów, więc mogą zawierać błędy lub braki. Zawsze sprawdź oryginalne ogłoszenie (link przy każdym polowaniu). Brak polowania na liście nie oznacza, że go nie będzie. Właściciel gruntu może zgłosić sprzeciw wobec polowania do Wójta, najpóźniej 3 dni przed jego początkiem.</div>
 </main>
 <script>
-var FORM_URL="https://forms.gle/ZLsfNDW4ScpgPJYS9";
+var FORM_URL="";
 var RANGES=[["up","Nadchodzące"],["7","Najbliższe 7 dni"],["30","Najbliższe 30 dni"],["past","Minione"]],range="up",all=[];
 function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
 function norm(s){return String(s||"").toLowerCase().replace(/ł/g,"l").normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
@@ -78,7 +78,8 @@ function places(d){
   var pl=document.getElementById("pl"),today=iso(new Date());pl.textContent="";
   Object.keys(d.gminy).forEach(function(k){var g=d.gminy[k],n=(g.hunts||[]).length,up=(g.hunts||[]).filter(function(h){return h.data>=today}).length,r=el("div",null,"l");
     r.appendChild(el("b",g.name+": "));
-    r.appendChild(document.createTextNode(g.status==="ok"?n+" polowań w bazie, w tym nadchodzących: "+up:g.status==="brak_zrodla"?"nie znaleziono ogłoszeń o polowaniach (urząd może ich nie publikować lub robot jeszcze ich nie znalazł)":"nie udało się pobrać stron urzędu"));
+    r.appendChild(document.createTextNode(g.status==="ok"?n+" polowań w bazie, w tym nadchodzących: "+up+(g.latest?" (najpóźniejszy znany termin: "+g.latest+")":""):g.status==="zablokowane"?"strony urzędu zabraniają automatycznego odczytu, więc nie ma tu danych.":g.status==="brak_zrodla"?"nie znaleziono ogłoszeń o polowaniach (urząd może ich nie publikować lub robot jeszcze ich nie znalazł)":"nie udało się pobrać stron urzędu"));
+    if(g.status==="zablokowane"){r.appendChild(document.createTextNode(" Sprawdź ręcznie: "));(g.blocked||[]).filter(function(u){return u.indexOf("http")===0}).slice(0,2).forEach(function(u,i){if(i)r.appendChild(document.createTextNode(", "));var a=el("a","strona urzędu");a.href=u;a.target="_blank";a.rel="noopener";r.appendChild(a)})}
     pl.appendChild(r)});
   var a=document.getElementById("add");a.textContent="";
   if(FORM_URL){a.appendChild(el("p","Nie widzisz swojej miejscowości? Zgłoś ją. Zgłoszenia zatwierdzam ręcznie, a robot dodaje miejscowość przy najbliższej aktualizacji (zwykle w ciągu doby).","mu"));
