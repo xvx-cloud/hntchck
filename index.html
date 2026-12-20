@@ -36,7 +36,7 @@ input{width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;backg
 <div class="card warn"><b>Ważne.</b> Dane odczytuje automatycznie model AI z ogłoszeń i skanów, więc mogą zawierać błędy lub braki. Zawsze sprawdź oryginalne ogłoszenie (link przy każdym polowaniu). Brak polowania na liście nie oznacza, że go nie będzie. Właściciel gruntu może zgłosić sprzeciw wobec polowania do Wójta, najpóźniej 3 dni przed jego początkiem.</div>
 </main>
 <script>
-var FORM_URL="https://forms.gle/ZLsfNDW4ScpgPJYS9",PREFILL="",G={};
+var FORM_URL="",PREFILL="",G={};
 var RANGES=[["up","Nadchodzące"],["7","Najbliższe 7 dni"],["30","Najbliższe 30 dni"],["past","Minione"]],range="up",all=[];
 function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
 function norm(s){return String(s||"").toLowerCase().replace(/ł/g,"l").normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
@@ -67,6 +67,7 @@ function card(h,past){
   var s=el("div",null,"l");s.appendChild(el("span","Źródło: "));
   h.src.forEach(function(x,i){if(i)s.appendChild(document.createTextNode(", "));var a=el("a","ogłoszenie ("+x.g+")");a.href=x.u;a.target="_blank";a.rel="noopener";s.appendChild(a)});
   d.appendChild(s);return d}
+function skeys(o){return Object.keys(o).sort(function(a,b){return o[a].name.localeCompare(o[b].name,"pl")})}
 function core(g){return norm(g.name.replace(/\([^)]*\)/g,"")).trim()}
 function matched(q){
   if(q.length<3)return[];
@@ -80,8 +81,23 @@ function addCard(raw){
     if(!PREFILL)c.appendChild(el("p","W formularzu wpisz: "+raw,"mu"))}
   return c}
 function statusCard(g){
-  var t=g.status==="ok"?"Brak terminów w wybranym zakresie."+(g.latest?" Najpóźniejszy znany termin: "+g.latest+" (sprawdź „Minione”).":""):g.status==="zablokowane"?"Strony urzędu zabraniają automatycznego odczytu, więc nie ma tu danych.":g.status==="brak_zrodla"?"Nie znaleziono ogłoszeń o polowaniach (urząd może ich nie publikować lub robot jeszcze ich nie znalazł).":"Nie udało się pobrać stron urzędu.";
-  var c=el("div",null,"card");c.appendChild(el("b",g.name));c.appendChild(el("p",t,"mu"));return c}
+  var t=g.status==="ok"?"Brak terminów w wybranym zakresie."+(g.latest?" Najpóźniejszy znany termin: "+g.latest+" (sprawdź „Minione”).":""):g.status==="zablokowane"?"Nie znaleziono ogłoszeń: strony urzędu zabraniają automatycznego odczytu.":g.status==="brak_zrodla"?"Nie znaleziono ogłoszeń o polowaniach ani na stronie urzędu, ani na portalu gov.pl.":"Nie udało się pobrać stron urzędu.";
+  var c=el("div",null,"card");c.appendChild(el("b",g.name));c.appendChild(el("p",t,"mu"));
+  if(g.status!=="ok"&&!g.fallback_for){
+    var nb=g.neighbors,today=iso(new Date());
+    if(!nb){c.appendChild(el("p","Szukamy danych w sąsiednich gminach. Sprawdź ponownie za dzień lub dwa.","mu"));return c}
+    var names=[],list=[];
+    (nb.ids||[]).forEach(function(id){var n=G[id];if(!n)return;names.push(n.name);(n.hunts||[]).forEach(function(h){if(h.data>=today)list.push({h:h,g:n.name})})});
+    list.sort(function(a,b){return a.h.data<b.h.data?-1:1});
+    c.appendChild(el("p","Najbliższe dane z sąsiednich gmin"+(nb.powiat?" (powiat "+nb.powiat+")":"")+(names.length?": "+names.join(", "):"")+". Obwody łowieckie przekraczają granice gmin, więc te polowania mogą dotyczyć także Twojego terenu. Sprawdź obwód i miejsce w ogłoszeniu.","mu"));
+    if(!names.length)c.appendChild(el("p","Dane z sąsiednich gmin jeszcze się nie pojawiły. Sprawdź ponownie za dzień lub dwa.","mu"));
+    else if(!list.length)c.appendChild(el("p","W tych gminach nie ma teraz zapowiedzianych polowań.","mu"));
+    list.slice(0,8).forEach(function(x){
+      var d=el("div",null,"hunt");d.appendChild(el("b",longDate(x.h.data)+" · "+x.g));
+      line(d,"Godziny",x.h.godziny);line(d,"Koło łowieckie",x.h.kolo);line(d,"Obwód łowiecki",x.h.obwod);line(d,"Miejsce",x.h.miejsce);
+      if(x.h.zrodlo&&x.h.zrodlo.indexOf("http")===0){var s=el("div",null,"l");s.appendChild(el("span","Źródło: "));var a=el("a","ogłoszenie");a.href=x.h.zrodlo;a.target="_blank";a.rel="noopener";s.appendChild(a);d.appendChild(s)}
+      c.appendChild(d)})}
+  return c}
 function render(){
   var raw=document.getElementById("q").value.trim(),q=norm(raw),today=iso(new Date()),out=document.getElementById("list");out.textContent="";
   var ms=matched(q);
@@ -99,9 +115,9 @@ function render(){
 function loadCfg(){return fetch("config.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(c){if(c&&c.form_url)FORM_URL=c.form_url;if(c&&c.form_prefill_url)PREFILL=c.form_prefill_url}).catch(function(){})}
 function places(d){
   var pl=document.getElementById("pl"),today=iso(new Date());pl.textContent="";
-  Object.keys(d.gminy).forEach(function(k){var g=d.gminy[k],n=(g.hunts||[]).length,up=(g.hunts||[]).filter(function(h){return h.data>=today}).length,r=el("div",null,"l");
-    r.appendChild(el("b",g.name+": "));
-    r.appendChild(document.createTextNode(g.status==="ok"?n+" polowań w bazie, w tym nadchodzących: "+up+(g.latest?" (najpóźniejszy znany termin: "+g.latest+")":""):g.status==="zablokowane"?"strony urzędu zabraniają automatycznego odczytu, więc nie ma tu danych.":g.status==="brak_zrodla"?"nie znaleziono ogłoszeń o polowaniach (urząd może ich nie publikować lub robot jeszcze ich nie znalazł)":"nie udało się pobrać stron urzędu"));
+  skeys(d.gminy).forEach(function(k){var g=d.gminy[k],n=(g.hunts||[]).length,up=(g.hunts||[]).filter(function(h){return h.data>=today}).length,r=el("div",null,"l");
+    r.appendChild(el("b",g.name+(g.fallback_for&&G[g.fallback_for]?" (sąsiednia dla: "+G[g.fallback_for].name+")":"")+": "));
+    r.appendChild(document.createTextNode(g.status==="ok"?n+" polowań w bazie, w tym nadchodzących: "+up+(g.latest?" (najpóźniejszy znany termin: "+g.latest+")":""):g.status==="zablokowane"?"strony urzędu zabraniają automatycznego odczytu, więc nie ma tu danych.":g.status==="brak_zrodla"?"nie znaleziono ogłoszeń ani na stronie urzędu, ani na gov.pl"+(g.neighbors?"; pokazujemy dane z sąsiednich gmin":""):"nie udało się pobrać stron urzędu"));
     if(g.status==="zablokowane"){r.appendChild(document.createTextNode(" Sprawdź ręcznie: "));(g.blocked||[]).filter(function(u){return u.indexOf("http")===0}).slice(0,2).forEach(function(u,i){if(i)r.appendChild(document.createTextNode(", "));var a=el("a","strona urzędu");a.href=u;a.target="_blank";a.rel="noopener";r.appendChild(a)})}
     pl.appendChild(r)});
   var a=document.getElementById("add");a.textContent="";
@@ -112,7 +128,7 @@ function chips(){
   RANGES.forEach(function(r){var b=el("button",r[1],range===r[0]?"on":"");b.onclick=function(){range=r[0];chips();render()};c.appendChild(b)})}
 document.getElementById("q").oninput=render;chips();
 fetch("data/hunts.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
-  all=merge(d);G=d.gminy;var dl=document.getElementById("dl");Object.keys(d.gminy).forEach(function(k){var o=document.createElement("option");o.value=d.gminy[k].name;dl.appendChild(o)});document.getElementById("upd").textContent="Dane z "+new Date(d.generated).toLocaleDateString("pl-PL")+" · miejscowości: "+Object.keys(d.gminy).map(function(k){return d.gminy[k].name}).join(", ")+".";render();loadCfg().then(function(){places(d)})
+  all=merge(d);G=d.gminy;var dl=document.getElementById("dl");skeys(d.gminy).forEach(function(k){var o=document.createElement("option");o.value=d.gminy[k].name;dl.appendChild(o)});document.getElementById("upd").textContent="Dane z "+new Date(d.generated).toLocaleDateString("pl-PL")+" · miejscowości: "+skeys(d.gminy).filter(function(k){return !d.gminy[k].fallback_for}).map(function(k){return d.gminy[k].name}).join(", ")+".";render();loadCfg().then(function(){places(d)})
 }).catch(function(){document.getElementById("list").appendChild(el("div","Nie udało się wczytać danych (data/hunts.json).","card"))});
 </script>
 </body>
