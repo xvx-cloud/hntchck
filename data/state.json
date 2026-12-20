@@ -1919,5 +1919,4290 @@
    "checked": "2026-12-18"
   }
  },
- "bachus": {}
+ "bachus": {
+  "https://samorzad.gov.pl/attachment/219b5e44-a337-4edf-bfd4-ed240eb86a1e": {
+   "sha": "a68f7958ce62224386ce751efbf775755ffb2ce63c13275a4f47dac5ea5c495f",
+   "title": "Plan polowań Koła Łowieckiego Nr 23 \"Szarak\" w Chełmie na sezon 2026/2027\nUntitled​_1.pdf\n0.71MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+    "obwod": null,
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "07:30-14:00",
+      "miejsce": "149: Las Czułczyce 1, 149: Las Czułczyce 2, 149: Las Czułczyce 3, 149: Las Czułczyce 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "07:00-14:00",
+      "miejsce": "180: obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-05",
+      "godziny": "07:00-14:00",
+      "miejsce": "198: pola i las obwód 198",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": "07:00-14:00",
+      "miejsce": "180: obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": "07:00-14:00",
+      "miejsce": "163: pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "07:00-14:00",
+      "miejsce": "149: Las Czułczyce 1, 149: Las Czułczyce 2, 149: Las Czułczyce 3, 149: Las Czułczyce 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-02",
+      "godziny": "07:00-14:00",
+      "miejsce": "180: obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-09",
+      "godziny": "07:00-14:00",
+      "miejsce": "198: Las 1, 198: Las 2",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-06",
+      "godziny": "07:00-14:00",
+      "miejsce": "163: pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/9d0e8483-163d-4773-aa76-77e78c99274c": {
+   "sha": "28d2edbd9b16e79564e537ee6b5047afb9885b15e1cdc748a72a34e10c5eeffa",
+   "title": "Plan polowań zbiorowych \"Szarak\" - Sezon 2024/2025\nskan​_​_2024-10-07​_09-14-29-129​_0001.pdf\n0.47MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+    "obwod": null,
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-11-09",
+      "godziny": "08:00-13:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-11-16",
+      "godziny": "08:00-14:00",
+      "miejsce": "obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-11-23",
+      "godziny": "08:00-14:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-11-30",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-12-07",
+      "godziny": "08:00-14:00",
+      "miejsce": "obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-12-14",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las obwód 198",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-12-21",
+      "godziny": "08:00-13:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-01-04",
+      "godziny": "08:00-13:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-01-11",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-01-18",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las obwód 198",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-01-25",
+      "godziny": "08:00-14:00",
+      "miejsce": "obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-02-01",
+      "godziny": "08:00-14:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-02-08",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las obwód 198",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-02-15",
+      "godziny": "08:00-14:00",
+      "miejsce": "obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/2892402b-1e12-4dce-a9b6-4c419d21103a": {
+   "sha": "68a1d0a4212ef10d0748d361112f80e064fb940c3c9cd4abf4da9229551c7986",
+   "title": "Plan polowań Koła Łowieckiego Nr 23 \"Szarak\" w Chełmie na sezon 2025/2026\nPlan​_polowań​_zbiorowych​_​_​_Szarak.pdf\n0.08MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-08",
+      "godziny": "07:30-13:00",
+      "miejsce": "Las Czułczyce 1; Las Czułczyce 3; Las Czułczyce 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '149-', bez nazwy obwodu."
+     },
+     {
+      "data": "2025-11-16",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Rybie; Marysin; Zagroda; Las Depułtycze",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '163-', bez nazwy obwodu."
+     },
+     {
+      "data": "2025-11-22",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Alojzów - Szwedzkie; Olejarska",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '180-', bez nazwy obwodu."
+     },
+     {
+      "data": "2025-11-30",
+      "godziny": "07:30-14:00",
+      "miejsce": "Majdan Ostrowski; Kol. Ostrów; Las 1; Las 2",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '198-', bez nazwy obwodu."
+     },
+     {
+      "data": "2025-12-06",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Stańków 2; Las Stańków 3; Las Stańków 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '149-', bez nazwy obwodu."
+     },
+     {
+      "data": "2025-12-14",
+      "godziny": "07:30-14:00",
+      "miejsce": "Huta; Stadarnia; Kol. Partyzantów; Wojsławice; Rozięcin; Majdan Nowy",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '198-', bez nazwy obwodu."
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "07:30-13:00",
+      "miejsce": "Zalisie; Las Czułczyce 1; Las Czułczyce 2; Las Czułczyce 3; Las Czułczyce 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '149-', bez nazwy obwodu."
+     },
+     {
+      "data": "2025-12-28",
+      "godziny": "07:00-14:00",
+      "miejsce": "Ludwinów; Zagroda; Weremowice; Marysin; Karier",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '163-', bez nazwy obwodu."
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": "07:30-14:00",
+      "miejsce": "Kol. Plisków; Las Sielec; Olejarska",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '180-', bez nazwy obwodu."
+     },
+     {
+      "data": "2026-01-11",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las 1; Las 2; Majdan Ostrowski; Kol. Ostrów",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '198-', bez nazwy obwodu."
+     },
+     {
+      "data": "2026-01-17",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Stańków 1; Las Stańków 2; Las Stańków 3; Las Stańków 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '149-', bez nazwy obwodu."
+     },
+     {
+      "data": "2026-01-25",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Alojzów - Szwedzkie; Olejarska",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '180-', bez nazwy obwodu."
+     },
+     {
+      "data": "2026-01-31",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las 1; Las 2; Majdan Ostrowski; Kol. Ostrów",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '198-', bez nazwy obwodu."
+     },
+     {
+      "data": "2026-02-08",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Rybie; Marysin; Zagroda",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '163-', bez nazwy obwodu."
+     },
+     {
+      "data": "2026-02-14",
+      "godziny": "07:30-14:00",
+      "miejsce": "Janówka; Leśniowice; Rakołupy; Olejarska; Teresin 2; Kumów",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisany jako '180-', bez nazwy obwodu. Pozycja 15 jest na drugiej stronie dokumentu."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/4f298513-9e24-43c5-b643-5f6b290ddac6": {
+   "sha": "be5fe1ebdfa06c5703cebe27e00fee3ce44384ab656176eb0472e523701aeca3",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 85 \"Sokół\" w Chełmie\nsokol.pdf\n0.08MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+    "obwod": "134",
+    "sezon": "2023/2024",
+    "polowania": [
+     {
+      "data": "2023-10-28",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Sobota. Polowanie zbiorowe. Zwierzyna gruba, drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2023-11-25",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Sobota. Polowanie zbiorowe. W kolumnie numeru obwodu OCR odczytał „131”, ale miejsce wskazuje obwód 134. Zwierzyna gruba, drobna, drapieżniki, zając, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2023-12-16",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "srednia",
+      "uwaga": "Sobota. Data i godziny są zniekształcone przez OCR (data „16. i 2.2023”, godziny „~:3(M5:30”), odczytane jako 16.12.2023 i 7:30-15:30. Zwierzyna gruba, drobna, drapieżniki, zając, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": null,
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "niska",
+      "uwaga": "Sobota. Data jest nieczytelna (OCR: „0.01.7024”). Widać tylko, że to styczeń 2024, a dzień jest nieznany. Godziny są zniekształcone (OCR: „~:30 15:30”). Zwierzyna gruba, drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-01-27",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Sobota. Polowanie zbiorowe. Zwierzyna gruba, drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-02-17",
+      "godziny": "7:30-15:30",
+      "miejsce": "teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Sobota. Polowanie zbiorowe. Drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-02-18",
+      "godziny": "7:30-15:30",
+      "miejsce": "teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "srednia",
+      "uwaga": "Niedziela. Data jest zniekształcona przez OCR („183)2.2024”), odczytana jako 18.02.2024. Polowanie zbiorowe. Drapieżniki, IGO. Poszukiwanie padłych dzików."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/20db52e6-9fc9-43b7-af35-a9a98fd85619": {
+   "sha": "d5f8f95d6374e75686ded66f07efed094f7ed9258009a2f71779c7dadcc1ea72",
+   "title": "Plan polowań zbiorowych w sezonie 2024/2025\nScan2024-10-05​_185910.pdf\n0.57MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+    "obwod": "134",
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-10-26",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Prowadzący: Paweł Werema, pomocnik: Paweł Zawiślak. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-10-27",
+      "godziny": "07:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (niedziela). Prowadzący: Paweł Werema, pomocnik: Paweł Zawiślak. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-11-30",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Prowadzący: Łukasz Suchoń, pomocnik: Marcin Bakaj. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-01-11",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Prowadzący: Piotr Lipczyński, pomocnik: Zbigniew Latusek. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-01-12",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (niedziela). Prowadzący: Piotr Lipczyński, pomocnik: Zbigniew Latusek. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-02-15",
+      "godziny": "7:30-15:30",
+      "miejsce": "teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (sobota). Prowadzący: Piotr Oreszczuk, pomocnik: Piotr Surowiec. Zwierzyna do pozyskania: drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-02-16",
+      "godziny": "7:30-15:30",
+      "miejsce": "teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (niedziela). Prowadzący: Piotr Oreszczuk, pomocnik: Piotr Surowiec. Zwierzyna do pozyskania: drapieżniki, IGO. Poszukiwanie padłych dzików."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/b5b4ac34-f931-4a3e-afe3-ee68452ade8e": {
+   "sha": "aaa1db98056e53d055b52f72dd5bccb19b1402b74583b88e27570c5d215e922d",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 85 \"Sokół\" w Chełmie - sezon 2025/2026\nplan​_polowań​_zbiorowych.pdf\n0.06MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-10-18",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe"
+     },
+     {
+      "data": "2025-10-25",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe"
+     },
+     {
+      "data": "2025-11-08",
+      "godziny": "7:30-15:30",
+      "miejsce": "Stanica Rudka, teren obwodu 148",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "148",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie Hubertowskie"
+     },
+     {
+      "data": "2025-11-15",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Pierwszy numer obwodu jest w tekście zniekształcony („U l”), odczytany jako 111 na podstawie pozostałych wierszy."
+     },
+     {
+      "data": "2025-11-22",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe"
+     },
+     {
+      "data": "2025-11-29",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe"
+     },
+     {
+      "data": "2025-12-06",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe"
+     },
+     {
+      "data": "2025-12-13",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe"
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy Strzelnicy w Sawinie, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie Wigilijne"
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": "7:30-15:30",
+      "miejsce": "Wiata w Lisznie, teren obwodu 165",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie Noworoczne"
+     },
+     {
+      "data": "2026-01-10",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Pierwszy numer obwodu jest w tekście zniekształcony („III”), odczytany jako 111 na podstawie pozostałych wierszy."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. W dokumencie podano 14.02.2025r. (sobota), co nie pasuje do sezonu 2025/2026. Rok jest niejednoznaczny, więc data jest ustawiona na null."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "134",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. W dokumencie podano 14.02.2025r. (sobota), co nie pasuje do sezonu 2025/2026. Rok jest niejednoznaczny, więc data jest ustawiona na null."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "148",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. W dokumencie podano 14.02.2025r. (sobota), co nie pasuje do sezonu 2025/2026. Rok jest niejednoznaczny, więc data jest ustawiona na null."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "165",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. W dokumencie podano 14.02.2025r. (sobota), co nie pasuje do sezonu 2025/2026. Rok jest niejednoznaczny, więc data jest ustawiona na null."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. W dokumencie podano 15.02.2025R. (niedziela), co nie pasuje do sezonu 2025/2026. Rok jest niejednoznaczny, więc data jest ustawiona na null. Numer obwodu jest w tekście zniekształcony („U l”), odczytany jako 111."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "134",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. W dokumencie podano 15.02.2025R. (niedziela), co nie pasuje do sezonu 2025/2026. Rok jest niejednoznaczny, więc data jest ustawiona na null."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "148",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. W dokumencie podano 15.02.2025R. (niedziela), co nie pasuje do sezonu 2025/2026. Rok jest niejednoznaczny, więc data jest ustawiona na null."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "165",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. W dokumencie podano 15.02.2025R. (niedziela), co nie pasuje do sezonu 2025/2026. Rok jest niejednoznaczny, więc data jest ustawiona na null."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/7347d3c1-b57e-4456-8414-c147bd1c95b9": {
+   "sha": "ed6a059f8de0bc586b7b6607598d5f609fc30dd6d38d51898a3831bb721423c9",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 86 \"Szpak\" w Woli Uhruskiej\nkolo​_szpak.pdf\n0.07MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej ZO Chełm",
+    "obwod": null,
+    "sezon": "2023/2024",
+    "polowania": [
+     {
+      "data": "2023-10-28",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu (121-:). Nazwa obwodu i miejsce polowania są nieczytelne."
+     },
+     {
+      "data": "2023-10-29",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Data w OCR zapisana jako '29 J 0.2023', odczytana jako 29.10.2023. Numer obwodu odczytany z zaszumionego skanu (133-:)."
+     },
+     {
+      "data": "2023-11-04",
+      "godziny": "08:00-15:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Godzina zakończenia 15:00 (w pozostałych wierszach 15:30), tak jak w dokumencie. Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": "2023-11-12",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "niska",
+      "uwaga": "Numer obwodu w OCR to '12 i-:', czyli niepewny odczyt 121. Data zapisana jako '12.1 1.2023'."
+     },
+     {
+      "data": "2023-11-19",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": "2023-11-26",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu. Data zapisana jako '26.1 1.2023'."
+     },
+     {
+      "data": "2023-12-03",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": null,
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "niska",
+      "uwaga": "Pozycja 8: data nieczytelna w OCR ('ri csri'), więc nie została odgadnięta. Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": "2023-12-17",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu. Data zapisana jako '17.12,2023'."
+     },
+     {
+      "data": "2023-12-23",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": "2023-12-30",
+      "godziny": null,
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "niska",
+      "uwaga": "Godzina rozpoczęcia nieczytelna w OCR ('(39:00'), zakończenia 15:30. Nie podano godzin, bo początek jest niepewny."
+     },
+     {
+      "data": "2024-01-07",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": "2024-01-14",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": "2024-01-21",
+      "godziny": "08:30-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": "Godzina rozpoczęcia 08:30 (w pozostałych wierszach 08:00), tak jak w dokumencie. Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": "2024-01-28",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Data w OCR zapisana jako '28 i) 1.2024', odczytana jako 28.01.2024. Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": "2024-02-03",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu."
+     },
+     {
+      "data": "2024-02-04",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu odczytany z zaszumionego skanu."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/34aae3f4-2feb-4dec-a2e9-5a69d4531742": {
+   "sha": "58f7b20f9181ee027b7056dea212866a0a9e335debe358323f95b8cdf6e22908",
+   "title": "Zaplanowane dodatkowe polowanie zbiorowe Koła Łowieckiego Nr 86 \"Szpak\" w Woli Uhruskiej \nZaplanowane​_dodatkowe​_polowanie​_zbiorowe​_na​_drapieżniki.pdf\n0.18MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 86 \"SZPAK\" w Woli Uhruskiej",
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2026-02-15",
+      "godziny": "08:00-15:30",
+      "miejsce": "Józefów (domek myśliwski); obwody/miejscowości: 133--Uhrusk, Łukówek, Ruda; 121--Bytyń, Majdan Stuleński, Stulno",
+      "kolo": "Koło Łowieckie Nr 86 \"SZPAK\" w Woli Uhruskiej",
+      "obwod": "133--Uhrusk, Łukówek, Ruda; 121--Bytyń, Majdan Stuleński, Stulno",
+      "pewnosc": "wysoka",
+      "uwaga": "Pozycja nr 13, polowanie zbiorowe na drapieżniki. Osoby odpowiedzialne: Sosiński Piotr Tomasz, Młynarski Andrzej. Organizator: Zarząd Koła. Myśliwi zapewniają sobie transport i naganiacza. Sezon 2025/2026 wynika ze znaku pisma L.dz 85/2025/2026. Widoczny jest tylko jeden wiersz tabeli, reszta jest nieczytelna (prześwitująca z drugiej strony kartki). Nagłówki kolumn nie są widoczne, więc przypisanie numerów 133 i 121 do obwodu wynika z układu tabeli."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/44af2c36-bbfa-42ea-a918-128c6aad0623": {
+   "sha": "0b32d02a8a02dafcc3af9ee2de7a72cbe69aa1968f54c905216e88b58ba69258",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 86 \"Szpak\" w Woli Uhruskiej na sezon 2026/2027\nPlan​_polowań​_zbiorowych​_w​_sezonie​_20262027​_KŁ​_nr​_86​_Szpak​_w​_Woli​_Uhruskiej.pdf\n0.63MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+    "obwod": null,
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "08:00-15:00",
+      "miejsce": "Majdan Stuleński, Wola Uhruska, Małoziemce, Stare Stulno, Józefów, Zagrzędy",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": "08:00-15:30",
+      "miejsce": "Stanisławów, Piaski, Mszanka, Mszanna, Bukowa Wielka, Średni Łan, Bukowa Mała, Łukówek, Potoki",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "08:00-15:30",
+      "miejsce": "Kosyń, Zagrzędy, Macoszyn Duży, Macoszyn Mały, Mszanna-Kolonia, Podpakule",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-29",
+      "godziny": "08:00-15:30",
+      "miejsce": "Sawin, Radzanów, Bukowa Mała, Średni Łan, Bukowa Wielka, Piaski",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": "08:00-15:30",
+      "miejsce": "Łowcza-Kolonia, Podpakule, Macoszyn Duży, Macoszyn Mały, Piaski, Mszanna-Kolonia",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": "08:00-15:30",
+      "miejsce": "Bukowa Mała, Łukówek, Potoki",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "08:00-15:30",
+      "miejsce": "Piaski, Mszanka, Mszanna-Kolonia, Podpakule, Macoszyn Duży, Macoszyn Mały, Kosyń, Józefów",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-27",
+      "godziny": "08:00-15:30",
+      "miejsce": "Uhrusk, Łukówek, Bukowa, Radzanówa",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "08:00-15:30",
+      "miejsce": "Stulno, Kosyń, Macoszyn Mały, Macoszyn Duży, Podpakule",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-10",
+      "godziny": "08:00-15:30",
+      "miejsce": "Stanisławów, Piaski, Mszanka, Mszanna, Bukowa Wielka, Średni Łan, Bukowa Mała, Łukówek, Potoki",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-17",
+      "godziny": "08:00-15:30",
+      "miejsce": "Łowcza-Kolonia, Podpakule, Macoszyn Duży, Macoszyn Mały, Piaski, Mszanna-Kolonia",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-24",
+      "godziny": "08:00-15:30",
+      "miejsce": "Sawin, Radzanów, Bukowa Mała, Średni Łan, Bukowa Wielka, Piaski",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-14",
+      "godziny": "08:00-15:00",
+      "miejsce": "Majdan Stuleński, Wola Uhruska, Małoziemce, Stare Stulno, Józefów, Zagrzędy",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/7675709c-59b1-45c6-9b4f-8bca8f7adf5b": {
+   "sha": "4876f70c63b440f21be7494a1270590f0acb0b989908a4881a872a96e8f077e3",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 163 \"Orlik\" w Chełmie 2026/2027\nPlan​_polowañ​_zbiorowych​_WK£​_Nr​_163​_Orlik​_w​_Che³mie​_(1).pdf\n0.14MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowań",
+    "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+    "obwod": null,
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-10-04",
+      "godziny": "7:30-15:30",
+      "miejsce": "WERESZCZE-PODGÓRZE, RUDKA, LAS GÓRY",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 1. Gatunki: dzik, lis, bażant."
+     },
+     {
+      "data": "2026-10-04",
+      "godziny": "7:30-15:30",
+      "miejsce": "STRUPIN M., STRUPIN D. - STRACHOSŁAW",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 2. Gatunki: dzik, lis, bażant."
+     },
+     {
+      "data": "2026-10-18",
+      "godziny": "7:30-15:30",
+      "miejsce": "SAJCZYCE, CZUŁCZYCE",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 3. Gatunki: dzik, lis, bażant."
+     },
+     {
+      "data": "2026-10-18",
+      "godziny": "7:30-15:30",
+      "miejsce": "JÓZEFIN – IGNATÓW, KAMIEŃ",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 4. Gatunki: dzik, lis, bażant."
+     },
+     {
+      "data": "2026-11-07",
+      "godziny": "7:30-15:30",
+      "miejsce": "CZUŁCZYCE SAJCZYCE JAGODNE",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 5. Polowanie hubertowskie - spotkanie. Gatunki: dzik, lis, bażant, zając."
+     },
+     {
+      "data": "2026-11-07",
+      "godziny": "7:30-15:30",
+      "miejsce": "KUMÓW – SIELEC, KRZYWICE - ROŻDŻAŁÓW",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 6. Gatunki: dzik, lis, bażant, zając."
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "7:30-15:30",
+      "miejsce": "WERESZCZE-PODGÓRZE, RUDKA, LAS GÓRY",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 7. Gatunki: dzik, lis, bażant, zając."
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "7:30-15:30",
+      "miejsce": "STRUPIN M., STRUPIN D. - STRACHOSŁAW",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 8. Gatunki: dzik, lis, bażant, zając."
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": "7:30-15:30",
+      "miejsce": "SAJCZYCE, CZUŁCZYCE, LAS SAWIN",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 9. Polowanie wigilijne - spotkanie. Gatunki: dzik, lis, bażant, zając."
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": "7:30-15:30",
+      "miejsce": "KUMÓW – SIELEC, KRZYWICE – ROŻDŻAŁÓW, STRUPIN M.",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 10. Gatunki: dzik, lis, bażant, zając."
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "7:30-15:30",
+      "miejsce": "PARYPSE – STAW, HORODYSZCZE, JAGODNE",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 11. Gatunki: dzik, lis, bażant, zając."
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "7:30-15:30",
+      "miejsce": "STRUPIN M., KAMIEŃ, JÓZEFIN - IGNATÓW",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp 12. Gatunki: dzik, lis, bażant, zając."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "CZUŁCZYCE, JAGODNE, HORODYSZCZE",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "niska",
+      "uwaga": "Lp 15. W dokumencie podano „17 I 2026 niedziela”. Rok 2026 jest sprzeczny z sezonem 2026/2027, a 17.01.2026 nie jest niedzielą, więc to prawdopodobnie błąd w dokumencie. Daty nie ustalono. Gatunki: dzik, lis, bażant."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "JÓZEFIN – IGNATÓW, KAMIEŃ, STRUPIN MAŁY",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "niska",
+      "uwaga": "Lp 16. W dokumencie podano „17 I 2026 niedziela”. Rok jest sprzeczny z sezonem 2026/2027, a 17.01.2026 nie jest niedzielą. Daty nie ustalono. Gatunki: dzik, lis, bażant."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "TEREN CAŁEGO OBWODU",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "niska",
+      "uwaga": "Lp 17. W dokumencie podano „31 I 2026 niedziela”. Rok jest sprzeczny z sezonem 2026/2027, a 31.01.2026 nie jest niedzielą. Daty nie ustalono. Gatunki: dzik, lis, bażant."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "TEREN CAŁEGO OBWODU",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "niska",
+      "uwaga": "Lp 18. W dokumencie podano „31 I 2026 niedziela”. Rok jest sprzeczny z sezonem 2026/2027, a 31.01.2026 nie jest niedzielą. Daty nie ustalono. Gatunki: dzik, lis, bażant."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "TEREN CAŁEGO OBWODU",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "niska",
+      "uwaga": "Lp 21. W dokumencie podano „20 II 2026 sobota”. Rok jest sprzeczny z sezonem 2026/2027, a 20.02.2026 nie jest sobotą. Daty nie ustalono. Gatunki: lis, bażant."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "TEREN CAŁEGO OBWODU",
+      "kolo": "WKŁ NR 163 „ORLIK” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "niska",
+      "uwaga": "Lp 22. W dokumencie podano „21 II 2026 niedziela”. Rok jest sprzeczny z sezonem 2026/2027, a 21.02.2026 nie jest niedzielą. Daty nie ustalono. Gatunki: lis, bażant."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/824308fc-de3e-4af2-b1e4-7f1730c33718": {
+   "sha": "9cc95ff7122e657ac6aae35f821847242f4325066ee3f8d636c830ac81d4dcd6",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 80 \"Budowlani\" w Lublinie\n26-10-2023-11-22-37​_0001.pdf\n0.04MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+    "obwod": "123",
+    "sezon": "2023/2024",
+    "polowania": [
+     {
+      "data": "2023-11-18",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "Nazwa obwodu nie jest podana, w dokumencie widnieje tylko numer 123."
+     },
+     {
+      "data": "2023-11-26",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "Nazwa obwodu nie jest podana, w dokumencie widnieje tylko numer 123."
+     },
+     {
+      "data": "2023-12-09",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "Nazwa obwodu nie jest podana, w dokumencie widnieje tylko numer 123."
+     },
+     {
+      "data": "2023-12-23",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "Nazwa obwodu nie jest podana, w dokumencie widnieje tylko numer 123."
+     },
+     {
+      "data": "2024-01-13",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "Nazwa obwodu nie jest podana, w dokumencie widnieje tylko numer 123."
+     },
+     {
+      "data": "2024-01-21",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "Nazwa obwodu nie jest podana, w dokumencie widnieje tylko numer 123."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/063d1f01-410a-45c3-858a-0129840f36eb": {
+   "sha": "8ea4aa10c8d0ae8feb469a2edf3db1e3b1bb51421e0c31bbc6b06a9b76797349",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 80 \"Budowlani\" w Lublinie na sezon 2025/2026\npolowania​_zbiorowe​_123.pdf\n2.55KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+    "obwod": "123",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-08",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano numer obwodu (123) bez nazwy; po numerze występuje dwukropek, a nazwa nie została podana."
+     },
+     {
+      "data": "2025-11-29",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano numer obwodu (123) bez nazwy; po numerze występuje dwukropek, a nazwa nie została podana."
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano numer obwodu (123) bez nazwy; po numerze występuje dwukropek, a nazwa nie została podana."
+     },
+     {
+      "data": "2026-01-17",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano numer obwodu (123) bez nazwy; po numerze występuje dwukropek, a nazwa nie została podana."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/f5262b83-7687-4f94-af73-2044e8c402bc": {
+   "sha": "4811f3e30e4ccf4385d6e6f5f3c3546f35624b2a2afaf19c0adec23946d5940b",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 50 \"Cietrzew\" w Dubecznie\n26-10-2023-12-42-04​_0001.pdf\n0.32MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": null,
+    "obwod": null,
+    "sezon": "2023/2024",
+    "polowania": []
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/460293e5-14dc-4683-b654-1c25d0da38c8": {
+   "sha": "8c384ad91240b6b232d6b33c3ace4a2647acd6b98a8609e6c72c0cbe648ff9ca",
+   "title": "Plan polowań zbiorowych na sezon 2026/2027 - Koło \"Cietrzew\" w Dubecznie\nPlan​_polowań​_zbiorowych​_Urzędy-1.pdf\n0.09MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie (ZO Chełm)",
+    "obwod": "109, 110",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "07:30-14:00",
+      "miejsce": "Leśnictwo Macoszyn i Leśnictwo Podlaskie",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Pozycja 1. Ta sama data, godziny i miejsce występują w pozycji 2 (możliwy duplikat wpisu w dokumencie)."
+     },
+     {
+      "data": "2026-11-07",
+      "godziny": "07:30-14:00",
+      "miejsce": "Leśnictwo Macoszyn i Leśnictwo Podlaskie",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Pozycja 2. Powtarza dokładnie pozycję 1 (możliwy duplikat)."
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": "07:30-15:00",
+      "miejsce": "Hańsk II, Bukowski Las, Ujazdów, Konstantynówka, Kracie i Kulczyn",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Sosnowo i Helenin",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-28",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Sosnowo, Helenin, Zastawie, Wereszczyn, Sęków i Wielkopole",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": "07:30-15:00",
+      "miejsce": "Las Hański i Las Kulczyński",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": "07:30-15:00",
+      "miejsce": "Leśnictwo Macoszyn i Leśnictwo Podlaskie",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "07:30-15:00",
+      "miejsce": "Las Hański i Las Kulczyński",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-27",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Sosnowo, Helenin, Zastawie, Wereszczyn, Sęków i Wielkopole",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "07:30-15:00",
+      "miejsce": "Las Hański i Las Kulczyński",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-09",
+      "godziny": "07:30-15:00",
+      "miejsce": "Leśnictwo Macoszyn i Leśnictwo Podlaskie",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-17",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-23",
+      "godziny": "07:30-15:00",
+      "miejsce": "Hańsk II, Bukowski Las, Ujazdów, Konstantynówka, Kracie i Kulczyn",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-24",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-30",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-31",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-07",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-13",
+      "godziny": "07:30-15:00",
+      "miejsce": "Hańsk II, Bukowski Las, Ujazdów, Konstantynówka, Kracie i Kulczyn",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-14",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-20",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-27",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-28",
+      "godziny": "07:30-15:00",
+      "miejsce": "Hańsk II, Bukowski Las, Ujazdów, Konstantynówka, Kracie i Kulczyn",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/c22c73e7-2b82-4145-b146-3a06f4516162": {
+   "sha": "f8ceffedcc05a56440c30dcbc7245696bb9cbb2b1609f6da27bc4ca237fb52ca",
+   "title": "Koło Łowieckie Nr 94 \"Żak\"\nkolo​_zak​_94.pdf\n1.16MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie nr 94 „Żak” w Lublinie",
+    "obwod": null,
+    "sezon": "2023/2024",
+    "polowania": [
+     {
+      "data": "2023-11-04",
+      "godziny": null,
+      "miejsce": "Kmiczyn, Dobużek Posadów; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w skanie (zapis „7'0 — 13”). W uwagach: Hubertus."
+     },
+     {
+      "data": "2023-11-11",
+      "godziny": "7:30-15:00",
+      "miejsce": "Petryłów, Serniawy; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2023-11-12",
+      "godziny": "7:30-15:00",
+      "miejsce": "Petryłów, Serniawy; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2023-11-18",
+      "godziny": null,
+      "miejsce": "Steniatyn, Zapust; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w skanie."
+     },
+     {
+      "data": "2023-11-19",
+      "godziny": null,
+      "miejsce": "Steniatyn, Zapust; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w skanie."
+     },
+     {
+      "data": "2023-11-25",
+      "godziny": "7:30-15:00",
+      "miejsce": "Karczunek, Bachus; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2023-11-26",
+      "godziny": "7:30-15:00",
+      "miejsce": "Karczunek, Bachus; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2023-12-01",
+      "godziny": "7:30-15:00",
+      "miejsce": "Kmiczyn, Dobużek Posadów; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2023-12-02",
+      "godziny": "7:30-15:00",
+      "miejsce": "Kmiczyn, Dobużek Posadów; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2023-12-09",
+      "godziny": "7:30-15:00",
+      "miejsce": "Borowa, Łowcza, Wól. Petryłowska; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2023-12-10",
+      "godziny": "7:30-15:00",
+      "miejsce": "Borowa, Łowcza, Wól. Petryłowska; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2023-12-16",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łykoszyn, Zapust, Żulice; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": "W kolumnie uwag przy tym wierszu: „Polowanie Wigilijne” (nie wiadomo, czy dotyczy obu dat)."
+     },
+     {
+      "data": "2023-12-17",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łykoszyn, Zapust, Żulice; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": "W kolumnie uwag przy tym wierszu: „Polowanie Wigilijne” (nie wiadomo, czy dotyczy obu dat)."
+     },
+     {
+      "data": "2023-12-30",
+      "godziny": "7:30-15:00",
+      "miejsce": "Malinówka, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2023-12-31",
+      "godziny": "7:30-15:00",
+      "miejsce": "Malinówka, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-01-06",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łykoszyn, Kol. Steniatyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Skan zniekształcony (godziny „7J0”, nazwa łowiska „Sten iat n y”)."
+     },
+     {
+      "data": "2024-01-07",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łykoszyn, Kol. Steniatyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Skan zniekształcony (godziny „7J0”, nazwa łowiska „Sten iat n y”)."
+     },
+     {
+      "data": "2024-01-13",
+      "godziny": null,
+      "miejsce": "Podpakule, Petr łow y; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w skanie, nazwa łowiska zniekształcona."
+     },
+     {
+      "data": "2024-01-14",
+      "godziny": null,
+      "miejsce": "Podpakule, Petr łow y; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w skanie, nazwa łowiska zniekształcona."
+     },
+     {
+      "data": "2024-01-20",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łaszczow, Kmiczyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-01-21",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łaszczow, Kmiczyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-01-27",
+      "godziny": "7:30-15:00",
+      "miejsce": "Bachus, Podchylenie; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-01-28",
+      "godziny": "7:30-15:00",
+      "miejsce": "Bachus, Podchylenie; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/16510d00-be8d-4462-b837-dbdfa9e4dded": {
+   "sha": "6f5650b5e2eb402bd9a89f1045741bb3a754828decc241e364ee7ecfc45fd1e0",
+   "title": "Plan polowań na sezon 2026/2027 - Koło Łowieckie \"Żak\"\nzałącznik​_do​_planu​_polowań.pdf\n0.03MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 94 „Żak” w Lublinie",
+    "obwod": "122",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": null,
+      "miejsce": "Podpakule, Borowa, Łowcza, Malinówka, Sawin, Podchylinie, Bachus, Wólka Petryłowska, Aleksandrówka, Petryłów, Serniawy",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Załącznik do planu polowań (Lublin, 06.11.2026) rozszerzający plan o dodatkowe łowiska; w dokumencie nie podano godzin."
+     },
+     {
+      "data": "2026-11-14",
+      "godziny": null,
+      "miejsce": "Wólka Petryłowska, Podpakule, Borowa, Łowcza, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 14-15.11.2026 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": null,
+      "miejsce": "Wólka Petryłowska, Podpakule, Borowa, Łowcza, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 14-15.11.2026 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2026-11-28",
+      "godziny": null,
+      "miejsce": "Serniawy, Petryłów, Podpakule, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 28-29.11.2026 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2026-11-29",
+      "godziny": null,
+      "miejsce": "Serniawy, Petryłów, Podpakule, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 28-29.11.2026 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": null,
+      "miejsce": "Serniawy, Podpakule, Petryłów, Bachus, Podchylinie, Aleksandrówka, Borowa, Łowcza, Wólka Petryłowska",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 12-13.12.2026 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": null,
+      "miejsce": "Serniawy, Podpakule, Petryłów, Bachus, Podchylinie, Aleksandrówka, Borowa, Łowcza, Wólka Petryłowska",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 12-13.12.2026 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2027-01-01",
+      "godziny": null,
+      "miejsce": "Serniawy, Łowcza, Petryłów, Aleksandrówka, Borowa, Wólka Petryłowska, Podchylinie, Malinówka, Sawin, Podpakule",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 01-02.01.2027 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2027-01-02",
+      "godziny": null,
+      "miejsce": "Serniawy, Łowcza, Petryłów, Aleksandrówka, Borowa, Wólka Petryłowska, Podchylinie, Malinówka, Sawin, Podpakule",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 01-02.01.2027 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2027-01-15",
+      "godziny": null,
+      "miejsce": "Serniawy, Aleksandrówka, Malinówka, Borowa, Łowcza, Sawin, Wólka Petryłowska, Bachus, Podchylinie",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 15-16.01.2027 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2027-01-16",
+      "godziny": null,
+      "miejsce": "Serniawy, Aleksandrówka, Malinówka, Borowa, Łowcza, Sawin, Wólka Petryłowska, Bachus, Podchylinie",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 15-16.01.2027 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2027-01-29",
+      "godziny": null,
+      "miejsce": "Serniawy, Petryłów, Bachus, Malinówka, Borowa, Łowcza, Wólka Petryłowska, Podpakule",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 29-30.01.2027 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     },
+     {
+      "data": "2027-01-30",
+      "godziny": null,
+      "miejsce": "Serniawy, Petryłów, Bachus, Malinówka, Borowa, Łowcza, Wólka Petryłowska, Podpakule",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podano zakres dat 29-30.01.2027 r. z jedną listą łowisk; rozdzielono na pojedyncze dni."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/076cbdc8-7df2-46c9-8d31-f07ce84527e7": {
+   "sha": "fbdc8ee94fc6992d319f34f80c5ac51dc862a4302359f755a913a704b43e2b6a",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 94 \"Żak\" przy Uniwersytecie Przyrodniczym w Lublinie\nPlan​_polowań​_​_Żak.pdf\n0.85MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie nr 94 \"Zak\" przy Uniwersytecie Przyrodniczym w Lublinie",
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-08",
+      "godziny": null,
+      "miejsce": "Bachus, Serniawy, Podpakule, Petryłów; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "W uwagach: Hubertus (Tradycyjne Polowanie Hubertowskie wg załącznika). Godziny w załączniku są nieczytelne."
+     },
+     {
+      "data": "2025-11-15",
+      "godziny": "7:30-15:00",
+      "miejsce": "Petryłów, Serniawy; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu nie jest wprost przy tym wierszu, wynika z załącznika (15-16.11.2025 dla obwodu 122). Godziny odczytane z OCR."
+     },
+     {
+      "data": "2025-11-16",
+      "godziny": "7:30-15:00",
+      "miejsce": "Petryłów, Serniawy; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu nie jest wprost przy tym wierszu, wynika z załącznika. Godziny odczytane z OCR."
+     },
+     {
+      "data": "2025-11-22",
+      "godziny": "7:00-15:00",
+      "miejsce": "Steniatyn, Zapust; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny słabo czytelne w OCR."
+     },
+     {
+      "data": "2025-11-23",
+      "godziny": "7:00-15:00",
+      "miejsce": "Steniatyn, Zapust; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny słabo czytelne w OCR."
+     },
+     {
+      "data": "2025-11-29",
+      "godziny": "7:30-15:00",
+      "miejsce": "Borowa, Łowcza, Wólka Petryłowska; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu wynika z załącznika (29-30.11.2025 dla obwodu 122)."
+     },
+     {
+      "data": "2025-11-30",
+      "godziny": "7:30-15:00",
+      "miejsce": "Borowa, Łowcza, Wólka Petryłowska; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu wynika z załącznika."
+     },
+     {
+      "data": "2025-12-06",
+      "godziny": "7:00-15:00",
+      "miejsce": "Łykoszyn, Zapust, Żulice; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu nieczytelny w OCR. Godziny słabo czytelne."
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "7:00-15:00",
+      "miejsce": "Łykoszyn, Zapust, Żulice; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu nieczytelny w OCR. Godziny słabo czytelne."
+     },
+     {
+      "data": "2025-12-13",
+      "godziny": "7:30-15:00",
+      "miejsce": "Malinówka, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-12-14",
+      "godziny": "7:30-15:00",
+      "miejsce": "Malinówka, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "7:00-15:00",
+      "miejsce": "Łykoszyn - Kol. Steniatyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "W uwagach: Polowanie Wigilijne, nie wiadomo, którego dnia (20 czy 21.12). Numer obwodu nieczytelny w OCR."
+     },
+     {
+      "data": "2025-12-21",
+      "godziny": "7:00-15:00",
+      "miejsce": "Łykoszyn - Kol. Steniatyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "W uwagach: Polowanie Wigilijne, nie wiadomo, którego dnia (20 czy 21.12). Numer obwodu nieczytelny w OCR."
+     },
+     {
+      "data": "2025-12-27",
+      "godziny": "7:00-15:00",
+      "miejsce": "Bachus - Karczunek; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "W uwagach: Polowanie Noworoczne. Godziny słabo czytelne w OCR."
+     },
+     {
+      "data": "2025-12-28",
+      "godziny": "7:00-15:00",
+      "miejsce": "Bachus - Karczunek; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "W uwagach: Polowanie Noworoczne. Godziny słabo czytelne w OCR."
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łaszczów, Kmiczyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny odczytane z OCR."
+     },
+     {
+      "data": "2026-01-04",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łaszczów, Kmiczyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny odczytane z OCR."
+     },
+     {
+      "data": "2026-01-10",
+      "godziny": "7:00-15:00",
+      "miejsce": "Podpakule, Petryłów; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny słabo czytelne w OCR."
+     },
+     {
+      "data": "2026-01-11",
+      "godziny": "7:00-15:00",
+      "miejsce": "Podpakule, Petryłów; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny słabo czytelne w OCR."
+     },
+     {
+      "data": "2026-01-17",
+      "godziny": null,
+      "miejsce": "Kmiczyn, Dobużek, Posadów; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w OCR."
+     },
+     {
+      "data": "2026-01-18",
+      "godziny": null,
+      "miejsce": "Kmiczyn, Dobużek, Posadów; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w OCR."
+     },
+     {
+      "data": "2026-01-24",
+      "godziny": null,
+      "miejsce": "Podchylinie, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nie występują w odczytanym tekście."
+     },
+     {
+      "data": "2026-01-25",
+      "godziny": null,
+      "miejsce": "Podchylinie, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nie występują w odczytanym tekście."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  }
+ },
+ "sawin": {
+  "https://samorzad.gov.pl/attachment/219b5e44-a337-4edf-bfd4-ed240eb86a1e": {
+   "sha": "a68f7958ce62224386ce751efbf775755ffb2ce63c13275a4f47dac5ea5c495f",
+   "title": "Plan polowań Koła Łowieckiego Nr 23 \"Szarak\" w Chełmie na sezon 2026/2027\nUntitled​_1.pdf\n0.71MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+    "obwod": null,
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "07:30-14:00",
+      "miejsce": "149: Las Czułczyce 1, 149: Las Czułczyce 2, 149: Las Czułczyce 3, 149: Las Czułczyce 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "07:00-14:00",
+      "miejsce": "180: obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-05",
+      "godziny": "07:00-14:00",
+      "miejsce": "198: pola i las obwód 198",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": "07:00-14:00",
+      "miejsce": "180: obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": "07:00-14:00",
+      "miejsce": "163: pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "07:00-14:00",
+      "miejsce": "149: Las Czułczyce 1, 149: Las Czułczyce 2, 149: Las Czułczyce 3, 149: Las Czułczyce 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-02",
+      "godziny": "07:00-14:00",
+      "miejsce": "180: obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-09",
+      "godziny": "07:00-14:00",
+      "miejsce": "198: Las 1, 198: Las 2",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-06",
+      "godziny": "07:00-14:00",
+      "miejsce": "163: pola i las",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/9d0e8483-163d-4773-aa76-77e78c99274c": {
+   "sha": "28d2edbd9b16e79564e537ee6b5047afb9885b15e1cdc748a72a34e10c5eeffa",
+   "title": "Plan polowań zbiorowych \"Szarak\" - Sezon 2024/2025\nskan​_​_2024-10-07​_09-14-29-129​_0001.pdf\n0.47MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+    "obwod": null,
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-11-09",
+      "godziny": "08:00-13:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-11-16",
+      "godziny": "08:00-14:00",
+      "miejsce": "obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-11-23",
+      "godziny": "08:00-14:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-11-30",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-12-07",
+      "godziny": "08:00-14:00",
+      "miejsce": "obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-12-14",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las obwód 198",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2024-12-21",
+      "godziny": "08:00-13:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-01-04",
+      "godziny": "08:00-13:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-01-11",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-01-18",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las obwód 198",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-01-25",
+      "godziny": "08:00-14:00",
+      "miejsce": "obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-02-01",
+      "godziny": "08:00-14:00",
+      "miejsce": "Las Czułczyce",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-02-08",
+      "godziny": "08:00-14:00",
+      "miejsce": "pola i las obwód 198",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2025-02-15",
+      "godziny": "08:00-14:00",
+      "miejsce": "obwód 180 pola i las",
+      "kolo": "Koło Łowieckie Nr 23 \"Szarak\" w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/2892402b-1e12-4dce-a9b6-4c419d21103a": {
+   "sha": "68a1d0a4212ef10d0748d361112f80e064fb940c3c9cd4abf4da9229551c7986",
+   "title": "Plan polowań Koła Łowieckiego Nr 23 \"Szarak\" w Chełmie na sezon 2025/2026\nPlan​_polowań​_zbiorowych​_​_​_Szarak.pdf\n0.08MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-08",
+      "godziny": "07:30-13:00",
+      "miejsce": "Las Czułczyce 1; Las Czułczyce 3; Las Czułczyce 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (149-:) bez nazwy."
+     },
+     {
+      "data": "2025-11-16",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Rybie; Marysin; Zagroda; Las Depułtycze",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (163-:) bez nazwy."
+     },
+     {
+      "data": "2025-11-22",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Alojzów - Szwedzkie; Olejarska",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (180-:) bez nazwy."
+     },
+     {
+      "data": "2025-11-30",
+      "godziny": "07:30-14:00",
+      "miejsce": "Majdan Ostrowski; Kol. Ostrów; Las 1; Las 2",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (198-:) bez nazwy."
+     },
+     {
+      "data": "2025-12-06",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Stańków 2; Las Stańków 3; Las Stańków 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (149-:) bez nazwy."
+     },
+     {
+      "data": "2025-12-14",
+      "godziny": "07:30-14:00",
+      "miejsce": "Huta; Stadarnia; Kol. Partyzantów; Wojsławice; Rozięcin; Majdan Nowy",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (198-:) bez nazwy."
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "07:30-13:00",
+      "miejsce": "Zalisie; Las Czułczyce 1; Las Czułczyce 2; Las Czułczyce 3; Las Czułczyce 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (149-:) bez nazwy."
+     },
+     {
+      "data": "2025-12-28",
+      "godziny": "07:00-14:00",
+      "miejsce": "Ludwinów; Zagroda; Weremowice; Marysin; Karier",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (163-:) bez nazwy."
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": "07:30-14:00",
+      "miejsce": "Kol. Plisków; Las Sielec; Olejarska",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (180-:) bez nazwy."
+     },
+     {
+      "data": "2026-01-11",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las 1; Las 2; Majdan Ostrowski; Kol. Ostrów",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (198-:) bez nazwy."
+     },
+     {
+      "data": "2026-01-17",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Stańków 1; Las Stańków 2; Las Stańków 3; Las Stańków 4",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "149",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (149-:) bez nazwy."
+     },
+     {
+      "data": "2026-01-25",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Alojzów - Szwedzkie; Olejarska",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (180-:) bez nazwy."
+     },
+     {
+      "data": "2026-01-31",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las 1; Las 2; Majdan Ostrowski; Kol. Ostrów",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "198",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (198-:) bez nazwy."
+     },
+     {
+      "data": "2026-02-08",
+      "godziny": "07:30-14:00",
+      "miejsce": "Las Rybie; Marysin; Zagroda",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "163",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (163-:) bez nazwy."
+     },
+     {
+      "data": "2026-02-14",
+      "godziny": "07:30-14:00",
+      "miejsce": "Janówka; Leśniowice; Rakołupy; Olejarska; Teresin 2; Kumów",
+      "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
+      "obwod": "180",
+      "pewnosc": "wysoka",
+      "uwaga": "Dokument podaje tylko numer obwodu (180-:) bez nazwy."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/4f298513-9e24-43c5-b643-5f6b290ddac6": {
+   "sha": "be5fe1ebdfa06c5703cebe27e00fee3ce44384ab656176eb0472e523701aeca3",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 85 \"Sokół\" w Chełmie\nsokol.pdf\n0.08MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+    "obwod": "134",
+    "sezon": "2023/2024",
+    "polowania": [
+     {
+      "data": "2023-10-28",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO; poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2023-11-25",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). W kolumnie numeru obwodu skan odczytuje „131”, ale w opisie miejsca jest „obwód 134”. Przyjęto 134. Zwierzyna gruba, drobna, drapieżniki, zając, IGO; poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2023-12-16",
+      "godziny": null,
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "srednia",
+      "uwaga": "Data jest zniekształcona w skanie („16. i 2.2023”). Odczytano jako 16.12.2023, co zgadza się z oznaczeniem „Sobota”. Godziny są nieczytelne (widoczne tylko fragmenty „:30–15:30”), więc ustawiono null. Zwierzyna gruba, drobna, drapieżniki, zając, IGO; poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": null,
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "niska",
+      "uwaga": "Data jest nieczytelna („0.01.7024”, sobota). Widać miesiąc 01 i rok 2024, ale dzień jest niepewny. Godziny są niepełne („~:30 15:30”). Zwierzyna gruba, drobna, drapieżniki, IGO; poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-01-27",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO; poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-02-17",
+      "godziny": "7:30-15:30",
+      "miejsce": "teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Drapieżniki, IGO; poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-02-18",
+      "godziny": "7:30-15:30",
+      "miejsce": "teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "srednia",
+      "uwaga": "Data jest zniekształcona w skanie („183)2.2024”). Odczytano jako 18.02.2024, co zgadza się z oznaczeniem „Niedziela”. Drapieżniki, IGO; poszukiwanie padłych dzików."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/20db52e6-9fc9-43b7-af35-a9a98fd85619": {
+   "sha": "d5f8f95d6374e75686ded66f07efed094f7ed9258009a2f71779c7dadcc1ea72",
+   "title": "Plan polowań zbiorowych w sezonie 2024/2025\nScan2024-10-05​_185910.pdf\n0.57MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+    "obwod": "134",
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-10-26",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Prowadzący: Paweł Werema, pomocnik: Paweł Zawiślak. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-10-27",
+      "godziny": "07:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Prowadzący: Paweł Werema, pomocnik: Paweł Zawiślak. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-11-30",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Prowadzący: Łukasz Suchoń, pomocnik: Marcin Bakaj. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-01-11",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Prowadzący: Piotr Lipczyński, pomocnik: Zbigniew Latusek. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-01-12",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Prowadzący: Piotr Lipczyński, pomocnik: Zbigniew Latusek. Zwierzyna do pozyskania: zwierzyna gruba, zwierzyna drobna, drapieżniki, IGO. Poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-02-15",
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. Prowadzący: Piotr Oreszczuk, pomocnik: Piotr Surowiec. Zwierzyna do pozyskania: drapieżniki, IGO. Poszukiwanie padłych dzików. Miejsce zbiórki nie jest podane wprost; w kolumnie widnieje „Teren całego obwodu”."
+     },
+     {
+      "data": "2025-02-16",
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe na drapieżniki. Prowadzący: Piotr Oreszczuk, pomocnik: Piotr Surowiec. Zwierzyna do pozyskania: drapieżniki, IGO. Poszukiwanie padłych dzików. Miejsce zbiórki nie jest podane wprost; w kolumnie widnieje „Teren całego obwodu”."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/b5b4ac34-f931-4a3e-afe3-ee68452ade8e": {
+   "sha": "aaa1db98056e53d055b52f72dd5bccb19b1402b74583b88e27570c5d215e922d",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 85 \"Sokół\" w Chełmie - sezon 2025/2026\nplan​_polowań​_zbiorowych.pdf\n0.06MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-10-18",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-10-25",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-11-08",
+      "godziny": "7:30-15:30",
+      "miejsce": "Stanica Rudka, teren obwodu 148",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "148",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie Hubertowskie (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-11-15",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Numer pierwszego obwodu odczytany z tekstu jako „U l”, najpewniej 111 (OCR). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-11-22",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-11-29",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-12-06",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-12-13",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy Strzelnicy w Sawinie, teren obwodu 134",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie Wigilijne (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": "7:30-15:30",
+      "miejsce": "Wiata w Lisznie, teren obwodu 165",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie Noworoczne (sobota). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2026-01-10",
+      "godziny": "7:30-15:30",
+      "miejsce": "Przy pomniku w Wytycznie; przy Strzelnicy w Sawinie; Stanica Rudka 6; Wiata w Lisznie",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111, 134, 148, 165",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe (sobota). Numer pierwszego obwodu odczytany z tekstu jako „III”, najpewniej 111 (OCR). Zwierzyna gruba, drobna, drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (sobota). Dokument podaje datę 14.02.2025, co nie pasuje do sezonu 2025/2026. Dzień tygodnia „sobota” pasowałby do 14.02.2026, ale rok nie jest podany jednoznacznie. Drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "134",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (sobota). Dokument podaje datę 14.02.2025, co nie pasuje do sezonu 2025/2026. Dzień tygodnia „sobota” pasowałby do 14.02.2026, ale rok nie jest podany jednoznacznie. Drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "148",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (sobota). Dokument podaje datę 14.02.2025, co nie pasuje do sezonu 2025/2026. Dzień tygodnia „sobota” pasowałby do 14.02.2026, ale rok nie jest podany jednoznacznie. Drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "165",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (sobota). Dokument podaje datę 14.02.2025, co nie pasuje do sezonu 2025/2026. Dzień tygodnia „sobota” pasowałby do 14.02.2026, ale rok nie jest podany jednoznacznie. Drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "111",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (niedziela). Dokument podaje datę 15.02.2025, co nie pasuje do sezonu 2025/2026. Dzień tygodnia „niedziela” pasowałby do 15.02.2026, ale rok nie jest podany jednoznacznie. Numer obwodu odczytany z tekstu jako „U l”, najpewniej 111 (OCR). Drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "134",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (niedziela). Dokument podaje datę 15.02.2025, co nie pasuje do sezonu 2025/2026. Dzień tygodnia „niedziela” pasowałby do 15.02.2026, ale rok nie jest podany jednoznacznie. Drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "148",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (niedziela). Dokument podaje datę 15.02.2025, co nie pasuje do sezonu 2025/2026. Dzień tygodnia „niedziela” pasowałby do 15.02.2026, ale rok nie jest podany jednoznacznie. Drapieżniki, IGO, poszukiwanie padłych dzików."
+     },
+     {
+      "data": null,
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
+      "obwod": "165",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie zbiorowe na drapieżniki (niedziela). Dokument podaje datę 15.02.2025, co nie pasuje do sezonu 2025/2026. Dzień tygodnia „niedziela” pasowałby do 15.02.2026, ale rok nie jest podany jednoznacznie. Drapieżniki, IGO, poszukiwanie padłych dzików."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/7347d3c1-b57e-4456-8414-c147bd1c95b9": {
+   "sha": "ed6a059f8de0bc586b7b6607598d5f609fc30dd6d38d51898a3831bb721423c9",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 86 \"Szpak\" w Woli Uhruskiej\nkolo​_szpak.pdf\n0.07MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej ZO Chełm",
+    "obwod": null,
+    "sezon": "2023/2024",
+    "polowania": [
+     {
+      "data": "2023-10-28",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": "Nazwa obwodu i miejsce polowania są nieczytelne w OCR, odczytano tylko numer obwodu."
+     },
+     {
+      "data": "2023-10-29",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Data zapisana z zakłóceniami (29 J 0.2023). Nazwa obwodu i miejsce są nieczytelne."
+     },
+     {
+      "data": "2023-11-04",
+      "godziny": "08:00-15:00",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Godzina zakończenia odczytana jako 15:00, w pozostałych wierszach jest 15:30. Możliwy błąd OCR."
+     },
+     {
+      "data": "2023-11-12",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "niska",
+      "uwaga": "Numer obwodu zapisany w OCR jako '12 i-:', odczytano jako 121 (niepewne)."
+     },
+     {
+      "data": "2023-11-19",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": null
+     },
+     {
+      "data": "2023-11-26",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": null
+     },
+     {
+      "data": "2023-12-03",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": null
+     },
+     {
+      "data": null,
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "niska",
+      "uwaga": "Data (pozycja 8) jest nieczytelna w OCR ('ri csri'). Z kolejności wynika tylko, że leży między 03.12.2023 a 17.12.2023, ale nie podano jej wprost."
+     },
+     {
+      "data": "2023-12-17",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": null
+     },
+     {
+      "data": "2023-12-23",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": null
+     },
+     {
+      "data": "2023-12-30",
+      "godziny": "15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "niska",
+      "uwaga": "Godzina rozpoczęcia nieczytelna w OCR ('(39:00'), podano tylko godzinę zakończenia 15:30."
+     },
+     {
+      "data": "2024-01-07",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": null
+     },
+     {
+      "data": "2024-01-14",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": null
+     },
+     {
+      "data": "2024-01-21",
+      "godziny": "08:30-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": "Godzina rozpoczęcia odczytana jako 08:30, w pozostałych wierszach jest 08:00."
+     },
+     {
+      "data": "2024-01-28",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": "Data zapisana z zakłóceniami (28 i) 1.2024)."
+     },
+     {
+      "data": "2024-02-03",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "121",
+      "pewnosc": "srednia",
+      "uwaga": null
+     },
+     {
+      "data": "2024-02-04",
+      "godziny": "08:00-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 86 Szpak",
+      "obwod": "133",
+      "pewnosc": "srednia",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/34aae3f4-2feb-4dec-a2e9-5a69d4531742": {
+   "sha": "58f7b20f9181ee027b7056dea212866a0a9e335debe358323f95b8cdf6e22908",
+   "title": "Zaplanowane dodatkowe polowanie zbiorowe Koła Łowieckiego Nr 86 \"Szpak\" w Woli Uhruskiej \nZaplanowane​_dodatkowe​_polowanie​_zbiorowe​_na​_drapieżniki.pdf\n0.18MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 86 \"SZPAK\" w Woli Uhruskiej",
+    "obwod": null,
+    "sezon": null,
+    "polowania": [
+     {
+      "data": "2026-02-15",
+      "godziny": "08:00-15:30",
+      "miejsce": "Józefów (domek myśliwski); obwody: 133--Uhrusk, Łukówek, Ruda; 121--Bytyń, Majdan Stuleński, Stulno",
+      "kolo": "Koło Łowieckie Nr 86 \"SZPAK\" w Woli Uhruskiej",
+      "obwod": "133--Uhrusk, Łukówek, Ruda; 121--Bytyń, Majdan Stuleński, Stulno",
+      "pewnosc": "wysoka",
+      "uwaga": "Pozycja nr 13, polowanie zbiorowe na drapieżniki. Osoby wskazane w dokumencie: Sosiński Piotr Tomasz, Młynarski Andrzej. Organizator: Zarząd Koła. Myśliwi uczestniczący zapewniają sobie transport i naganiacza. Pozostałe wiersze tabeli są nieczytelne (przebijający spód strony). Numery 133 i 121 odczytano jako numery obwodów, ale dokument nie opisuje ich wprost. Sezon łowiecki nie jest podany."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/44af2c36-bbfa-42ea-a918-128c6aad0623": {
+   "sha": "0b32d02a8a02dafcc3af9ee2de7a72cbe69aa1968f54c905216e88b58ba69258",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 86 \"Szpak\" w Woli Uhruskiej na sezon 2026/2027\nPlan​_polowań​_zbiorowych​_w​_sezonie​_20262027​_KŁ​_nr​_86​_Szpak​_w​_Woli​_Uhruskiej.pdf\n0.63MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowań",
+    "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+    "obwod": null,
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "08:00-15:00",
+      "miejsce": "Majdan Stuleński, Wola Uhruska, Małoziemce, Stare Stulno, Józefów, Zagrzędy",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": "08:00-15:30",
+      "miejsce": "Stanisławów, Piaski, Mszanka, Mszanna, Bukowa Wielka, Średni Łan, Bukowa Mała, Łukówek, Potoki",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "08:00-15:30",
+      "miejsce": "Kosyń, Zagrzędy, Macoszyn Duży, Macoszyn Mały, Mszanna-Kolonia, Podpakule",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-29",
+      "godziny": "08:00-15:30",
+      "miejsce": "Sawin, Radzanów, Bukowa Mała, Średni Łan, Bukowa Wielka, Piaski",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": "08:00-15:30",
+      "miejsce": "Łowcza-Kolonia, Podpakule, Macoszyn Duży, Macoszyn Mały, Piaski, Mszanna-Kolonia",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": "08:00-15:30",
+      "miejsce": "Bukowa Mała, Łukówek, Potoki",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "08:00-15:30",
+      "miejsce": "Piaski, Mszanka, Mszanna-Kolonia, Podpakule, Macoszyn Duży, Macoszyn Mały, Kosyń, Józefów",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-27",
+      "godziny": "08:00-15:30",
+      "miejsce": "Uhrusk, Łukówek, Bukowa, Radzanówa",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "08:00-15:30",
+      "miejsce": "Stulno, Kosyń, Macoszyn Mały, Macoszyn Duży, Podpakule",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-10",
+      "godziny": "08:00-15:30",
+      "miejsce": "Stanisławów, Piaski, Mszanka, Mszanna, Bukowa Wielka, Średni Łan, Bukowa Mała, Łukówek, Potoki",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-17",
+      "godziny": "08:00-15:30",
+      "miejsce": "Łowcza-Kolonia, Podpakule, Macoszyn Duży, Macoszyn Mały, Piaski, Mszanna-Kolonia",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-24",
+      "godziny": "08:00-15:30",
+      "miejsce": "Sawin, Radzanów, Bukowa Mała, Średni Łan, Bukowa Wielka, Piaski",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "133",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-02-14",
+      "godziny": "08:00-15:00",
+      "miejsce": "Majdan Stuleński, Wola Uhruska, Małoziemce, Stare Stulno, Józefów, Zagrzędy",
+      "kolo": "Koło Łowieckie Nr 86 Szpak w Woli Uhruskiej",
+      "obwod": "121",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/7675709c-59b1-45c6-9b4f-8bca8f7adf5b": {
+   "sha": "4876f70c63b440f21be7494a1270590f0acb0b989908a4881a872a96e8f077e3",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 163 \"Orlik\" w Chełmie 2026/2027\nPlan​_polowañ​_zbiorowych​_WK£​_Nr​_163​_Orlik​_w​_Che³mie​_(1).pdf\n0.14MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+    "obwod": null,
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-10-04",
+      "godziny": "7:30-15:30",
+      "miejsce": "Wereszcze-Podgórze, Rudka, Las Góry",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-10-04",
+      "godziny": "7:30-15:30",
+      "miejsce": "Strupin M., Strupin D. - Strachosław",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-10-18",
+      "godziny": "7:30-15:30",
+      "miejsce": "Sajczyce, Czułczyce",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-10-18",
+      "godziny": "7:30-15:30",
+      "miejsce": "Józefin – Ignatów, Kamień",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-07",
+      "godziny": "7:30-15:30",
+      "miejsce": "Czułczyce, Sajczyce, Jagodne",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie hubertowskie - spotkanie"
+     },
+     {
+      "data": "2026-11-07",
+      "godziny": "7:30-15:30",
+      "miejsce": "Kumów – Sielec, Krzywice - Rożdżałów",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "7:30-15:30",
+      "miejsce": "Wereszcze-Podgórze, Rudka, Las Góry",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "7:30-15:30",
+      "miejsce": "Strupin M., Strupin D. - Strachosław",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": "7:30-15:30",
+      "miejsce": "Sajczyce, Czułczyce, Las Sawin",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie wigilijne - spotkanie"
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": "7:30-15:30",
+      "miejsce": "Kumów – Sielec, Krzywice – Rożdżałów, Strupin M.",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "7:30-15:30",
+      "miejsce": "Parypse – Staw, Horodyszcze, Jagodne",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "7:30-15:30",
+      "miejsce": "Strupin M., Kamień, Józefin - Ignatów",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "wysoka",
+      "uwaga": null
+     },
+     {
+      "data": "2027-01-17",
+      "godziny": "7:30-15:30",
+      "miejsce": "Czułczyce, Jagodne, Horodyszcze",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie podano rok 2026 (\"17 I 2026\"), co jest niezgodne z sezonem 2026/2027. Przyjęto rok 2027, bo 17 I 2027 wypada w niedzielę, zgodnie z podanym dniem tygodnia."
+     },
+     {
+      "data": "2027-01-17",
+      "godziny": "7:30-15:30",
+      "miejsce": "Józefin – Ignatów, Kamień, Strupin Mały",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie podano rok 2026 (\"17 I 2026\"), co jest niezgodne z sezonem 2026/2027. Przyjęto rok 2027, bo 17 I 2027 wypada w niedzielę, zgodnie z podanym dniem tygodnia."
+     },
+     {
+      "data": "2027-01-31",
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie podano rok 2026 (\"31 I 2026\"), co jest niezgodne z sezonem 2026/2027. Przyjęto rok 2027, bo 31 I 2027 wypada w niedzielę, zgodnie z podanym dniem tygodnia."
+     },
+     {
+      "data": "2027-01-31",
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie podano rok 2026 (\"31 I 2026\"), co jest niezgodne z sezonem 2026/2027. Przyjęto rok 2027, bo 31 I 2027 wypada w niedzielę, zgodnie z podanym dniem tygodnia."
+     },
+     {
+      "data": "2027-02-20",
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "150",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie podano rok 2026 (\"20 II 2026\"), co jest niezgodne z sezonem 2026/2027. Przyjęto rok 2027, bo 20 II 2027 wypada w sobotę, zgodnie z podanym dniem tygodnia."
+     },
+     {
+      "data": "2027-02-21",
+      "godziny": "7:30-15:30",
+      "miejsce": "Teren całego obwodu",
+      "kolo": "WKŁ nr 163 „Orlik” w Chełmie",
+      "obwod": "162",
+      "pewnosc": "srednia",
+      "uwaga": "W dokumencie podano rok 2026 (\"21 II 2026\"), co jest niezgodne z sezonem 2026/2027. Przyjęto rok 2027, bo 21 II 2027 wypada w niedzielę, zgodnie z podanym dniem tygodnia."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/824308fc-de3e-4af2-b1e4-7f1730c33718": {
+   "sha": "9cc95ff7122e657ac6aae35f821847242f4325066ee3f8d636c830ac81d4dcd6",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 80 \"Budowlani\" w Lublinie\n26-10-2023-11-22-37​_0001.pdf\n0.04MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+    "obwod": "123",
+    "sezon": "2023/2024",
+    "polowania": [
+     {
+      "data": "2023-11-18",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisano jako \"123-:\" bez nazwy obwodu."
+     },
+     {
+      "data": "2023-11-26",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisano jako \"123-:\" bez nazwy obwodu."
+     },
+     {
+      "data": "2023-12-09",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisano jako \"123-:\" bez nazwy obwodu."
+     },
+     {
+      "data": "2023-12-23",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisano jako \"123-:\" bez nazwy obwodu."
+     },
+     {
+      "data": "2024-01-13",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisano jako \"123-:\" bez nazwy obwodu."
+     },
+     {
+      "data": "2024-01-21",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie numer obwodu zapisano jako \"123-:\" bez nazwy obwodu."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/063d1f01-410a-45c3-858a-0129840f36eb": {
+   "sha": "8ea4aa10c8d0ae8feb469a2edf3db1e3b1bb51421e0c31bbc6b06a9b76797349",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 80 \"Budowlani\" w Lublinie na sezon 2025/2026\npolowania​_zbiorowe​_123.pdf\n2.55KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+    "obwod": "123",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-08",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podany jest tylko numer obwodu (123), bez nazwy."
+     },
+     {
+      "data": "2025-11-29",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podany jest tylko numer obwodu (123), bez nazwy."
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podany jest tylko numer obwodu (123), bez nazwy."
+     },
+     {
+      "data": "2026-01-17",
+      "godziny": "07:30-15:00",
+      "miejsce": "Wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "W dokumencie podany jest tylko numer obwodu (123), bez nazwy."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/f5262b83-7687-4f94-af73-2044e8c402bc": {
+   "sha": "4811f3e30e4ccf4385d6e6f5f3c3546f35624b2a2afaf19c0adec23946d5940b",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 50 \"Cietrzew\" w Dubecznie\n26-10-2023-12-42-04​_0001.pdf\n0.32MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": null,
+    "obwod": null,
+    "sezon": "2023/2024",
+    "polowania": [
+     {
+      "data": null,
+      "godziny": "od 8:00 do 15:00",
+      "miejsce": null,
+      "kolo": null,
+      "obwod": null,
+      "pewnosc": "niska",
+      "uwaga": "Skan jest bardzo słabo czytelny (zniekształcony OCR). Widać nagłówek z sezonem łowieckim 2023/2024, wzmiankę 'Leśnictwo Macoszyn' oraz powtarzające się godziny 'od 8:00 do 15:00', a także fragment '.02.2024r.'. Nie da się odczytać pełnych dat (brak dni, a miesiąc i rok widoczne tylko we fragmencie), więc nie podaję ich. Nie da się też ustalić nazwy koła ani obwodu ani przypisać godzin do konkretnych dni. Nazwy miejsc (np. Krowie, Bagno, Sosnowo, Kulci) pojawiają się prawdopodobnie na mapie i nie da się powiązać ich z terminami. Dokument wymaga ręcznej weryfikacji."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/460293e5-14dc-4683-b654-1c25d0da38c8": {
+   "sha": "8c384ad91240b6b232d6b33c3ace4a2647acd6b98a8609e6c72c0cbe648ff9ca",
+   "title": "Plan polowań zbiorowych na sezon 2026/2027 - Koło \"Cietrzew\" w Dubecznie\nPlan​_polowań​_zbiorowych​_Urzędy-1.pdf\n0.09MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie (ZO Chełm)",
+    "obwod": null,
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": "07:30-14:00",
+      "miejsce": "Leśnictwo Macoszyn i Leśnictwo Podlaski",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 1. Ta sama data i to samo miejsce występują w dokumencie dwa razy (lp. 1 i 2)."
+     },
+     {
+      "data": "2026-11-07",
+      "godziny": "07:30-14:00",
+      "miejsce": "Leśnictwo Macoszyn i Leśnictwo Podlaski",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 2. Powtórzenie wpisu z lp. 1, tak jest w dokumencie."
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": "07:30-15:00",
+      "miejsce": "Hańsk II, Bukowski Las, Ujazdów, Konstantynówka, Kracie i Kulczyn",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 3"
+     },
+     {
+      "data": "2026-11-22",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Sosnowo i Helenin",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 4"
+     },
+     {
+      "data": "2026-11-28",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Sosnowo, Helenin, Zastawie, Wereszczyn, Sęków i Wielkopole",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 5"
+     },
+     {
+      "data": "2026-12-06",
+      "godziny": "07:30-15:00",
+      "miejsce": "Las Hański i Las Kulczyński",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 6"
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": "07:30-15:00",
+      "miejsce": "Leśnictwo Macoszyn i Leśnictwo Podlaski",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 7"
+     },
+     {
+      "data": "2026-12-19",
+      "godziny": "07:30-15:00",
+      "miejsce": "Las Hański i Las Kulczyński",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 8"
+     },
+     {
+      "data": "2026-12-27",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Sosnowo, Helenin, Zastawie, Wereszczyn, Sęków i Wielkopole",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 9"
+     },
+     {
+      "data": "2027-01-03",
+      "godziny": "07:30-15:00",
+      "miejsce": "Las Hański i Las Kulczyński",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 10"
+     },
+     {
+      "data": "2027-01-09",
+      "godziny": "07:30-15:00",
+      "miejsce": "Leśnictwo Macoszyn i Leśnictwo Podlaski",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 11"
+     },
+     {
+      "data": "2027-01-17",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 12"
+     },
+     {
+      "data": "2027-01-23",
+      "godziny": "07:30-15:00",
+      "miejsce": "Hańsk II, Bukowski Las, Ujazdów, Konstantynówka, Kracie i Kulczyn",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 13"
+     },
+     {
+      "data": "2027-01-24",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 14"
+     },
+     {
+      "data": "2027-01-30",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 15"
+     },
+     {
+      "data": "2027-01-31",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 16"
+     },
+     {
+      "data": "2027-02-07",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 17"
+     },
+     {
+      "data": "2027-02-13",
+      "godziny": "07:30-15:00",
+      "miejsce": "Hańsk II, Bukowski Las, Ujazdów, Konstantynówka, Kracie i Kulczyn",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 18"
+     },
+     {
+      "data": "2027-02-14",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 19"
+     },
+     {
+      "data": "2027-02-20",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 20"
+     },
+     {
+      "data": "2027-02-27",
+      "godziny": "07:30-15:00",
+      "miejsce": "Krowie Bagno, Zastawie, Wereszczyn, Wielkopole i Sęków",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "110",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 21"
+     },
+     {
+      "data": "2027-02-28",
+      "godziny": "07:30-15:00",
+      "miejsce": "Hańsk II, Bukowski Las, Ujazdów, Konstantynówka, Kracie i Kulczyn",
+      "kolo": "Koło Łowieckie Nr 50 Cietrzew w Dubecznie",
+      "obwod": "109",
+      "pewnosc": "wysoka",
+      "uwaga": "Lp. 22"
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/c22c73e7-2b82-4145-b146-3a06f4516162": {
+   "sha": "f8ceffedcc05a56440c30dcbc7245696bb9cbb2b1609f6da27bc4ca237fb52ca",
+   "title": "Koło Łowieckie Nr 94 \"Żak\"\nkolo​_zak​_94.pdf\n1.16MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie nr 94 „Żak” w Lublinie",
+    "obwod": null,
+    "sezon": "2023/2024",
+    "polowania": [
+     {
+      "data": "2023-11-04",
+      "godziny": null,
+      "miejsce": "Kmiczyn, Dobużek, Posadów",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w skanie (\"7'0 — 13\"). Zbiórka: Stanica w Łykoszynie. W uwagach: Hubertus. Dla tego wiersza podano tylko jedną datę."
+     },
+     {
+      "data": "2023-11-11",
+      "godziny": "07:30-15:00",
+      "miejsce": "Petryłów, Serniawy",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2023-11-12",
+      "godziny": "07:30-15:00",
+      "miejsce": "Petryłów, Serniawy",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2023-11-18",
+      "godziny": null,
+      "miejsce": "Steniatyn, Zapust",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w skanie. Zbiórka: Stanica w Łykoszynie."
+     },
+     {
+      "data": "2023-11-19",
+      "godziny": null,
+      "miejsce": "Steniatyn, Zapust",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Data odczytana z \"19.1 1.2023\". Godziny nieczytelne w skanie. Zbiórka: Stanica w Łykoszynie."
+     },
+     {
+      "data": "2023-11-25",
+      "godziny": "07:30-15:00",
+      "miejsce": "Karczunek, Bachus",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2023-11-26",
+      "godziny": "07:30-15:00",
+      "miejsce": "Karczunek, Bachus",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2023-12-01",
+      "godziny": "07:30-15:00",
+      "miejsce": "Kmiczyn, Dobużek, Posadów",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Łykoszynie."
+     },
+     {
+      "data": "2023-12-02",
+      "godziny": "07:30-15:00",
+      "miejsce": "Kmiczyn, Dobużek, Posadów",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Łykoszynie."
+     },
+     {
+      "data": "2023-12-09",
+      "godziny": "07:30-15:00",
+      "miejsce": "Borowa, Łowcza, Wól. Petryłowska",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2023-12-10",
+      "godziny": "07:30-15:00",
+      "miejsce": "Borowa, Łowcza, Wól. Petryłowska",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2023-12-16",
+      "godziny": "07:30-15:00",
+      "miejsce": "Łykoszyn, Zapust, Żulice",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Łykoszynie. W uwagach: Polowanie Wigilijne."
+     },
+     {
+      "data": "2023-12-17",
+      "godziny": "07:30-15:00",
+      "miejsce": "Łykoszyn, Zapust, Żulice",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Łykoszynie. W uwagach: Polowanie Wigilijne."
+     },
+     {
+      "data": "2023-12-30",
+      "godziny": "07:30-15:00",
+      "miejsce": "Malinówka, Sawin",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2023-12-31",
+      "godziny": "07:30-15:00",
+      "miejsce": "Malinówka, Sawin",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2024-01-06",
+      "godziny": "07:30-15:00",
+      "miejsce": "Łykoszyn, Kol. Steniatyn",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Zbiórka: Stanica w Łykoszynie. Godzina rozpoczęcia lekko zniekształcona w skanie (\"7J0\")."
+     },
+     {
+      "data": "2024-01-07",
+      "godziny": "07:30-15:00",
+      "miejsce": "Łykoszyn, Kol. Steniatyn",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Zbiórka: Stanica w Łykoszynie. Godzina rozpoczęcia lekko zniekształcona w skanie (\"7J0\")."
+     },
+     {
+      "data": "2024-01-13",
+      "godziny": null,
+      "miejsce": "Podpakule, Petryłów",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w skanie. Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2024-01-14",
+      "godziny": null,
+      "miejsce": "Podpakule, Petryłów",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny nieczytelne w skanie. Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2024-01-20",
+      "godziny": "07:30-15:00",
+      "miejsce": "Łaszczów, Kmiczyn",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": "Data odczytana z \"20.0 1.2024\". Zbiórka: Stanica w Łykoszynie."
+     },
+     {
+      "data": "2024-01-21",
+      "godziny": "07:30-15:00",
+      "miejsce": "Łaszczów, Kmiczyn",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "278",
+      "pewnosc": "wysoka",
+      "uwaga": "Zbiórka: Stanica w Łykoszynie."
+     },
+     {
+      "data": "2024-01-27",
+      "godziny": "07:30-15:00",
+      "miejsce": "Bachus, Podchylenie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Data odczytana z \"27.0 1.2024\". Zbiórka: Stanica w Bachusie."
+     },
+     {
+      "data": "2024-01-28",
+      "godziny": "07:30-15:00",
+      "miejsce": "Bachus, Podchylenie",
+      "kolo": "Koło Łowieckie nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Data odczytana z \"28.0 1.2024\". Zbiórka: Stanica w Bachusie."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/16510d00-be8d-4462-b837-dbdfa9e4dded": {
+   "sha": "6f5650b5e2eb402bd9a89f1045741bb3a754828decc241e364ee7ecfc45fd1e0",
+   "title": "Plan polowań na sezon 2026/2027 - Koło Łowieckie \"Żak\"\nzałącznik​_do​_planu​_polowań.pdf\n0.03MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 94 „Żak” w Lublinie",
+    "obwod": "122",
+    "sezon": "2026/2027",
+    "polowania": [
+     {
+      "data": "2026-11-07",
+      "godziny": null,
+      "miejsce": "Podpakule, Borowa, Łowcza, Malinówka, Sawin, Podchylinie, Bachus, Wólka Petryłowska, Aleksandrówka, Petryłów, Serniawy",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 1 załącznika. Miejsca to łowiska wymienione w dokumencie."
+     },
+     {
+      "data": "2026-11-14",
+      "godziny": null,
+      "miejsce": "Wólka Petryłowska, Podpakule, Borowa, Łowcza, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 2 załącznika; w dokumencie podano zakres „14-15.11.2026 r.”."
+     },
+     {
+      "data": "2026-11-15",
+      "godziny": null,
+      "miejsce": "Wólka Petryłowska, Podpakule, Borowa, Łowcza, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 2 załącznika; w dokumencie podano zakres „14-15.11.2026 r.”."
+     },
+     {
+      "data": "2026-11-28",
+      "godziny": null,
+      "miejsce": "Serniawy, Petryłów, Podpakule, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 3 załącznika; w dokumencie podano zakres „28-29.11.2026 r.”."
+     },
+     {
+      "data": "2026-11-29",
+      "godziny": null,
+      "miejsce": "Serniawy, Petryłów, Podpakule, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 3 załącznika; w dokumencie podano zakres „28-29.11.2026 r.”."
+     },
+     {
+      "data": "2026-12-12",
+      "godziny": null,
+      "miejsce": "Serniawy, Podpakule, Petryłów, Bachus, Podchylinie, Aleksandrówka, Borowa, Łowcza, Wólka Petryłowska",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 4 załącznika; w dokumencie podano zakres „12-13.12.2026 r.”."
+     },
+     {
+      "data": "2026-12-13",
+      "godziny": null,
+      "miejsce": "Serniawy, Podpakule, Petryłów, Bachus, Podchylinie, Aleksandrówka, Borowa, Łowcza, Wólka Petryłowska",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 4 załącznika; w dokumencie podano zakres „12-13.12.2026 r.”."
+     },
+     {
+      "data": "2027-01-01",
+      "godziny": null,
+      "miejsce": "Serniawy, Łowcza, Petryłów, Aleksandrówka, Borowa, Wólka Petryłowska, Podchylinie, Malinówka, Sawin, Podpakule",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 5 załącznika; w dokumencie podano zakres „01-02.01.2027 r.”."
+     },
+     {
+      "data": "2027-01-02",
+      "godziny": null,
+      "miejsce": "Serniawy, Łowcza, Petryłów, Aleksandrówka, Borowa, Wólka Petryłowska, Podchylinie, Malinówka, Sawin, Podpakule",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 5 załącznika; w dokumencie podano zakres „01-02.01.2027 r.”."
+     },
+     {
+      "data": "2027-01-15",
+      "godziny": null,
+      "miejsce": "Serniawy, Aleksandrówka, Malinówka, Borowa, Łowcza, Sawin, Wólka Petryłowska, Bachus, Podchylinie",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 6 załącznika; w dokumencie podano zakres „15-16.01.2027 r.”."
+     },
+     {
+      "data": "2027-01-16",
+      "godziny": null,
+      "miejsce": "Serniawy, Aleksandrówka, Malinówka, Borowa, Łowcza, Sawin, Wólka Petryłowska, Bachus, Podchylinie",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 6 załącznika; w dokumencie podano zakres „15-16.01.2027 r.”."
+     },
+     {
+      "data": "2027-01-29",
+      "godziny": null,
+      "miejsce": "Serniawy, Petryłów, Bachus, Malinówka, Borowa, Łowcza, Wólka Petryłowska, Podpakule",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 7 załącznika; w dokumencie podano zakres „29-30.01.2027 r.”."
+     },
+     {
+      "data": "2027-01-30",
+      "godziny": null,
+      "miejsce": "Serniawy, Petryłów, Bachus, Malinówka, Borowa, Łowcza, Wólka Petryłowska, Podpakule",
+      "kolo": "Koło Łowieckie Nr 94 „Żak”",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Pkt 7 załącznika; w dokumencie podano zakres „29-30.01.2027 r.”."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  },
+  "https://samorzad.gov.pl/attachment/076cbdc8-7df2-46c9-8d31-f07ce84527e7": {
+   "sha": "fbdc8ee94fc6992d319f34f80c5ac51dc862a4302359f755a913a704b43e2b6a",
+   "title": "Plan polowań zbiorowych Koła Łowieckiego Nr 94 \"Żak\" przy Uniwersytecie Przyrodniczym w Lublinie\nPlan​_polowań​_​_Żak.pdf\n0.85MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie nr 94 \"Zak\" przy Uniwersytecie Przyrodniczym w Lublinie",
+    "obwod": "122, 278",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-08",
+      "godziny": null,
+      "miejsce": "Bachus, Serniawy, Podpakule, Petryłów; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny w tym wierszu są nieczytelne. W uwagach: Hubertus. Załącznik wspomina o Tradycyjnym Polowaniu Hubertowskim 08.11.2025, ale godziny w skanie są nieczytelne. Załącznik rozszerza plan o: Podpakule, Borowa, Łowcza, Malinówka, Sawin, Podchylinie, Bachus, Wólka Petryłowska, Aleksandrówka, Petryłów, Serniawy."
+     },
+     {
+      "data": "2025-11-15",
+      "godziny": "7:30-15:00",
+      "miejsce": "Petryłów, Serniawy; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu w tym wierszu wynika z układu tabeli. Załącznik rozszerza plan o: Wólka Petryłowska, Podpakule, Borowa, Łowcza, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka."
+     },
+     {
+      "data": "2025-11-16",
+      "godziny": "7:30-15:00",
+      "miejsce": "Petryłów, Serniawy; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Numer obwodu w tym wierszu wynika z układu tabeli. Załącznik rozszerza plan o: Wólka Petryłowska, Podpakule, Borowa, Łowcza, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka."
+     },
+     {
+      "data": "2025-11-22",
+      "godziny": "7:30-15:00",
+      "miejsce": "Steniatyn, Zapust; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2025-11-23",
+      "godziny": "7:30-15:00",
+      "miejsce": "Steniatyn, Zapust; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2025-11-29",
+      "godziny": "7:30-15:00",
+      "miejsce": "Borowa, Łowcza, Wólka Petryłowska; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Załącznik rozszerza plan o: Serniawy, Petryłów, Podpakule, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka."
+     },
+     {
+      "data": "2025-11-30",
+      "godziny": "7:30-15:00",
+      "miejsce": "Borowa, Łowcza, Wólka Petryłowska; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Załącznik rozszerza plan o: Serniawy, Petryłów, Podpakule, Malinówka, Sawin, Podchylinie, Bachus, Aleksandrówka."
+     },
+     {
+      "data": "2025-12-06",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łykoszyn, Zapust, Żulice; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łykoszyn, Zapust, Żulice; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2025-12-13",
+      "godziny": "7:30-15:00",
+      "miejsce": "Malinówka, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Załącznik rozszerza plan o: Serniawy, Podpakule, Petryłów, Bachus, Podchylinie, Aleksandrówka, Borowa, Łowcza, Wólka Petryłowska."
+     },
+     {
+      "data": "2025-12-14",
+      "godziny": "7:30-15:00",
+      "miejsce": "Malinówka, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Załącznik rozszerza plan o: Serniawy, Podpakule, Petryłów, Bachus, Podchylinie, Aleksandrówka, Borowa, Łowcza, Wólka Petryłowska."
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łykoszyn, Kol. Steniatyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "W uwagach prawdopodobnie \"Polowanie Wigilijne\", ale przypisanie jest niepewne z powodu OCR. Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2025-12-21",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łykoszyn, Kol. Steniatyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "W uwagach prawdopodobnie \"Polowanie Wigilijne\", ale przypisanie jest niepewne z powodu OCR. Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2025-12-27",
+      "godziny": "7:30-15:00",
+      "miejsce": "Bachus, Karczunek; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "W uwagach prawdopodobnie \"Polowanie Noworoczne\". Godziny są odczytane z nieczytelnego OCR. Załącznik rozszerza plan o: Serniawy, Łowcza, Petryłów, Aleksandrówka, Borowa, Wólka Petryłowska, Podchylinie, Malinówka, Sawin."
+     },
+     {
+      "data": "2025-12-28",
+      "godziny": "7:30-15:00",
+      "miejsce": "Bachus, Karczunek; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "W uwagach prawdopodobnie \"Polowanie Noworoczne\". Godziny są odczytane z nieczytelnego OCR. Załącznik rozszerza plan o: Serniawy, Łowcza, Petryłów, Aleksandrówka, Borowa, Wólka Petryłowska, Podchylinie, Malinówka, Sawin."
+     },
+     {
+      "data": "2026-01-03",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łaszczów, Kmiczyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2026-01-04",
+      "godziny": "7:30-15:00",
+      "miejsce": "Łaszczów, Kmiczyn; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2026-01-10",
+      "godziny": "7:30-15:00",
+      "miejsce": "Podpakule, Petryłów; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Załącznik rozszerza plan o: Serniawy, Aleksandrówka, Malinówka, Borowa, Łowcza, Sawin, Wólka Petryłowska, Bachus, Podchylinie."
+     },
+     {
+      "data": "2026-01-11",
+      "godziny": "7:30-15:00",
+      "miejsce": "Podpakule, Petryłów; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "wysoka",
+      "uwaga": "Załącznik rozszerza plan o: Serniawy, Aleksandrówka, Malinówka, Borowa, Łowcza, Sawin, Wólka Petryłowska, Bachus, Podchylinie."
+     },
+     {
+      "data": "2026-01-17",
+      "godziny": "7:30-15:00",
+      "miejsce": "Kmiczyn, Dobużek, Posadów; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2026-01-18",
+      "godziny": "7:30-15:00",
+      "miejsce": "Kmiczyn, Dobużek, Posadów; zbiórka: Stanica w Łykoszynie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "278",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR."
+     },
+     {
+      "data": "2026-01-24",
+      "godziny": "7:30-15:00",
+      "miejsce": "Podchylinie, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR. Załącznik rozszerza plan o: Serniawy, Petryłów, Bachus, Malinówka, Borowa, Łowcza, Wólka Petryłowska, Podpakule."
+     },
+     {
+      "data": "2026-01-25",
+      "godziny": "7:30-15:00",
+      "miejsce": "Podchylinie, Sawin; zbiórka: Stanica w Bachusie",
+      "kolo": "Koło Łowieckie nr 94 \"Zak\"",
+      "obwod": "122",
+      "pewnosc": "srednia",
+      "uwaga": "Godziny są odczytane z nieczytelnego OCR. Załącznik rozszerza plan o: Serniawy, Petryłów, Bachus, Malinówka, Borowa, Łowcza, Wólka Petryłowska, Podpakule."
+     }
+    ]
+   },
+   "checked": "2026-12-20"
+  }
+ }
 }
