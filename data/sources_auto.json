@@ -20,5 +20,16 @@
    "https://www.bip.gov.pl/subjects/13853,Urz%C4%85d+Miejski+Jeziorany.html"
   ],
   "proby": 1
+ },
+ {
+  "id": "halinow",
+  "name": "Halinów",
+  "start": [
+   "https://halinow.pl/strona-3606-kola_lowieckie.html",
+   "https://halinow.pl/strona-23-urzad_miejski.html",
+   "https://halinow.pl/",
+   "https://www.bip.halinow.pl/"
+  ],
+  "proby": 1
  }
 ]

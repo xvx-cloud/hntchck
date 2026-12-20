@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:20:56Z",
+ "generated": "2026-12-20T20:41:41Z",
  "gminy": {
   "ceglow": {
    "name": "Cegłów",
@@ -9,6 +9,7 @@
    ],
    "status": "ok",
    "blocked": [],
+   "fallback_for": null,
    "latest": "2027-01-16",
    "sources": [
     {
@@ -646,6 +647,7 @@
    ],
    "status": "ok",
    "blocked": [],
+   "fallback_for": null,
    "latest": "2027-02-21",
    "sources": [
     {
@@ -2273,6 +2275,7 @@
    ],
    "status": "ok",
    "blocked": [],
+   "fallback_for": null,
    "latest": "2027-02-28",
    "sources": [
     {
@@ -4939,6 +4942,7 @@
     "https://ugsawin.bip.lubelskie.pl/?id=6",
     "https://ugsawin.bip.gov.pl/"
    ],
+   "fallback_for": null,
    "latest": "2027-02-28",
    "sources": [
     {
@@ -7588,6 +7592,7 @@
    ],
    "status": "ok",
    "blocked": [],
+   "fallback_for": null,
    "latest": "",
    "sources": [
     {
@@ -7641,6 +7646,28 @@
     {
      "url": "https://jeziorany.com.pl/wp-content/uploads/2026/12/Harmonogram_2027_I_kw_Jeziorany.pdf",
      "title": "Harmonogram odbioru odpadów – I kwartał 2027 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    }
+   ],
+   "hunts": []
+  },
+  "halinow": {
+   "name": "Halinów",
+   "start": [
+    "https://halinow.pl/strona-3606-kola_lowieckie.html",
+    "https://halinow.pl/strona-23-urzad_miejski.html",
+    "https://halinow.pl/",
+    "https://www.bip.halinow.pl/"
+   ],
+   "status": "ok",
+   "blocked": [],
+   "fallback_for": null,
+   "latest": "",
+   "sources": [
+    {
+     "url": "https://halinow.pl/strona-3719-plan_polowan_zbiorowych_w_sezonie_2026.html",
+     "title": "https://halinow.pl/strona-3719-plan_polowan_zbiorowych_w_sezonie_2026.html",
      "checked": "2026-12-20",
      "mode": "tekst"
     }
