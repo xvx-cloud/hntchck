@@ -10,5 +10,15 @@
    "http://sawin.pl/urzad-gminy.html"
   ],
   "proby": 1
+ },
+ {
+  "id": "miejska-wies",
+  "name": "Miejska Wieś",
+  "start": [
+   "https://jeziorany.com.pl/",
+   "https://bip.jeziorany.com.pl/",
+   "https://www.bip.gov.pl/subjects/13853,Urz%C4%85d+Miejski+Jeziorany.html"
+  ],
+  "proby": 1
  }
 ]

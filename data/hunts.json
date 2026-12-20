@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:51:47Z",
+ "generated": "2026-12-20T20:20:56Z",
  "gminy": {
   "ceglow": {
    "name": "Cegłów",
@@ -7578,6 +7578,74 @@
      "odczyt": "tekst"
     }
    ]
+  },
+  "miejska-wies": {
+   "name": "Miejska Wieś",
+   "start": [
+    "https://jeziorany.com.pl/",
+    "https://bip.jeziorany.com.pl/",
+    "https://www.bip.gov.pl/subjects/13853,Urz%C4%85d+Miejski+Jeziorany.html"
+   ],
+   "status": "ok",
+   "blocked": [],
+   "latest": "",
+   "sources": [
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2025/01/Harmonogram_2025_I_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – I kwartał 2025 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2025/03/Harmonogram-2025-II-kw-Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – II kwartał 2025 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2025/06/Harmonogram-2025-III-kw-Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – III kwartał 2025 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/03/Harmonogram_2025_IV_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – IV kwartał 2025 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/03/Harmonogram_2026_I_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – I kwartał 2026 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/03/Harmonogram_2026_II_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – II kwartał 2026 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/06/Harmonogram_2026_IIIkw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – III kwartał 2026 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/12/Harmonogram_2026_IV_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – IV kwartał 2026 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/12/Harmonogram_2027_I_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – I kwartał 2027 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    }
+   ],
+   "hunts": []
   }
  }
 }
