@@ -1,4 +1,24 @@
 [
-  {"id": "ceglow", "name": "Cegłów", "start": ["https://ceglow.pl/kola-lowieckie.html", "https://ceglow.pl/aktualnosci/"]},
-  {"id": "minsk-mazowiecki", "name": "Mińsk Mazowiecki (gmina)", "start": ["https://www.minskmazowiecki.pl/"]}
+  {
+    "id": "ceglow",
+    "name": "Cegłów",
+    "start": [
+      "https://ceglow.pl/kola-lowieckie.html",
+      "https://ceglow.pl/aktualnosci/"
+    ]
+  },
+  {
+    "id": "minsk-mazowiecki",
+    "name": "Mińsk Mazowiecki (gmina)",
+    "start": [
+      "https://www.minskmazowiecki.pl/"
+    ]
+  },
+  {
+    "id": "sawin",
+    "name": "Sawin (w tym Bachus)",
+    "start": [
+      "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2"
+    ]
+  }
 ]
