@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:53:20Z",
+ "generated": "2026-12-21T10:32:55Z",
  "gminy": {
   "ceglow": {
    "name": "Cegłów",
@@ -8,6 +8,11 @@
     "https://ceglow.pl/aktualnosci/"
    ],
    "status": "ok",
+   "pages": [
+    {
+     "url": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html"
+    }
+   ],
    "blocked": [],
    "fallback_for": null,
    "latest": "2027-01-16",
@@ -59,6 +64,12 @@
      "title": "plan_polowań-__KŁ_Jedlina_w_Piasecznie_17-09-2026",
      "checked": "2026-12-18",
      "mode": "skan"
+    },
+    {
+     "url": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
+     "title": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
+     "checked": "2026-12-21",
+     "mode": "tekst"
     }
    ],
    "hunts": [
@@ -123,6 +134,18 @@
      "odczyt": "skan"
     },
     {
+     "data": "2025-01-12",
+     "godziny": "7.00-15.30",
+     "miejsce": "obwód 377",
+     "kolo": null,
+     "obwod": "377",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
      "data": "2025-01-19",
      "godziny": "8:00-16:00",
      "miejsce": "Dom Koła, Groszki",
@@ -133,6 +156,18 @@
      "zrodlo": "https://ceglow.pl/files/image/Ko%C5%82a_%C5%82owieckie/Grafik_polowa%C5%84_K%C5%81_Mi%C5%84sko_Mazowieckie_2024_25.pdf",
      "sezon": "2024/2025",
      "odczyt": "skan"
+    },
+    {
+     "data": "2025-01-19",
+     "godziny": "7.00-15.30",
+     "miejsce": "obwód 377",
+     "kolo": null,
+     "obwod": "377",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
+     "sezon": null,
+     "odczyt": "tekst"
     },
     {
      "data": "2025-10-19",
@@ -646,6 +681,17 @@
     "https://www.minskmazowiecki.pl/"
    ],
    "status": "ok",
+   "pages": [
+    {
+     "url": "https://www.minskmazowiecki.pl/3585,plan-polowan-2024-2026"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/1116,polowania"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/3584,plan-polowan-2026-2027"
+    }
+   ],
    "blocked": [],
    "fallback_for": null,
    "latest": "2027-02-21",
@@ -750,6 +796,240 @@
      "url": "https://www.minskmazowiecki.pl/plik,16385,plan-polowan-zbiorowych-w-sezonie-2024-2025-na-wszystkich-obwodach-dzierzawionych-przez-kolo-lowieckie.pdf",
      "title": "Pobierz",
      "checked": "2026-12-18",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,21178,obwieszczenie-dyrektora-regionalnego-zarzadu-gospodarki-wodnej-w-warszawie-panstwowego-gospodarstwa-wodnego-wody-polskie-znak-w-ruz-4210-211-2026-bap.pdf",
+     "title": "OBWIESZCZENIE Dyrektora Regionalnego Zarządu Gospodarki Wodnej w Warszawie Państwowego Gospodarstwa Wodnego Wody Polskie znak W.RUZ.4210.211.2026.BAP (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,21072,obwieszczenie-wojewody-mazowieckiego-ze-w-dniu-28-pazdziernika-2026-r-zostala-wydana-przez-wojewode-mazowieckiego-decyzja-nr-195-spec-2026-o-zezwoleniu-na-wejscie-na-teren-nieruchomosci-dla-budowa-gazociagu-dn700-mop-8-4-mpa-relacji.pdf",
+     "title": "OBWIESZCZENIE WOJEWODY MAZOWIECKIEGO że w dniu 28 października 2026 r. została wydana przez Wojewodę Mazowieckiego decyzja Nr 195/SPEC/2026 o zezwoleniu na wejście na teren nieruchomości dla: „Budowa gazociągu DN700 MOP 8,4 MPa relacji Stanisławów – Wola Karczewska”. (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,21055,obwieszczenie-o-nalozeniu-obowiazku-przeprowadzenia-oceny-oddzialywania-na-srodowisko-dla-planowanego-zadania-pn-budowa-budynku-uslugowo-magazynowego-z-czescia-biurowo-socjalna-wraz-z-infrastruktura-techniczna-etap-i-dzialki-nr-258-259-1.pdf",
+     "title": "Obwieszczenie o nałożeniu obowiązku przeprowadzenia oceny oddziaływania na środowisko  dla planowanego zadania pn. „Budowa budynku usługowo - magazynowego z częścią biurowo-socjalną wraz z infrastrukturą techniczną (Etap I) - działki nr 258, 259/1, 259/2, 262, 263 i 270, obręb 0016 Grębiszew, gmina Mińsk Mazowiecki, powiat miński, województwo mazowieckie (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,21019,obwieszczenie-dot-rozbudowy-drog-gminnych-ul-slonecznej-i-ul-krotkiej-w-miejscowosci-stojadla-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie dot. rozbudowy dróg gminnych - ul. Słonecznej i ul. Krótkiej w miejscowości Stojadła, gmina Mińsk Mazowiecki (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,21018,obwieszczenie-dot-budowy-odcinka-drogi-gminnej-ul-szkolnej.pdf",
+     "title": "Obwieszczenie dot. budowy odcinka drogi gminnej ul. Szkolnej (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,21011,obwieszczenie-dgl-wop-710-5-8-2026-dk-4523534-19265608-15505540-warszawa-17-11-2026-o-wydaniu-przez-ministra-klimatu-i-srodowiska-dnia-16-listopada-2026-r-decyzji-znak-dgl-wop-710-5-7-2026-dk-utrzymujacej-w-mocy-decyzje-marszalka.pdf",
+     "title": "Obwieszczenie DGL-WOP.710.5.8.2026.DK, 4523534.19265608.15505540 Warszawa, 17-11-2026 o wydaniu przez Ministra Klimatu i Środowiska dnia 16 listopada 2026 r., decyzji znak: DGL-WOP.710.5.7.2026.DK, utrzymującej w mocy decyzję Marszałka Województwa Mazowieckiego z 7 sierpnia 2026 r., znak: PE-I.7440.2.2026.KP, w sprawie zatwierdzenia projektu robót geologicznych dla inwestycji pn.: „Budowa gazociągu DN700 8,4 MPa relacji Stanisławów-Wola Karczewska”  (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,21008,obwieszczenie-o-zgromadzeniu-materialu-dowodowego-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazami-w-bryle-budynku-wraz-z-niezbedna-infrastruktura-i.pdf",
+     "title": "Obwieszczenie o zgromadzeniu materiału dowodowego w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania   pn. „Budowa budynków mieszkalnych jednorodzinnych z garażami w bryle budynku wraz z niezbędną infrastrukturą i zagospodarowaniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 228/1, 228/2, 228/3, 228/4, 228/5, 228/6 usytuowanych we wsi Barcząca, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane i działki pod drogi wewnętrzne” (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,21007,obwieszczenie-o-zawieszeniu-postepowania-dla-planowanego-przedsiewziecia-polegajacego-na-realizacji-zespolu-obiektow-budowlanych-oraz-infrastruktury-towarzyszacej-realizowanych-etapami-w-niedzialce-drugiej-dz-110-1-111-1-292-148-2-149-4.pdf",
+     "title": "Obwieszczenie o zawieszeniu postępowania dla  planowanego przedsięwzięcia polegającego na realizacji zespołu obiektów budowlanych oraz infrastruktury towarzyszącej, realizowanych etapami W Niedziałce Drugiej dz. 110/1, 111/1, 292, 148/2, 149/4. (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,21005,obwieszczenie-o-zebraniu-materialu-dowodowego-w-sprawie-o-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-wymianie-na-dwa-podziemne-zbiorniki-paliw-plynnych-i-zbiornika-na-gaz-lpg-na-terenie-istniejacej-stacji.pdf",
+     "title": "Obwieszczenie o zebraniu materiału dowodowego w sprawie o wydanie decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na wymianie na dwa podziemne zbiorniki paliw płynnych i zbiornika na gaz LPG na terenie istniejącej Stacji Paliw na działkach o numerach ewidencyjnych 2/1, 2/3, 3/5 w miejscowości Maliszew (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20996,obwieszczenie-w-sprawie-postepowania-o-wydaniu-decyzji-zezwalajacej-na-realizacje-inwestycji-drogowej-polegajacej-na-budowie-odcinka-drogi-gminnej-ul-szkolnej-w-miejscowosci-cyganka-gm-debe-wielkie.pdf",
+     "title": "Obwieszczenie w sprawie postępowania o wydaniu decyzji zezwalającej na realizację inwestycji drogowej, polegającej na budowie odcinka drogi gminnej ul.Szkolnej w miejscowości Cyganka, gm.Dębe Wielkie (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20993,obwieszczenie-o-wydaniu-pozwolenia-wodnoprawnego-ww-zuz-4210-1-659-2026.pdf",
+     "title": "Obwieszczenie o wydaniu pozwolenia wodnoprawnego WW.ZUZ.4210.1.659.2026 (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20992,obwieszczenie-o-wydaniu-pozwolenia-wodnoprawnego-znak-ww-zuz-4210-1-658-2026.pdf",
+     "title": "Obwieszczenie o wydaniu pozwolenia wodnoprawnego znak WW.ZUZ.4210.1.658.2026 (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20970,obwieszczenie-wystapienie-o-uzgodnienie-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-techniczna-i-zagospodarowaniem-terenu-dzialki-o.pdf",
+     "title": "OBWIESZCZENIE wystąpienie o uzgodnienie w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą techniczną i zagospodarowaniem terenu działki o nr 101/19 położonej we wsi Stare Zakole, gmina Mińsk Mazowiecki wraz z podziałem ww. działki na działki budowlane oraz działkę pod drogę wewnętrzną (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20969,obwieszczenie-o-przystapieniu-do-przeprowadzenia-oceny-oddzialywania-na-srodowisko-dla-planowanego-przedsiewziecia-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z.pdf",
+     "title": "OBWIESZCZENIE o przystąpieniu do przeprowadzenia oceny oddziaływania na środowisko dla planowanego przedsięwzięcia w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą techniczną i zagospodarowaniem terenu działki o nr 101/19 położonej we wsi Stare Zakole, gmina Mińsk Mazowiecki wraz z podziałem ww. działki na działki budowlane oraz działkę pod drogę wewnętrzną (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20968,obwieszczenie-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-techniczna-i-zagospodarowaniem-terenu-dzialki-o-nr.pdf",
+     "title": "OBWIESZCZENIE o wszczęciu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą techniczną i zagospodarowaniem terenu działki o nr 101/19 położonej we wsi Stare Zakole, gmina Mińsk Mazowiecki wraz z podziałem ww. działki na działki budowlane oraz działkę pod drogę wewnętrzną (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20954,obwieszczenie-starosty-mlnskiego-z-dnia-29-pazdziernika-2026-r-w-sprawie-rozbudowy-drogi-gminnej-ul-granicznej-w-miejscowosciach-gliniak-huta-minska-i-cielechowizna-w-gminie-minsk-mazowiecki.pdf",
+     "title": "OBWIESZCZENIE STAROSTY MlŃSKIEGO z dnia 29 października 2026 r. w sprawie rozbudowy drogi gminnej ul. Granicznej w miejscowościach Gliniak, Huta Mińska i Cielechowizna w gminie Mińsk Mazowiecki (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20947,obwieszczenie-starosty-minskiego-z-dnia-22-pazdziernika-2026-r-w-sprawie-rozbudowy-drog-gminnych-ul-slonecznej-i-ul-krotkiej-w-miejscowosci-stojadla-gm-minsk-mazowiecki.pdf",
+     "title": "OBWIESZCZENIE STAROSTY MIŃSKIEGO z dnia 22 października 2026 r w sprawie rozbudowy dróg gminnych ul. Słonecznej i ul. Krótkiej w miejscowości Stojadła, gm. Mińsk Mazowiecki (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20898,obwieszczenie-starosty-minskiego-z-dnia-14-pazdziernika-2026-r-sprawie-postepowania-o-wydanie-decyzji-zezwalajacej-na-realizacje-inwestycji-drogowej-polegajacej-na-rozbudowie-drogi-gminnej-ul-granicznej-w-miejscowosciach-gliniak-huta-minska.pdf",
+     "title": "OBWIESZCZENIE STAROSTY MIŃSKIEGO z dnia 14 października 2026 r. sprawie postępowania o wydanie decyzji zezwalającej na realizację inwestycji drogowej, polegającej na rozbudowie drogi gminnej ul. Granicznej w miejscowościach Gliniak, Huta Mińska i Cielechowizna w gminie Mińsk Mazowiecki. (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20805,obwieszczenie-zakonczenie-postepowania.pdf",
+     "title": "Obwieszczenie - zakończenie postępowania (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20701,obwieszczenie-o-wszczeciu-postepowania-administracyjnego-znak-ww-zuz-4210-1-658-2026.pdf",
+     "title": "OBWIESZCZENIE o wszczęciu postępowania administracyjnego znak WW.ZUZ.4210.1.658.2026 (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20700,obwieszczenie-o-wydaniu-decyzji-udzielajacej-operatorowi-gazociagow-przesylowych-gaz-system-s-a-z-siedziba-w-warszawie-pozwolen-wodnoprawnych-na-wykonanie-i-likwidacje-urzadzen-wodnych-znak-ww-zuz-4210-1-648-2026.pdf",
+     "title": "OBWIESZCZENIE o wydaniu decyzji udzielającej Operatorowi Gazociągów Przesyłowych GAZ-SYSTEM S.A. z siedzibą w Warszawie, pozwoleń wodnoprawnych na wykonanie i likwidację urządzeń wodnych znak WW.ZUZ.4210.1.648.2026 (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20699,obwieszczenie-o-wszczeciu-postepowania-administracyjnego-ww-zuz-4210-1-659-2026.pdf",
+     "title": "OBWIESZCZENIE o wszczęciu postępowania administracyjnego WW.ZUZ.4210.1.659.2026 (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20692,obwieszczenie-znak-wd-zuz-4210-1-239-2026-ra-r-o-wydaniu-decyzji-nr-298-2026-tj-pozwolenie-wodnoprawne.pdf",
+     "title": "Obwieszczenie znak  WD.ZUZ.4210.1.239.2026.RA r., o wydaniu decyzji nr 298/2026, tj. pozwolenie wodnoprawne (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20617,obwieszczenie-z-dnia-8-wrzesnia-2026-r-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-rozbudowa-drogi-gminnej-nr-220811w-w-miejscowosci-zakole-wiktorowo-oraz-w-miejscowosci-stare-zakole.pdf",
+     "title": "OBWIESZCZENIE z dnia 8 września 2026 r. o wszczęciu postępowania w sprawie wydania decyzji o zezwoleniu na realizację inwestycji drogowej ,,rozbudowa drogi gminnej nr 220811W w miejscowości Zakole Wiktorowo oraz w miejscowości Stare Zakole, gmina Mińsk Mazowiecki\" (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20611,obwieszczenie-z-dnia-8-wrzesnia-2026-r-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-rozbudowa-drog-gminnych-ul-slonecznej-i-ul-krotkiej-w-miejscowosci-stojadla-gm-minsk-mazowiecki.pdf",
+     "title": "OBWIESZCZENIE z dnia 8 września 2026 r. o wszczęciu postępowania w sprawie wydania decyzji o zezwoleniu na realizację inwestycji drogowej „rozbudowa dróg gminnych ul. Słonecznej i ul. Krótkiej w miejscowości Stojadła, gm. Mińsk Mazowiecki” (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20554,obwieszczenie-z-dnia-1-wrzesnia-2026-r-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-rozbudowa-drogi-gminnej-ul-granicznej-w-miejscowosciach-gliniak-huta-minska-i-cielechowizna-w-gminie.pdf",
+     "title": "OBWIESZCZENIE z dnia 1 września 2026 r. o wszczęciu postępowania w sprawie wydania decyzji o zezwoleniu na realizację inwestycji drogowej „rozbudowa drogi gminnej ul. Granicznej w miejscowościach Gliniak, Huta Mińska i Cielechowizna w gminie Mińsk Mazowiecki\". (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20546,obwieszczenie-starosty-minskiego-z-dnia-26-sierpnia-2026-r-dot-budowie-drogi-gminnej-ul-wisniowej-w-targowce.pdf",
+     "title": "OBWIESZCZENIE STAROSTY MIŃSKIEGO z dnia 26 sierpnia 2026 r. dot. budowie drogi gminnej ul. Wiśniowej w Targówce (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20540,obwieszczenie-o-wszczeciu-postepowania-i-wstapieniu-o-opinie-dla-zadania-pn-budowa-budynku-uslugowo-magazynowego-z-czescia-biurowo-socjalna-wraz-z-infrastruktura-techniczna-etap-i-dzialki-nr-258-259-1-259-2-262-263-i-270-obreb-0016.pdf",
+     "title": "Obwieszczenie o wszczęciu postępowania i wstąpieniu o opinie dla zadania pn.,,Budowa budynku usługowo - magazynowego z częścią biurowo-socjalną wraz z infrastrukturą techniczną (Etap I) - działki nr 258, 259/1, 259/2, 262, 263 i 270, obręb 0016 Grębiszew, gmina Mińsk Mazowiecki, powiat miński, województwo mazowieckie (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20538,obwieszczenie-o-wszczeciu-postepowania-administracyjnego-ww-zuz-4210-1-648-2026.pdf",
+     "title": "Obwieszczenie o wszczęciu postępowania administracyjnego WW.ZUZ.4210.1.648.2026 (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20536,obwieszczenie-znak-wd-zuz-4210-1-239-2026-ra-o-wszczeciu-postepowania.pdf",
+     "title": "OBWIESZCZENIE znak WD.ZUZ.4210.1.239.2026.RA o wszczęciu postępowania (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20442,obwieszczenie-pe-i-7440-2-2026-kp-z-10-sierpnia-2026r-r-dotyczy-wniosku-o-zatwierdzenie-projektu-robot-geologicznych-dla-inwestycji-pn-budowa-gazociagu-dn700-8-4-mpa-relacji-stanislawow-wola-karczewska.pdf",
+     "title": "Obwieszczenie PE-I.7440.2.2026.KP z 10 sierpnia 2026r r Dotyczy: wniosku o zatwierdzenie projektu robót geologicznych dla inwestycji pn.: „Budowa gazociągu DN700 8,4 MPa relacji Stanisławów – Wola Karczewska”  (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20415,obwieszczenie-ww-zuz-4210-1-461-2025.pdf",
+     "title": "OBWIESZCZENIE WW.ZUZ.4210.1.461.2025  (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20358,obwieszczenie-o-zawieszeniu-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-budowie-6-budynkow-mieszkalnych-jednorodzinnych-dwulokalowych-w-miejscowosci-gamratka-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o zawieszeniu postepowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na budowie 6 budynków mieszkalnych jednorodzinnych dwulokalowych w miejscowości Gamratka, gmina Mińsk Mazowiecki (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20348,obwieszczenie-o-o-przystapieniu-do-przeprowadzenia-oceny-oddzialywania-na-srodowisko-w-toku-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazami-w.pdf",
+     "title": "Obwieszczenie o o przystąpieniu do przeprowadzenia oceny oddziaływania na środowisko w toku postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. „Budowa budynków mieszkalnych jednorodzinnych z garażami w bryle budynku wraz z niezbędną infrastrukturą i zagospodarowaniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 228/1, 228/2, 228/3, 228/4, 228/5, 228/6 usytuowanych we wsi Barcząca, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane i działki pod drogi wewnętrzne\". (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20347,obwieszczenie-o-wystapieniu-o-opinie-w-toku-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazami-w-bryle-budynku-wraz-z-niezbedna-infrastruktura-i.pdf",
+     "title": "Obwieszczenie o wystąpieniu o opinię w toku postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. „Budowa budynków mieszkalnych jednorodzinnych z garażami w bryle budynku wraz z niezbędną infrastrukturą i zagospodarowaniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 228/1, 228/2, 228/3, 228/4, 228/5, 228/6 usytuowanych we wsi Barcząca, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane i działki pod drogi wewnętrzne\". (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20346,obwieszczenie-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazami-w-bryle-budynku-wraz-z-niezbedna-infrastruktura-i-zagospodarowaniem.pdf",
+     "title": "Obwieszczenie o wszczęciu postepowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. „Budowa budynków mieszkalnych jednorodzinnych z garażami w bryle budynku wraz z niezbędną infrastrukturą i zagospodarowaniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 228/1, 228/2, 228/3, 228/4, 228/5, 228/6 usytuowanych we wsi Barcząca, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane i działki pod drogi wewnętrzne\". (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20332,obwieszczenie-o-przedluzeniu-terminu-zalatwienia-sprawy-wydania-decyzji-srodowiskowej-dla-zadania-polegajacego-na-wymianie-na-dwa-podziemne-zbiorniki-paliw-plynnych-i-zbiornika-na-gaz-lpg-na-terenie-istniejacej-stacji-paliw-na-dzialkach-o.pdf",
+     "title": "Obwieszczenie o przedłużeniu terminu załatwienia sprawy wydania decyzji środowiskowej dla zadania polegającego na wymianie na dwa podziemne zbiorniki paliw płynnych i zbiornika na gaz LPG na terenie istniejącej Stacji Paliw na działkach o numerach ewidencyjnych 2/1, 2/3, 3/5 w miejscowości Maliszew, gmina Mińsk Mazowiecki (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20331,obwieszczenie-o-przedluzeniu-terminu-zalatwienia-sprawy-wydania-decyzji-srodowiskowej-dla-zadania-polegajacego-na-budowie-lakierni-na-dzialce-nr-114-1-polozonej-w-miejscowosci-barczaca-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o przedłużeniu terminu załatwienia sprawy wydania decyzji środowiskowej dla zadania polegającego na budowie lakierni na działce nr 114/1 położonej w miejscowości Barcząca, gmina Mińsk Mazowiecki. (PDF)",
+     "checked": "2026-12-21",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,20330,obwieszczenie-o-przystapieniu-do-przeprowadzenia-oceny-oddzialywania-na-srodowisko-dla-planowanego-przedsiewziecia-polegajacego-na-budowie-lakierni-na-dzialce-nr-114-1-polozonej-w-miejscowosci-barczaca-gmina-minsk-mazowiecki.pdf",
+     "title": "OBWIESZCZENIE o przystąpieniu do przeprowadzenia oceny oddziaływania na środowisko dla planowanego przedsięwzięcia polegającego na budowie lakierni na działce nr 114/1 położonej w miejscowości Barcząca, gmina Mińsk Mazowiecki. (PDF)",
+     "checked": "2026-12-21",
      "mode": "tekst"
     }
    ],
@@ -2274,6 +2554,11 @@
     "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2"
    ],
    "status": "ok",
+   "pages": [
+    {
+     "url": "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2"
+    }
+   ],
    "blocked": [],
    "fallback_for": null,
    "latest": "2027-02-28",
@@ -4928,6 +5213,24 @@
     }
    ]
   },
+  "halinow": {
+   "name": "Halinów",
+   "start": [
+    "https://halinow.pl/strona-3719-plan_polowan_zbiorowych_w_sezonie_2026.html",
+    "https://halinow.pl/"
+   ],
+   "status": "ok",
+   "pages": [
+    {
+     "url": "https://halinow.pl/strona-3719-plan_polowan_zbiorowych_w_sezonie_2026.html"
+    }
+   ],
+   "blocked": [],
+   "fallback_for": null,
+   "latest": "",
+   "sources": [],
+   "hunts": []
+  },
   "bachus": {
    "name": "Bachus",
    "start": [
@@ -4938,9 +5241,15 @@
     "http://sawin.pl/urzad-gminy.html"
    ],
    "status": "ok",
+   "pages": [
+    {
+     "url": "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2"
+    }
+   ],
    "blocked": [
     "https://ugsawin.bip.lubelskie.pl/?id=6",
-    "https://ugsawin.bip.gov.pl/"
+    "https://ugsawin.bip.gov.pl/",
+    "https://ugsawin.bip.lubelskie.pl/sitemap.xml"
    ],
    "fallback_for": null,
    "latest": "2027-02-28",
@@ -7590,11 +7899,77 @@
     "https://bip.jeziorany.com.pl/",
     "https://www.bip.gov.pl/subjects/13853,Urz%C4%85d+Miejski+Jeziorany.html"
    ],
-   "status": "brak_zrodla",
+   "status": "ok",
+   "pages": [
+    {
+     "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych"
+    },
+    {
+     "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17437,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowiecki-nr-54-Knieja-Olsztyn.html"
+    },
+    {
+     "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17633,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-quotWrzosquot-Lidzbar.html"
+    }
+   ],
    "blocked": [],
    "fallback_for": null,
    "latest": "",
-   "sources": [],
+   "sources": [
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2025/01/Harmonogram_2025_I_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – I kwartał 2025 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2025/03/Harmonogram-2025-II-kw-Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – II kwartał 2025 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2025/06/Harmonogram-2025-III-kw-Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – III kwartał 2025 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/03/Harmonogram_2025_IV_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – IV kwartał 2025 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/03/Harmonogram_2026_I_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – I kwartał 2026 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/03/Harmonogram_2026_II_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – II kwartał 2026 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/06/Harmonogram_2026_IIIkw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – III kwartał 2026 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/12/Harmonogram_2026_IV_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – IV kwartał 2026 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/12/Harmonogram_2027_I_kw_Jeziorany.pdf",
+     "title": "Harmonogram odbioru odpadów – I kwartał 2027 r.",
+     "checked": "2026-12-20",
+     "mode": "tekst"
+    }
+   ],
    "hunts": [],
    "neighbors": {
     "powiat": "olsztyński",
@@ -7605,26 +7980,58 @@
     ]
    }
   },
-  "halinow": {
-   "name": "Halinów",
+  "kolno": {
+   "name": "Kolno",
    "start": [
-    "https://halinow.pl/strona-3606-kola_lowieckie.html",
-    "https://halinow.pl/strona-23-urzad_miejski.html",
-    "https://halinow.pl/",
-    "https://www.bip.halinow.pl/"
+    "https://bip.kolno-gmina.pl/121/Kola_lowieckie/"
+   ],
+   "status": "zablokowane",
+   "pages": [],
+   "blocked": [
+    "https://bip.kolno-gmina.pl/121/Kola_lowieckie/",
+    "https://bip.kolno-gmina.pl/sitemap.xml",
+    "https://bip.kolno-gmina.pl/mapa_strony.html"
+   ],
+   "fallback_for": "miejska-wies",
+   "latest": "",
+   "sources": [],
+   "hunts": []
+  },
+  "barczewo": {
+   "name": "Barczewo",
+   "start": [
+    "https://bip.barczewo.pl/3799/lowiectwo.html"
    ],
    "status": "ok",
-   "blocked": [],
-   "fallback_for": null,
-   "latest": "",
-   "sources": [
+   "pages": [
     {
-     "url": "https://halinow.pl/strona-3719-plan_polowan_zbiorowych_w_sezonie_2026.html",
-     "title": "https://halinow.pl/strona-3719-plan_polowan_zbiorowych_w_sezonie_2026.html",
-     "checked": "2026-12-21",
-     "mode": "tekst"
+     "url": "https://bip.barczewo.pl/6487/terminarz-przeszukiwania-obwodow-lowieckich-zwiazku-z-zwalczaniem-i-zapobieganiem-asf-oraz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-im-j-ejsmonda-w-olsztynie.html"
+    },
+    {
+     "url": "https://bip.barczewo.pl/6507/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-bor-w-wipsowie-prowadzonych-na-terenie-gminy-barczewo.html"
+    },
+    {
+     "url": "https://bip.barczewo.pl/6541/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo.html"
     }
    ],
+   "blocked": [],
+   "fallback_for": "miejska-wies",
+   "latest": "",
+   "sources": [],
+   "hunts": []
+  },
+  "biskupiec": {
+   "name": "Biskupiec",
+   "start": [
+    "https://biskupiec.pl/blog/plany-polowan-zbiorowych/",
+    "https://biskupiec.pl/srodowisko/zwierzeta/kalendarz-polowan/"
+   ],
+   "status": "blad_pobierania",
+   "pages": [],
+   "blocked": [],
+   "fallback_for": "miejska-wies",
+   "latest": "",
+   "sources": [],
    "hunts": []
   }
  }
