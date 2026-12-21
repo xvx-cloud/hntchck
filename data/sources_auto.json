@@ -31,5 +31,33 @@
    "https://www.bip.halinow.pl/"
   ],
   "proby": 1
+ },
+ {
+  "id": "kolno",
+  "name": "Kolno",
+  "start": [
+   "https://bip.kolno-gmina.pl/121/Kola_lowieckie/"
+  ],
+  "proby": 1,
+  "fallback_for": "miejska-wies"
+ },
+ {
+  "id": "barczewo",
+  "name": "Barczewo",
+  "start": [
+   "https://bip.barczewo.pl/3799/lowiectwo.html"
+  ],
+  "proby": 1,
+  "fallback_for": "miejska-wies"
+ },
+ {
+  "id": "biskupiec",
+  "name": "Biskupiec",
+  "start": [
+   "https://biskupiec.pl/blog/plany-polowan-zbiorowych/",
+   "https://biskupiec.pl/srodowisko/zwierzeta/kalendarz-polowan/"
+  ],
+  "proby": 1,
+  "fallback_for": "miejska-wies"
  }
 ]

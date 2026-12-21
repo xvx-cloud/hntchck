@@ -1,1 +1,10 @@
-{}
+{
+ "miejska-wies": {
+  "powiat": "olsztyński",
+  "ids": [
+   "kolno",
+   "barczewo",
+   "biskupiec"
+  ]
+ }
+}

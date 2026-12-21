@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:41:41Z",
+ "generated": "2026-12-21T05:53:20Z",
  "gminy": {
   "ceglow": {
    "name": "Cegłów",
@@ -7590,67 +7590,20 @@
     "https://bip.jeziorany.com.pl/",
     "https://www.bip.gov.pl/subjects/13853,Urz%C4%85d+Miejski+Jeziorany.html"
    ],
-   "status": "ok",
+   "status": "brak_zrodla",
    "blocked": [],
    "fallback_for": null,
    "latest": "",
-   "sources": [
-    {
-     "url": "https://jeziorany.com.pl/wp-content/uploads/2025/01/Harmonogram_2025_I_kw_Jeziorany.pdf",
-     "title": "Harmonogram odbioru odpadów – I kwartał 2025 r.",
-     "checked": "2026-12-20",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://jeziorany.com.pl/wp-content/uploads/2025/03/Harmonogram-2025-II-kw-Jeziorany.pdf",
-     "title": "Harmonogram odbioru odpadów – II kwartał 2025 r.",
-     "checked": "2026-12-20",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://jeziorany.com.pl/wp-content/uploads/2025/06/Harmonogram-2025-III-kw-Jeziorany.pdf",
-     "title": "Harmonogram odbioru odpadów – III kwartał 2025 r.",
-     "checked": "2026-12-20",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/03/Harmonogram_2025_IV_kw_Jeziorany.pdf",
-     "title": "Harmonogram odbioru odpadów – IV kwartał 2025 r.",
-     "checked": "2026-12-20",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/03/Harmonogram_2026_I_kw_Jeziorany.pdf",
-     "title": "Harmonogram odbioru odpadów – I kwartał 2026 r.",
-     "checked": "2026-12-20",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/03/Harmonogram_2026_II_kw_Jeziorany.pdf",
-     "title": "Harmonogram odbioru odpadów – II kwartał 2026 r.",
-     "checked": "2026-12-20",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/06/Harmonogram_2026_IIIkw_Jeziorany.pdf",
-     "title": "Harmonogram odbioru odpadów – III kwartał 2026 r.",
-     "checked": "2026-12-20",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/12/Harmonogram_2026_IV_kw_Jeziorany.pdf",
-     "title": "Harmonogram odbioru odpadów – IV kwartał 2026 r.",
-     "checked": "2026-12-20",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://jeziorany.com.pl/wp-content/uploads/2026/12/Harmonogram_2027_I_kw_Jeziorany.pdf",
-     "title": "Harmonogram odbioru odpadów – I kwartał 2027 r.",
-     "checked": "2026-12-20",
-     "mode": "tekst"
-    }
-   ],
-   "hunts": []
+   "sources": [],
+   "hunts": [],
+   "neighbors": {
+    "powiat": "olsztyński",
+    "ids": [
+     "kolno",
+     "barczewo",
+     "biskupiec"
+    ]
+   }
   },
   "halinow": {
    "name": "Halinów",
@@ -7668,7 +7621,7 @@
     {
      "url": "https://halinow.pl/strona-3719-plan_polowan_zbiorowych_w_sezonie_2026.html",
      "title": "https://halinow.pl/strona-3719-plan_polowan_zbiorowych_w_sezonie_2026.html",
-     "checked": "2026-12-20",
+     "checked": "2026-12-21",
      "mode": "tekst"
     }
    ],
