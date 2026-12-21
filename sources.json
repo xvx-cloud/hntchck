@@ -20,5 +20,13 @@
     "start": [
       "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2"
     ]
+  },
+  {
+    "id": "halinow",
+    "name": "Halinów",
+    "start": [
+      "https://halinow.pl/strona-3719-plan_polowan_zbiorowych_w_sezonie_2026.html",
+      "https://halinow.pl/"
+    ]
   }
 ]
