@@ -119,6 +119,7 @@ function places(d){
     r.appendChild(el("b",g.name+(g.fallback_for&&G[g.fallback_for]?" (sąsiednia dla: "+G[g.fallback_for].name+")":"")+": "));
     r.appendChild(document.createTextNode(g.status==="ok"?n+" polowań w bazie, w tym nadchodzących: "+up+(g.latest?" (najpóźniejszy znany termin: "+g.latest+")":""):g.status==="zablokowane"?"strony urzędu zabraniają automatycznego odczytu, więc nie ma tu danych.":g.status==="brak_zrodla"?"nie znaleziono ogłoszeń ani na stronie urzędu, ani na gov.pl"+(g.neighbors?"; pokazujemy dane z sąsiednich gmin":""):"nie udało się pobrać stron urzędu"));
     if(g.status==="zablokowane"){r.appendChild(document.createTextNode(" Sprawdź ręcznie: "));(g.blocked||[]).filter(function(u){return u.indexOf("http")===0}).slice(0,2).forEach(function(u,i){if(i)r.appendChild(document.createTextNode(", "));var a=el("a","strona urzędu");a.href=u;a.target="_blank";a.rel="noopener";r.appendChild(a)})}
+    (g.pages||[]).slice(0,2).forEach(function(p){if(p.url&&p.url.indexOf("http")===0){r.appendChild(document.createTextNode(" · "));var a=el("a","strona urzędu z planami");a.href=p.url;a.target="_blank";a.rel="noopener";r.appendChild(a);if(p.updated)r.appendChild(document.createTextNode(" (aktualizacja strony: "+p.updated+")"))}});
     pl.appendChild(r)});
   var a=document.getElementById("add");a.textContent="";
   if(FORM_URL){a.appendChild(el("p","Nie widzisz swojej miejscowości? Zgłoś ją. Zgłoszenia zatwierdzam ręcznie, a robot dodaje miejscowość przy najbliższej aktualizacji (zwykle w ciągu doby).","mu"));
