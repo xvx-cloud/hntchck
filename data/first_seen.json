@@ -1,0 +1,38 @@
+{
+ "ceglow": {
+  "added": "0000-00-00",
+  "first_data": "0000-00-00"
+ },
+ "minsk-mazowiecki": {
+  "added": "0000-00-00",
+  "first_data": "0000-00-00"
+ },
+ "sawin": {
+  "added": "0000-00-00",
+  "first_data": "0000-00-00"
+ },
+ "halinow": {
+  "added": "0000-00-00",
+  "first_data": "2026-12-22"
+ },
+ "bachus": {
+  "added": "0000-00-00",
+  "first_data": "0000-00-00"
+ },
+ "miejska-wies": {
+  "added": "0000-00-00",
+  "first_data": null
+ },
+ "kolno": {
+  "added": "0000-00-00",
+  "first_data": null
+ },
+ "barczewo": {
+  "added": "0000-00-00",
+  "first_data": "2026-12-22"
+ },
+ "biskupiec": {
+  "added": "0000-00-00",
+  "first_data": null
+ }
+}
