@@ -375,7 +375,8 @@ def run():
                 docs[u] = {"sha": sha, "title": extra if kind == "pdf" else u, "mode": mode, "result": res,
                            "checked": time.strftime("%Y-%m-%d")}
                 save_state(state); outcome[u] = "odczytano"
-                log("  odczytano:", u, f"({mode})", "OK")
+                log("  odczytano:", u, f"({mode})", "| typ:", (res.get("typ_dokumentu") if isinstance(res, dict) else "?"),
+                    "| terminow:", len((res.get("polowania") or []) if isinstance(res, dict) else []))
             except Exception as e:
                 outcome[u] = "blad_odczytu"; log("  blad dokumentu", u, e)
         diag = diagnose(cand, docs, outcome)
