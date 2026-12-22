@@ -545,7 +545,7 @@
    "checked": "2026-12-18"
   },
   "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html": {
-   "sha": "c1fb03a3ba2c15fd94da866c5f0b5e6e9457d451aefe5628d7fdb400ff3dad71",
+   "sha": "51fae2552ffce47c0f51d32e3eb211117b900b47830e6798ee1c47bdfde8a7c6",
    "title": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
    "mode": "tekst",
    "result": {
@@ -561,7 +561,7 @@
       "kolo": null,
       "obwod": "377",
       "pewnosc": "wysoka",
-      "uwaga": null
+      "uwaga": "Ogłoszenie z 02-01-2025 w UMiG Cegłów; polowanie zbiorowe na terenie obwodu 377."
      },
      {
       "data": "2025-01-19",
@@ -570,11 +570,11 @@
       "kolo": null,
       "obwod": "377",
       "pewnosc": "wysoka",
-      "uwaga": null
+      "uwaga": "Ogłoszenie z 02-01-2025 w UMiG Cegłów; polowanie zbiorowe na terenie obwodu 377."
      }
     ]
    },
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   }
  },
  "minsk-mazowiecki": {
@@ -2456,6 +2456,513 @@
     "polowania": []
    },
    "checked": "2026-12-21"
+  },
+  "https://www.minskmazowiecki.pl/plik,20306,obwieszczenie-o-wydaniu-postanowienia-w-sprawie-nalozenia-obowiazku-przeprowadzenia-oceny-oddzialywania-na-srodowisko-dla-zadania-polegajacego-na-realizacji-zespolu-obiektow-budowlanych-oraz-infrastruktury-towarzyszacej-realizowanych.pdf": {
+   "sha": "7b3c035acc74864dfcfb1e40c40c37fc1e0696a0158e37588737a803bfefc242",
+   "title": "Obwieszczenie o wydaniu postanowienia w sprawie nałożenia obowiązku  przeprowadzenia oceny oddziaływania na środowisko dla zadania polegającego na realizacji zespołu obiektów budowlanych oraz infrastruktury towarzyszącej, realizowanych etapami (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,20237,obwieszczenie-o-wydaniu-decyzji-srodowiskowej-dla-zadania-polegajacego-na-produkcji-wyrobow-do-systemow-ocieplen-budynkow-na-dzialkach-o-nr-ewid-7-11-7-14-8-4-obreb-dziekowizna-wraz-z-jej-trescia.pdf": {
+   "sha": "828925f505f63b7e60bd494e5ad197233913671730279dc9369fce6688aea4ad",
+   "title": "Obwieszczenie o wydaniu decyzji środowiskowej dla zadania polegającego na produkcji wyrobów do systemów ociepleń budynków, na działkach o nr ewid. 7/11, 7/14, 8/4 obręb Dziękowizna wraz z jej treścią (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,20159,obwieszczenie-dotyczy-wniosku-o-zatwierdzenie-projektu-robot-geologicznych-dla-inwestycji-pn-budowa-gazociagu-dn700-8-4-mpa-relacji-stanislawow-wola-karczewska-wizualizacja-pdf.pdf": {
+   "sha": "41afc6a29316faec32b93064e6e8f8429bad6852a7a4b5e728866ddedb076871",
+   "title": "Obwieszczenie - Dotyczy: wniosku o zatwierdzenie projektu robót geologicznych dla inwestycji pn.: „Budowa gazociągu DN700 8,4 MPa relacji Stanisławów – Wola Karczewska” - wizualizacja PDF (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,20119,obwieszczeie-wojewody-mazowieckiego-znak-wir-i-747-3-6-2026-ik1-w-sprawie-wszczecia-postepowania-dot-wniosku-o-wydanie-decyzji-o-zezwoleniu-na-wejscie-na-teren-nieruchomosci-dla-zadania-budowa-gazociagu-dn700-mop-8-4-mpa-relacji-stanislawow.pdf": {
+   "sha": "d50020d0351b9f80c4c78852ad65cdc4e5a3c783edc4cd717b874e31dd387d9c",
+   "title": "OBWIESZCZEIE WOJEWODY MAZOWIECKIEGO znak WIR-I.747.3.6.2026.IK1 w sprawie wszczęcia postępowania dot. wniosku o wydanie decyzji o zezwoleniu na wejście na teren  nieruchomości dla zadania „Budowa gazociągu DN700 MOP 8,4 MPa relacji Stanisławów – Wola Karczewska”. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,20099,obwieszczenie-o-wszczeciu-postepowania-administracyjnego-znak-ww-zuz-4210-1-461-2026.pdf": {
+   "sha": "2241b6a3993a222e2dde6acb1997520d3ad70a964683a08abfbdbcc717d857b9",
+   "title": "OBWIESZCZENIE o wszczęciu postępowania administracyjnego znak WW.ZUZ.4210.1.461.2026 (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19970,obwieszczenie-pe-i-7440-2-2026-kp-z-10-06-2026-r-dotyczy-wniosku-o-zatwierdzenie-projektu-robot-geologicznych-dla-inwestycji-pn-budowa-gazociagu-dn700-8-4-mpa-relacji-stanislawow-wola-karczewska.pdf": {
+   "sha": "2ecd75d2e03162052bb67f457c7f5a5311293fd87ac4fe7ed25ec1b18aa0277c",
+   "title": "Obwieszczenie PE-I.7440.2.2026.KP z 10.06.2026 r Dotyczy: wniosku o zatwierdzenie projektu robót geologicznych dla inwestycji pn.: „Budowa gazociągu DN700 8,4 MPa relacji Stanisławów – Wola Karczewska”  (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19844,obwieszczenie-sygn-woos-ii-420-65-2025-ag0-34-regionalnego-dyrektora-ochrony-srodowiska-w-warszawie-budowa-gazociagu-dn700-mop-8-4-mpa-relacji-stanislawow-wola-karczewska-dot-wniesienia-odwolania-od-decyzji-o-srodowiskowych-uwarunkowaniach.pdf": {
+   "sha": "f91755bca8d8c8022f6c495e91bad36641091e7fdf654e42195795f7e52dd0a4",
+   "title": "Obwieszczenie sygn. WOOŚ-II.420.65.2025.AG0.34. Regionalnego Dyrektora Ochrony Środowiska w Warszawie „Budowa gazociągu DN700 MOP 8,4 MPa relacji Stanisławów – Wola Karczewska” dot. wniesienia odwołania od decyzji o środowiskowych uwarunkowaniach (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19763,obwieszczenie-o-zgromadzeniu-materialu-dowodowego-w-postepowaniu-o-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-produkcji-wyrobow-do-systemow-ocieplen-budynkow-na-dzialkach-o-nr-ewid-7-11-7-14-8-4-obreb.pdf": {
+   "sha": "6302f81206f52ca380b573f7176b61fd0c135998322cff3922bd988380a22180",
+   "title": "Obwieszczenie o zgromadzeniu materiału dowodowego w postępowaniu o wydanie decyzji o środowiskowych uwarunkowaniach  dla zadania polegającego na produkcji wyrobów do systemów ociepleń budynków, na działkach o nr ewid. 7/11, 7/14, 8/4 obręb Dziękowizna przy ul. Warszawskiej 14 w Dziękowiźnie, gmina Mińsk Mazowiecki. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19740,obwieszczenie-pe-i-7440-2-2026-kp-z-16-04-2026-r-dotyczy-wniosku-o-zatwierdzenie-projektu-robot-geologicznych-dla-inwestycji-pn-budowa-gazociagu-dn700-8-4-mpa-relacji-stanislawow-wola-karczewska.pdf": {
+   "sha": "e52f7d1cdfa810f3e8b18cb23683addce3016bb8d8aab5714fe5d0d27c2be179",
+   "title": "Obwieszczenie PE-I.7440.2.2026.KP z 16.04.2026 r Dotyczy: wniosku o zatwierdzenie projektu robót geologicznych dla inwestycji pn.: „Budowa gazociągu DN700 8,4 MPa relacji Stanisławów – Wola Karczewska”  (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19721,obwieszczenie-dyrektora-regionalnego-zarzadu-gospodarki-wodnej-w-warszawie-w-ruz-4210-269-2025-kb.pdf": {
+   "sha": "572068778c74d04484181bb8bc0b6a65d6b41ca62f554aed975829a9ceadfc9c",
+   "title": "OBWIESZCZENIE Dyrektora Regionalnego Zarządu Gospodarki Wodnej w Warszawie W.RUZ.4210.269.2025.KB (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19718,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-wraz-z-trescia-decyzji-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-techniczna-utwardzeniem-terenu-zbiornikami-na-nieczystosci.pdf": {
+   "sha": "8ad811f2c2bc3fa391b4356e49875c75b9c17e93c9dfdfbba41aa9651f930fb8",
+   "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach wraz z treścią decyzji dla zadania „Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą techniczną, utwardzeniem terenu, zbiornikami na nieczystości ciekłe o poj. 10 m3 lub przydomowymi oczyszczalniami ścieków, na terenie działki o nr 25/4 usytuowanej we wsi Anielew, gmina Mińsk Mazowiecki wraz z podziałem ww. działki rolnej na działki budowlane”. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19691,obwieszczenie-starosty-minskiego-rozbudowa-drogi-gminnej-nr-220827w-ul-szkolnej-w-cielechowiznie-i-hucie-minskiej-gm-minsk-mazowiecki.pdf": {
+   "sha": "a315b5f67d0004d94684ad66670d4247cade4c8c0297abc256b4822e625f9345",
+   "title": "OBWIESZCZENIE STAROSTY MIŃSKIEGO - rozbudowa drogi gminnej nr 220827W ul. Szkolnej w Cielechowiźnie i Hucie Mińskiej, gm. Mińsk Mazowiecki (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19648,obwieszczenie-spn-ii-7570-21-379-2023-bk-o-wydaniu-decyzji-w-sprawie-ustalenia-odszkodowania-za-prawo-wlasnosci-nieruchomosci-o-nieuregulowanym-stanie-prawnym-polozonej-w-powiecie-minskim-gminie-minsk-mazowiecki-obrebie-0016-grebiszew.pdf": {
+   "sha": "35c0a09b131d6cf1f270468196192dd5ee429be1ad4712cde91651e0a4171cac",
+   "title": "Obwieszczenie SPN-II.7570.21.379.2023.BK o wydaniu decyzji w sprawie ustalenia odszkodowania za prawo własności nieruchomości o nieuregulowanym stanie prawnym, położonej w powiecie mińskim, gminie Mińsk Mazowiecki obrębie 0016 Grębiszew, oznaczoną jako działki ew. nr 146/203, 146/204 (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19645,obwieszczenie-dotyczace-wniosku-o-zatwierdzenie-projektu-robot-geologicznych-dla-inwestycji-pn-budowa-gazociagu-dn700-8-4-mpa-relacji-stanislawow-wola-karczewska.pdf": {
+   "sha": "3122aebb4fe08709b29b2bfe99ec595715ee3a71ee2409fa5e7fb5b7febae8ff",
+   "title": "Obwieszczenie dotyczące wniosku o zatwierdzenie projektu robót geologicznych dla inwestycji pn.: „Budowa gazociągu DN700 8,4 MPa relacji Stanisławów – Wola Karczewska” (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19644,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-dla-przedsiewziecia-budowa-gazociagu-dn700-mop-8-4-mpa-relacji-stanislawow-wola-karczewska.pdf": {
+   "sha": "517eb63cd0fb719b5f39a41be3dd42903c0dc97392464463084c3128a70b8405",
+   "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach dla przedsięwzięcia: Budowa gazociągu DN700 MOP 8,4 MPa relacji Stanisławów – Wola Karczewska” (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19628,obwieszczenie-z-dnia-8-kwietnia-2026-r-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-budowa-drogi-gminnej-ul-wisniowej-w-targowce.pdf": {
+   "sha": "c2e2dfba5ce678870cb8de0a33f6e0936043d56fa9b85dd416fec4b356598395",
+   "title": "OBWIESZCZENIE z dnia 8 kwietnia 2026 r. o wszczęciu postępowania w sprawie wydania decyzji o zezwoleniu na realizację inwestycji drogowej: \"budowa drogi gminnej ul. Wiśniowej w Targówce\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19617,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-wraz-z-jej-trescia-na-realizacje-przedsiewziecia-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-techniczna-utwardzeniem-terenu-zbiornikami-na.pdf": {
+   "sha": "fb96761713678b40badc4b5926718cf0838ea99afa811f35a2d438d959fd103c",
+   "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach wraz z jej treścią na realizację przedsięwzięcia „Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą techniczną, utwardzeniem terenu, zbiornikami na nieczystości ciekłe o poj. 10 m3 lub przydomowymi oczyszczalniami ścieków, na terenie działek o nr 79/1, 80/3 i 86/4 usytuowanych we wsi Zakole Wiktorowo, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne” (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19614,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-wraz-z-jej-trescia-dla-zadania-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-huta-minska-w-gminie-minsk-mazowiecki.pdf": {
+   "sha": "81b1f8f62d7b48d91c8ad4bb20e171060da1e3ec6070da0c2f2d9b54b1426949",
+   "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach wraz z jej treścią dla zadania ,,Budowa sieci kanalizacji sanitarnej w miejscowości Huta Mińska w gminie Mińsk Mazowiecki\". (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19575,obwieszczenie-o-zgromadzeniu-materialu-dowodowego-przed-wydaniem-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-techniczna-utwardzeniem-terenu-zbiornikami-na.pdf": {
+   "sha": "a60dac02e05145a732dc018c484ec0aebb55faa96b9f92701781eb9bb4141f4d",
+   "title": "Obwieszczenie o zgromadzeniu materiału dowodowego przed wydaniem decyzji o środowiskowych uwarunkowaniach dla zadania Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą techniczną, utwardzeniem terenu, zbiornikami na nieczystości ciekłe o poj. 10m3 lub przydomowymi oczyszczalniami ścieków, na terenie działek o nr 79/1, 80/3 i 86/4 usytuowanych we wsi Zakole Wiktorowo, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19574,obwieszczenie-o-zgromadzeniu-materialu-dowodowego-przed-wydaniem-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-techniczna-utwardzeniem-terenu-zbiornikami-na.pdf": {
+   "sha": "d486225291d157122486d2e88de132e3b0fd044c8bd3230af0f3408bfcd8ca8f",
+   "title": "Obwieszczenie o zgromadzeniu materiału dowodowego przed wydaniem decyzji o środowiskowych uwarunkowaniach dla zadania „Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą techniczną, utwardzeniem terenu, zbiornikami na nieczystości ciekłe o poj. 10 m3 lub przydomowymi oczyszczalniami ścieków, na terenie działki o nr 25/4 usytuowanej we wsi Anielew, gmina Mińsk Mazowiecki wraz z podziałem ww. działki rolnej na działki budowlane”. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19573,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-oraz-tresc-decyzji-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-techniczna-utwardzeniem-terenu-zbiornikami-na-nieczystosci.pdf": {
+   "sha": "8303284e9b89b2dc9d9929eb7bfad899b162c1cca8b09c9668319fad4295e859",
+   "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach oraz treść decyzji dla zadania pn. ,,Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą techniczną, utwardzeniem terenu, zbiornikami na nieczystości ciekłe o poj. 1 O m3, zbiornikami nadziemnymi na gaz o poj. do 27001, na terenie działki o nr 109 usytuowanej we wsi Barcząca, gmina Mińsk Mazowiecki wraz z podziałem ww. działki rolnej na działki budowlane oraz działki pod drogi wewnętrzne\". (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19555,obwieszczenie-regionalnego-dyrektora-ochrony-srodowiska-w-warszawie-z-sprawie-zebrania-materialu-dowodowego-przed-wydaniem-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-gazociagu-dn700-mop-8-4-mpa-relacji-stanislawow-wola.pdf": {
+   "sha": "7f6be4c602383ff68bd14ffe1133f5a767d0a2faaf3c37f16f638f1c0070649e",
+   "title": "Obwieszczenie Regionalnego Dyrektora Ochrony Środowiska w Warszawie z sprawie zebrania materiału dowodowego przed wydaniem decyzji o środowiskowych uwarunkowaniach dla zadania pn. Budowa gazociągu DN700 MOP 8,4 MPa relacji Stanisławów - Wola Karczewska (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19554,obwieszczenie-przed-wydaniem-decyzji-budowa-gazociagu-dn700-mop-8-4-mpa-relacji-stanislawow-wola-karczewska.pdf": {
+   "sha": "942c3c61de68146ed3ac0e0f27e43ccf2bfbc0d63a8f81925cf6fba2eba39294",
+   "title": "Obwieszczenie przed wydaniem decyzji „Budowa gazociągu DN700 MOP 8,4 MPa relacji Stanisławów - Wola Karczewska” (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19523,obwieszczenie-wsts-670-219-2025-oj-7-w-sprawie-wydania-decyzji-wsts-670-2019-2026-oj-6-ustalajacej-warunki-prowadzenia-dzialan-dla-inwestycji-polegajacej-na-budowie-drogi-gminnej-ul-sloneczna-obreby-kolonia-janow-nowe-osiny-osiny-targowka.pdf": {
+   "sha": "29e3d9a3c1824372eb6eca060b6dbc769f00b297bef63ea9567c42f58ec20b9a",
+   "title": "Obwieszczenie WSTS.670.219.2025.OJ.7 w sprawie wydania decyzji WSTS.670.2019.2026.OJ.6 ustalającej warunki prowadzenia działań dla inwestycji polegającej na budowie drogi gminnej ul. Słoneczna, obręby Kolonia Janów, Nowe Osiny, Osiny, Targówka, gmina Mińsk Mazowiecki (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19517,obwieszczenie-starosty-minskiego-z-dnia-4-marca-2026-r-w-sprawie-budowy-drogi-gminnej-pn-droga-serwisowa-w-janowie.pdf": {
+   "sha": "06b9227ed517a10800acd3dba086fa6c67062aabd5326b892774c5010640eb58",
+   "title": "OBWIESZCZENIE STAROSTY MIŃSKIEGO z dnia 4 marca 2026 r. w sprawie budowy drogi gminnej pn.: \"droga serwisowa w Janowie\"  (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19516,obwieszczenie-z-dnia-4-marca-2026-r-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-rozbudowa-drogi-gminnej-nr-220827w-ul-szkolnej-w-cielechowiznie-i-hucie-minskiej-gm-minsk-mazowiecki.pdf": {
+   "sha": "ce29257e99d2a671b79e95eb287581f5542636d2efd78e15870fbb47f6186355",
+   "title": "OBWIESZCZENIE z dnia 4 marca 2026 r. o wszczęciu postępowania w sprawie wydania decyzji o zezwoleniu na realizację inwestycji drogowej \"Rozbudowa drogi gminnej nr 220827W ul. Szkolnej w Cielechowiźnie i Hucie Mińskiej, gm. Mińsk Mazowiecki\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19464,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazem-w-bryle-budynku-i-infrastruktura-techniczna-na-terenie-dzialek-o-nr-211-1-211-2-211-3-211-4-212-213-214.pdf": {
+   "sha": "a3d234e5b159165dd84084d803da128e77a648b8a0b428d994239e32d5f74198",
+   "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach  dla zadania ,,Budowa budynków mieszkalnych jednorodzinnych z garażem w bryle budynku i infrastrukturą techniczną na terenie działek o nr 211/1, 211/2, 211/3, 211/4, 212, 213, 214 usytuowanych we wsi Anielew, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" wraz z jej treścią (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19462,obwieszczenie-o-zgromadzeniu-materialu-dowodowego-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-huta-minska-w-gminie-minsk-mazowiecki.pdf": {
+   "sha": "3442ed9716a3be772737582e1152d634fddc00067fc2a43f9d2f803597f45a2e",
+   "title": "Obwieszczenie o zgromadzeniu materiału dowodowego w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. „Budowa sieci kanalizacji sanitarnej w miejscowości Huta Mińska w gminie Mińsk Mazowiecki” (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19422,obwieszczenie-o-wszczeciu-i-wystapienie-o-uzgodnienie-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-realizacji-zespolu-obiektow-budowlanych-oraz-infrastruktury-towarzyszacej-na-terenie-dz-r-110-1-111.pdf": {
+   "sha": "a30320f58ba861f0fa4abd83628b2d41cece849ba20878bea04a663a97ec9d76",
+   "title": "Obwieszczenie o wszczęciu i wystąpienie o uzgodnienie w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na realizacji zespołu obiektów budowlanych oraz infrastruktury towarzyszącej na terenie dz. r 110/1, 111/1, 292, 148/2, 149/4, w obrębie Niedziałka Druga (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19415,obwieszczenie-o-wszczeciu-postepowania-i-wystapienie-o-uzgodnienie-dla-przedsiewziecia-polegajacego-na-realizacji-lakierni-w-m-barczaca-dz-114-1.pdf": {
+   "sha": "921fb6650ede1a9f2c10cd07c6fbe91c5036212d8baa26df107636a741f3a04e",
+   "title": "Obwieszczenie o wszczęciu postępowania i wystąpienie o uzgodnienie dla przedsięwzięcia polegającego na realizacji lakierni w m. Barcząca dz. 114/1 (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19414,obwieszczenie-o-przesunieciu-terminu-zalatwienia-sprawy-wydania-decyzji-o-srodowiskowych-uwarunkowaniachdla-zadania-polegajacego-na-wymianie-na-dwa-podziemne-zbiorniki-paliw-plynnych-i-zbiornika-na-gaz-lpg-na-terenie-istniejacej-stacji.pdf": {
+   "sha": "bf56e9e272d184d7fe166285e45ceb6f8f458d5a9c832448ad9a1e7a26bb8606",
+   "title": "Obwieszczenie o przesunięciu terminu załatwienia sprawy wydania decyzji o środowiskowych uwarunkowaniachdla zadania polegającego na wymianie na dwa podziemne zbiorniki paliw płynnych i zbiornika na gaz LPG na terenie istniejącej Stacji Paliw na działkach o numerach ewidencyjnych 2/1, 2/3, 3/5 w miejscowości Maliszew, gmina Mińsk Mazowiecki dla zadania polegającego na wymianie na dwa podziemne zbiorniki paliw płynnych i zbiornika na gaz LPG na terenie istniejącej Stacji Paliw na działkach o numerach ewidencyjnych 2/1, 2/3, 3/5 w miejscowości Maliszew, gmina Mińsk Mazowiecki (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19412,obwieszczenie-sygn-woos-ii-420-65-2025-ag0-21-regionalnego-dyrektora-ochrony-srodowiska-w-warszawie-budowa-gazociagu-dn700-mop-8-4-mpa-relacji-stanislawow-wola-karczewska-w-toku-postepowania-o-wydanie-decyzji-o-srodowiskowych.pdf": {
+   "sha": "ce75027d4387e3ebd402f775bb9d8340026b0e80d08c54d853d846940eccbc75",
+   "title": "Obwieszczenie sygn. WOOŚ-II.420.65.2025.AG0.21. Regionalnego Dyrektora Ochrony Środowiska w Warszawie „Budowa gazociągu DN700 MOP 8,4 MPa relacji Stanisławów – Wola Karczewska” w toku postępowania o wydanie decyzji o środowiskowych uwarunkowaniach (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19389,obwieszczenie-dyrektora-regionalnego-zarzadu-gospodarki-wodnej-w-warszawie-panstwowego-gospodarstwa-wodnego-wody-polskie-z-dnia-04-02-2026-r-znak-w-ruz-4210-269-2025-kb.pdf": {
+   "sha": "cb1199e6d65cd961d4736f0365155f8e008403c4a2c5d7c4327b5214d6724b7b",
+   "title": "OBWIESZCZENIE Dyrektora Regionalnego Zarządu Gospodarki Wodnej w Warszawie Państwowego Gospodarstwa Wodnego Wody Polskie z dnia 04.02.2026 r. znak W.RUZ.4210.269.2025.KB (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19337,obwieszczenie-wsts-670-219-2025-oj-3-o-wszczeciu-postepowania-administracyjnego-w-przedmiocie-wydania-decyzji-ustalajacej-warunki-prowadzenia-dzialan-obejmujacych-budowe-drogi-gminnej-ul-slonecznej-na-dzialkach-nr-ewid-6-7-1-7-3-8-6-8-13-8.pdf": {
+   "sha": "16ac8d20193e0549637113709eb50e66162024523ed5905dbc54020c15b15d0e",
+   "title": "OBWIESZCZENIE WSTS.670.219.2025.OJ.3 o wszczęciu postępowania administracyjnego w przedmiocie wydania decyzji ustalającej warunki prowadzenia działań obejmujących budowę drogi gminnej ul. Słonecznej na działkach nr ewid. 6, 7/1, 7/3, 8/6, 8/13, 8/14, 8/15, 11, 12/11, 12/15, 14/4, 16/15, 17, 18/2, 18/9,23/2,23/4,23/5,24,27/19,27/20, 28/1, 28/3, 28/4, 29/1, 29/2, 30/11, 30/17, 30/18, 31/8, 31/19, 31/20, 31/22, 136/2, 32/2, 32/9, 33/1, 34, 35/1, 36, 37/1, 67/3, 67/8 obręb Kolonia Janów, na działkach nr ewid. 256, 264/10,264/17, 265/4, 266/4, 269/8, 269/13, 276/4, 280/2, 281/2, 282/2, 282/3, 283/3, 283/4, 284/2, 295, 298/1, 299/1, 300/2, 335/2, 357, 369 obręb Nowe Osiny, na działkach nr ewid. 97/3, 97/4 obręb Osiny, na działce nr ewid. 29 obręb Targówka, gmina Mińsk Mazowiecki (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19254,obwieszczenie-o-wszczeciu-postepowania-i-wystapienie-o-opinie-dla-zadadania-dot-zabudowy-mieszkaniowej-zwiazanej-z-podzialem-dzialki-nr-ewid-66-w-m-mikanow-gm-minsk-mazowiecki-o-powierzchni-1-23-ha-powyzej-0-5-ha-na-4-dzialki-budowlane-oraz.pdf": {
+   "sha": "03c152b7af5c8b0843075b2063dcc0310a9b4924f2de2c3ece9d47d38ddc229e",
+   "title": "Obwieszczenie o wszczęciu postępowania i wystąpienie o opinię dla zadadania dot. zabudowy mieszkaniowej związanej z podziałem działki nr ewid. 66 w m. Mikanów gm. Mińsk Mazowiecki o powierzchni 1,23 ha (powyżej 0,5 ha) na 4 działki budowlane oraz na komunikację wewnętrzną (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19242,obwieszczenie-o-przesunieciu-zalatwienia-sprawy-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-budowie-na-produkcji-wyrobow-do-systemow-ocieplen-budynkow-na-dzialkach-o-nr-ewid-7-11-7-14-8-4-obreb-dziekowizna.pdf": {
+   "sha": "5a85ec95c2b60601a177777f61561f545e6175b567859be0d23e92d0417e7b7a",
+   "title": "Obwieszczenie o przesunięciu załatwienia sprawy wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na budowie na produkcji wyrobów do systemów ociepleń budynków, na działkach o nr ewid. 7/11, 7/14, 8/4 obręb Dziękowizna przy ul. Warszawskiej 14 w Dziękowiźnie (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19197,obwieszczenie-wojewody-mazowieckiego-z-dnia-19-grudnia-2025-r-o-przeprowadzeniu-kwalifikacji-wojskowej-w-2026-r.pdf": {
+   "sha": "e7c6fd39bffa5ab68ec964859250d81b6a4c3ec3edbdfb889145ae426b181127",
+   "title": "OBWIESZCZENIE WOJEWODY MAZOWIECKIEGO z dnia 19 grudnia 2025 r. o przeprowadzeniu kwalifikacji wojskowej w 2026 r. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19194,obwieszczenie-o-wydaniu-decyzji-ww-zuz-4210-1015-2025.pdf": {
+   "sha": "73e8a53e866a649fa259ebc677590897fed7d8f21c414bc46f3b92b46be1303d",
+   "title": "Obwieszczenie o wydaniu decyzji  WW.ZUZ.4210.1015.2025 (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
+  },
+  "https://www.minskmazowiecki.pl/plik,19164,obwieszczenie-o-wszczeciu-postepowania-oraz-o-wystapieniu-o-uzgodnienie-realizacji-zadania-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-huta-minska-w-gminie-minsk-mazowiecki.pdf": {
+   "sha": "a13c33458fb4c6684206c60cbea086ccf6a59d6bda0a70c40196f2f4182cc331",
+   "title": "Obwieszczenie o wszczęciu postępowania oraz o wystąpieniu o uzgodnienie realizacji zadania pn  ,,Budowa sieci kanalizacji sanitarnej w miejscowości Huta Mińska w gminie Mińsk Mazowiecki\". (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-22"
   }
  },
  "bachus": {
