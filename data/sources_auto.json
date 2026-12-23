@@ -59,5 +59,43 @@
   ],
   "proby": 1,
   "fallback_for": "miejska-wies"
+ },
+ {
+  "id": "karczew",
+  "name": "Karczew",
+  "start": [
+   "https://bip.karczew.pl/?bip=1&bsc=N&cid=383",
+   "https://bip.karczew.pl/?bip=1&bsc=N&cid=10",
+   "https://karczew.pl/asp/aktualnosci,351,,2",
+   "https://bip.karczew.pl/",
+   "https://www.bip.gov.pl/subjects/15983,Urz%C4%85d+Miejski+w+Karczewie.html"
+  ],
+  "proby": 1
+ },
+ {
+  "id": "celestynow",
+  "name": "Celestynów",
+  "start": [
+   "https://www.celestynow.pl/strona-3344-lowiectwo.html",
+   "https://www.celestynow.pl/aktualnosc-1670-plan_polowan.html"
+  ],
+  "proby": 1,
+  "fallback_for": "karczew"
+ },
+ {
+  "id": "wiazowna",
+  "name": "Wiązowna",
+  "start": [
+   "https://tuwiazowna.pl/gospodarka-lowiecka/"
+  ],
+  "proby": 1,
+  "fallback_for": "karczew"
+ },
+ {
+  "id": "otwock",
+  "name": "Otwock",
+  "start": [],
+  "proby": 1,
+  "fallback_for": "karczew"
  }
 ]

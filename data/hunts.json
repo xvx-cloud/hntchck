@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-23T05:41:31Z",
+ "generated": "2026-12-23T13:28:11Z",
  "gminy": {
+  "karczew": {
+   "name": "Karczew",
+   "start": [
+    "https://bip.karczew.pl/?bip=1&bsc=N&cid=383",
+    "https://bip.karczew.pl/?bip=1&bsc=N&cid=10",
+    "https://karczew.pl/asp/aktualnosci,351,,2",
+    "https://bip.karczew.pl/",
+    "https://www.bip.gov.pl/subjects/15983,Urz%C4%85d+Miejski+w+Karczewie.html"
+   ],
+   "unread": [],
+   "added": "2026-12-23",
+   "first_data": null,
+   "status": "zablokowane",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [
+    "https://bip.karczew.pl/?bip=1&bsc=N&cid=383",
+    "https://bip.karczew.pl/?bip=1&bsc=N&cid=10",
+    "https://bip.karczew.pl/"
+   ],
+   "fallback_for": null,
+   "latest": "",
+   "sources": [],
+   "hunts": [],
+   "neighbors": {
+    "powiat": "otwocki",
+    "ids": [
+     "celestynow",
+     "wiazowna",
+     "otwock"
+    ]
+   }
+  },
   "minsk-mazowiecki": {
    "name": "Mińsk Mazowiecki (gmina)",
    "start": [
@@ -63,10 +101,10 @@
    "status": "ok",
    "docs": {
     "found": 660,
-    "read": 119,
-    "empty": 95,
+    "read": 131,
+    "empty": 103,
     "reasons": {
-     "kolejka": 522,
+     "kolejka": 510,
      "nie_pdf": 19
     }
    },
@@ -798,6 +836,78 @@
      "title": "Obwieszczenie Nr AB.6740.15.209.2025 Starosty Mińskiego z dnia 8 października 2025 r. dot. zezwolenia na realizację inwestycji obejmującej rozbudowę drogi gminnej nr 220804W w miejscowości Grabina polegającej na budowie ciągu dla pieszych wraz z dostosowaniem pasa drogowego oraz zaprojektowaniu skrzyżowania z wyniesioną powierzchnią (PDF)",
      "checked": "2026-12-23",
      "mode": "skan"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18611,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-nadswidrzanskie-w-rudzie.pdf",
+     "title": "Obwieszczenie WÓJTA GMINY MIŃSK MAZOWIECKI w sprawie podania do publicznej wiadomości planu polowań zbiorowych w sezonie łowieckim 2025/2026 Koła Łowieckiego „Nadświdrzańskie w Rudzie” (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "title": "Obwieszczenie Wójta Gminy Mińsk Mazowiecki w sprawie podania do publicznej wiadomości planu polowań zbiorowych w sezonie łowieckim 2025/2026 Koła Łowieckiego „DIANA” (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18554,obwieszczenie-o-wszczeciu-postepowania-administracyjnego-w-sprawie-ustalenia-kolejnego-okresu-obowiazywania-pozwolenia-wodnoprawnego-ww-zuz-4210-809-2025.pdf",
+     "title": "Obwieszczenie o wszczęciu postępowania administracyjnego w sprawie ustalenia kolejnego okresu obowiązywania pozwolenia wodnoprawnego WW.ZUZ.4210.809.2025 (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18552,obwieszczenie-o-zebraniu-materialu-dowodowego-w-postepowaniu-o-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazami-i-infrastruktura-techniczna-oraz-utwardzeniem-terenu-na.pdf",
+     "title": "Obwieszczenie o zebraniu materiału dowodowego w postępowaniu o wydanie decyzji o środowiskowych uwarunkowaniach dla zadania „Budowa budynków mieszkalnych jednorodzinnych z garażami i infrastrukturą techniczną oraz utwardzeniem terenu na terenie działek o nr 101/4, 103, 104/1, 104/2 i 107/3 usytuowanych we wsi Osiny, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\" (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "title": "Obwieszczenie Wójta Gminy Mińsk Mazowiecki w sprawie podania do publicznej wiadomości planu polowań zbiorowych w sezonie łowieckim 2025/2026 Koła Łowieckiego „Jeleń”. (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18510,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-brzoze-dluzka-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach „Budowa sieci kanalizacji sanitarnej w miejscowości Brzóze, Dłużka; gmina Mińsk Mazowiecki\". (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18508,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-budy-barczackie-barczaca-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach „Budowa sieci kanalizacji sanitarnej w miejscowości Budy Barcząckie, Barcząca; gmina Mińsk Mazowiecki.\" (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18454,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-na-realizacje-przedsiewziecia-pn-budowa-kanalizacji-sanitarnej-w-miejscowosci-dziekowizna-ul-majowa-brzozowa-mila-polarna-kanadyjska.pdf",
+     "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach na realizację przedsięwzięcia pn. ,,Budowa kanalizacji sanitarnej w miejscowości Dziękowizna ul. Majowa, Brzozowa, Miła, Polarna, Kanadyjska\" (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18438,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jedlina.pdf",
+     "title": "Obwieszczenie Wójta Gminy Mińsk Mazowiecki w sprawie podania do publicznej wiadomości planu polowań zbiorowych w sezonie łowieckim 2025/2026 Koła Łowieckiego „Jedlina” (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18436,obwieszczenie-o-zgromadzeniu-materialu-dowodowego-przed-wydaniem-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosciach-maliszew-i-grebiszew-w-gminie-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o zgromadzeniu materiału dowodowego przed wydaniem decyzji o środowiskowych uwarunkowaniach dla zadania  „Budowa sieci kanalizacji sanitarnej w miejscowościach Maliszew i Grębiszew w gminie Mińsk Mazowiecki (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18435,obwieszczenie-o-zgromadzeniu-materialu-dowodowego-przed-wydaniem-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-sieci-kanalizacji-sanitarnej-dla-miejscowosci-anielew-w-gminie-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o zgromadzeniu materiału dowodowego przed wydaniem decyzji o środowiskowych uwarunkowaniach dla zadania „Budowa sieci kanalizacji sanitarnej dla miejscowości Anielew w gminie Mińsk Mazowiecki” (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18433,obwieszczenie-o-wydaniu-decyzji-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na-nieczystosci-ciekle-lub-przydomowymi-oczyszczalniami-sciekow-na-terenie-dzialek-o-nr.pdf",
+     "title": "Obwieszczenie o wydaniu decyzji dla zadania ,,Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 137/15 i 137/39 usytuowanych we wsi Gamratka, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" (PDF)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
     }
    ],
    "hunts": [
@@ -982,6 +1092,30 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2025-10-11",
+     "godziny": "8.00",
+     "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Wólka Czarnińska",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "350 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Jacek Lewicki.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-10-12",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu łowieckiego nr 376, położona na obszarze Gminy Mińsk Mazowiecki",
+     "kolo": "Koło Łowieckie „Nadświdrzańskie w Rudzie”",
+     "obwod": "nr 376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Zarząd Koła zastrzega, że polowanie może się nie odbyć z przyczyn niezależnych (np. niekorzystne warunki pogodowe, zbyt niska frekwencja uczestników). Sprzeciw właściciela, posiadacza lub zarządcy gruntu można zgłosić do Wójta w terminie nie krótszym niż 3 dni przed planowanym rozpoczęciem polowania.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18611,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-nadswidrzanskie-w-rudzie.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2025-10-19",
      "godziny": "8:00–16:00",
      "miejsce": null,
@@ -990,6 +1124,18 @@
      "pewnosc": "wysoka",
      "uwaga": "Osoba prowadząca: Damian Jaworski",
      "zrodlo": "https://www.minskmazowiecki.pl/plik,18572,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-10-19",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Damian Jaworski",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
      "sezon": "2025/2026",
      "odczyt": "tekst"
     },
@@ -1006,6 +1152,18 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2025-10-26",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Kamil Jaworski",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2025-11-08",
      "godziny": "8.00 (godzina zbiórki)",
      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki)",
@@ -1018,6 +1176,18 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2025-11-08",
+     "godziny": "8.00",
+     "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki); rejon polowania: Dzwonek",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "81 Ostrołęka",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialni za organizację: Krzysztof Zienkiewicz, Kamil Kleczkowski.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2025-11-09",
      "godziny": "8.00 - 15.00",
      "miejsce": "Leśnictwo Piaseczno i Mienia",
@@ -1026,6 +1196,18 @@
      "pewnosc": "wysoka",
      "uwaga": null,
      "zrodlo": "https://www.minskmazowiecki.pl/plik,18573,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jedlina.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-09",
+     "godziny": "8.00 - 15.00",
+     "miejsce": "Leśnictwo Piaseczno i Mienia",
+     "kolo": "Koło Łowieckie „Jedlina”",
+     "obwod": "obwód łowiecki nr 388",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18438,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jedlina.pdf",
      "sezon": "2025/2026",
      "odczyt": "tekst"
     },
@@ -1078,6 +1260,30 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2025-11-16",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Damian Jaworski",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-16",
+     "godziny": "8.00",
+     "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Czarna",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "350 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Paweł Nowak.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2025-11-22",
      "godziny": "8.00 (godzina zbiórki)",
      "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki)",
@@ -1086,6 +1292,18 @@
      "pewnosc": "wysoka",
      "uwaga": "Rejon polowania: Repki. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialny: Mariusz Klec.",
      "zrodlo": "https://www.minskmazowiecki.pl/plik,18571,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-22",
+     "godziny": "8.00",
+     "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki); rejon polowania: Repki",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "81 Ostrołęka",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialny za organizację: Mariusz Klec.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
      "sezon": "2025/2026",
      "odczyt": "tekst"
     },
@@ -1110,6 +1328,30 @@
      "pewnosc": "wysoka",
      "uwaga": "Osoba prowadząca: Ryszard Ślusarczyk",
      "zrodlo": "https://www.minskmazowiecki.pl/plik,18572,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-23",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Ryszard Ślusarczyk",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-23",
+     "godziny": "8.00 - 15.00",
+     "miejsce": "Leśnictwo Piaseczno i Mienia",
+     "kolo": "Koło Łowieckie „Jedlina”",
+     "obwod": "obwód łowiecki nr 388",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18438,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jedlina.pdf",
      "sezon": "2025/2026",
      "odczyt": "tekst"
     },
@@ -1170,6 +1412,30 @@
      "pewnosc": "wysoka",
      "uwaga": "Zwierzyna: zające, dziki, bażanty, lisy. Prowadzący: A. Popis, M. Lisiowski. Zarząd Koła zastrzega możliwość zmian z powodu warunków atmosferycznych.",
      "zrodlo": "https://www.minskmazowiecki.pl/plik,18866,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-zbik.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-30",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Damian Jaworski",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-30",
+     "godziny": "8.00",
+     "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Wólka Czarnińska",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "350 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Michał Ławecki.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
      "sezon": "2025/2026",
      "odczyt": "tekst"
     },
@@ -1282,6 +1548,18 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2025-12-06",
+     "godziny": "8.00",
+     "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki); rejon polowania: Stare Janki",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "81 Ostrołęka",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialny za organizację: Janusz Rybak.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2025-12-07",
      "godziny": "zbiórka 8.00, zakończenie najpóźniej o zachodzie słońca",
      "miejsce": "Mały Lipowiec",
@@ -1338,6 +1616,30 @@
      "pewnosc": "srednia",
      "uwaga": "W dokumencie termin podano jako 06–07.12.2025. Polowanie wigilijne: dziki, płowa, zające, lisy. Prowadzący: Sł. Piankowski, W. Wojciechowski. Obwód 314 różni się od obwodu 362 wskazanego w treści obwieszczenia.",
      "zrodlo": "https://www.minskmazowiecki.pl/plik,18866,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-zbik.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-07",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Rafał Mirek",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-07",
+     "godziny": "8.00 - 15.00",
+     "miejsce": "Leśnictwo Piaseczno i Mienia",
+     "kolo": "Koło Łowieckie „Jedlina”",
+     "obwod": "obwód łowiecki nr 388",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18438,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jedlina.pdf",
      "sezon": "2025/2026",
      "odczyt": "tekst"
     },
@@ -1438,6 +1740,30 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2025-12-14",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Damian Jaworski",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-14",
+     "godziny": "8.00",
+     "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Porąb",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "350 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Kamil Ryniewicz.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2025-12-20",
      "godziny": null,
      "miejsce": null,
@@ -1474,6 +1800,18 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2025-12-20",
+     "godziny": "8.00",
+     "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki); rejon polowania: Borek Gaj",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "81 Ostrołęka",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik, zając. Odpowiedzialni za organizację: Krzysztof Zienkiewicz, Kamil Kleczkowski, Mariusz Klec.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2025-12-21",
      "godziny": "8.00 - 15.00",
      "miejsce": "Leśnictwo Piaseczno i Mienia",
@@ -1498,6 +1836,30 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2025-12-21",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Kamil Jaworski",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-21",
+     "godziny": "8.00 - 15.00",
+     "miejsce": "Leśnictwo Piaseczno i Mienia",
+     "kolo": "Koło Łowieckie „Jedlina”",
+     "obwod": "obwód łowiecki nr 388",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18438,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jedlina.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2025-12-28",
      "godziny": "8.00 (godzina zbiórki)",
      "miejsce": "Bagno Mataki (miejsce zbiórki)",
@@ -1506,6 +1868,18 @@
      "pewnosc": "wysoka",
      "uwaga": "Rejon polowania: Kępa Lubomińska. Zwierzyna: bażant, lis, dzik. Odpowiedzialny: Marcin Ciszkowski.",
      "zrodlo": "https://www.minskmazowiecki.pl/plik,18571,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-28",
+     "godziny": "8.00",
+     "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Kępa Lubomińska",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "350 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Marcin Ciszkowski.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
      "sezon": "2025/2026",
      "odczyt": "tekst"
     },
@@ -1594,6 +1968,30 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2026-01-03",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Rafał Mirek",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-03",
+     "godziny": "8.00",
+     "miejsce": "Borek „Kwatera Myśliwych” (miejsce zbiórki); rejon polowania: Borek Gaj",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "81 Ostrołęka",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik (bez zająca). Odpowiedzialny za organizację: Mariusz Klec.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2026-01-04",
      "godziny": "8.00 - 15.00",
      "miejsce": "Leśnictwo Piaseczno i Mienia",
@@ -1626,6 +2024,30 @@
      "pewnosc": "wysoka",
      "uwaga": "Osoba prowadząca: Damian Jaworski",
      "zrodlo": "https://www.minskmazowiecki.pl/plik,18572,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-04",
+     "godziny": "8:00–16:00",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie \"DIANA\"",
+     "obwod": "nr 348 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Osoba prowadząca: Damian Jaworski",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18569,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-diana.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-04",
+     "godziny": "8.00 - 15.00",
+     "miejsce": "Leśnictwo Piaseczno i Mienia",
+     "kolo": "Koło Łowieckie „Jedlina”",
+     "obwod": "obwód łowiecki nr 388",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18438,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jedlina.pdf",
      "sezon": "2025/2026",
      "odczyt": "tekst"
     },
@@ -1738,6 +2160,18 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2026-01-11",
+     "godziny": "8.00",
+     "miejsce": "Bagno Mataki (miejsce zbiórki); rejon polowania: Wola Polska",
+     "kolo": "Koło Łowieckie „Jeleń”",
+     "obwod": "350 Mińsk Mazowiecki",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8.00 to godzina zbiórki, dokument nie podaje godzin trwania polowania. Zwierzyna: bażant, lis, dzik. Odpowiedzialny za organizację: Jacek Lewicki.",
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18548,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jelen.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2026-01-17",
      "godziny": null,
      "miejsce": null,
@@ -1770,6 +2204,18 @@
      "pewnosc": "wysoka",
      "uwaga": null,
      "zrodlo": "https://www.minskmazowiecki.pl/plik,18822,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-nadswidrzanskie-w-rudzie.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-18",
+     "godziny": "8.00 - 15.00",
+     "miejsce": "Leśnictwo Piaseczno i Mienia",
+     "kolo": "Koło Łowieckie „Jedlina”",
+     "obwod": "obwód łowiecki nr 388",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://www.minskmazowiecki.pl/plik,18438,obwieszczenie-wojta-gminy-minsk-mazowiecki-w-sprawie-podania-do-publicznej-wiadomosci-planu-polowan-zbiorowych-w-sezonie-lowieckim-2025-2026-kola-lowieckiego-jedlina.pdf",
      "sezon": "2025/2026",
      "odczyt": "tekst"
     },
@@ -2819,11 +3265,9 @@
    "status": "ok",
    "docs": {
     "found": 25,
-    "read": 24,
-    "empty": 21,
-    "reasons": {
-     "kolejka": 1
-    }
+    "read": 25,
+    "empty": 22,
+    "reasons": {}
    },
    "pages": [
     {
@@ -2975,6 +3419,12 @@
     {
      "url": "https://bip.halinow.pl/dokumenty/download/dok_id/4806/zal/6941/type/zal/dir/pub.html",
      "title": "Obwieszczenie Burmistrza Halinowa z dnia 28 lutego 2024 r. znak sprawy RGPP.6721.18.16.2021 o przyjęciu dokumentu wymagającego udziału społeczeństwa i o możliwości zapoznania się z jego treścią Link do Obwieszczenia RGPP.6721.18.16.2021",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.halinow.pl/dokumenty/download/dok_id/4805/zal/6940/type/zal/dir/pub.html",
+     "title": "Obwieszczenie Burmistrza Halinowa z dnia 28 lutego 2024 r. znak sprawy RGPP.6721.20.12.2020 o przyjęciu dokumentu wymagającego udziału społeczeństwa i o możliwości zapoznania się z jego treścią Link do Obwieszczenia Burmistrza Halinowa z dnia 28 lutego 2024 r. znak sprawy RGPP.6721.20.12.2020 o przyjęciu dokumentu wymagającego udziału społeczeństwa i o możliwości zapoznania się z jego treścią",
      "checked": "2026-12-23",
      "mode": "tekst"
     }
@@ -3373,23 +3823,16 @@
     "https://bip.jeziorany.com.pl/",
     "https://www.bip.gov.pl/subjects/13853,Urz%C4%85d+Miejski+Jeziorany.html"
    ],
-   "unread": [
-    {
-     "url": "https://bip.jeziorany.com.pl/download/388/48377/Kololowieckienr59.pdf",
-     "title": "Koło lowieckie nr 59  \r\n        pdf, 221.46 KB, 26.08.2025",
-     "reason": "blad_odczytu"
-    }
-   ],
+   "unread": [],
    "added": "0000-00-00",
    "first_data": "2026-12-23",
    "status": "ok",
    "docs": {
     "found": 48,
-    "read": 25,
-    "empty": 21,
+    "read": 28,
+    "empty": 24,
     "reasons": {
-     "blad_odczytu": 1,
-     "kolejka": 22
+     "kolejka": 20
     }
    },
    "pages": [
@@ -3405,7 +3848,7 @@
    ],
    "blocked": [],
    "fallback_for": null,
-   "latest": "2026-01-10",
+   "latest": "2026-01-11",
    "sources": [
     {
      "url": "https://jeziorany.com.pl/wp-content/uploads/2025/01/Harmonogram_2025_I_kw_Jeziorany.pdf",
@@ -3556,6 +3999,24 @@
      "title": "Generuj PDF z tej stronie",
      "checked": "2026-12-23",
      "mode": "tekst"
+    },
+    {
+     "url": "https://bip.jeziorany.com.pl/download/388/48377/Kololowieckienr59.pdf",
+     "title": "Koło lowieckie nr 59  \r\n        pdf, 221.46 KB, 26.08.2025",
+     "checked": "2026-12-23",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
+     "title": "Przeszukiwanie obwodów Łowieckich  \r\n        pdf, 260.05 KB, 26.08.2025",
+     "checked": "2026-12-23",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17695,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-lowieckie-nr-59-w-Olsztynie-im-.pdf",
+     "title": "Generuj PDF z tej stronie",
+     "checked": "2026-12-23",
+     "mode": "tekst"
     }
    ],
    "hunts": [
@@ -3593,6 +4054,18 @@
      "uwaga": "Sobota.",
      "zrodlo": "https://bip.jeziorany.com.pl/download/388/47800/Planpolowan.pdf",
      "sezon": "2025-2026",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-09-06",
+     "godziny": "7-17",
+     "miejsce": null,
+     "kolo": "Koło Łowieckie im. J. Ejsmonda nr 59 w Olsztynie",
+     "obwod": "140 i 177",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe na kaczki. Prowadzący polowanie: Daniel Kozak, nr kontaktowy 662007263. Godziny 7-17 podano jako planowane (przy tabeli, z gwiazdką). W dokumencie nie podano nazwy miejscowości ani gminy, w której odbędzie się polowanie.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/48377/Kololowieckienr59.pdf",
+     "sezon": "2025/2026",
      "odczyt": "skan"
     },
     {
@@ -3644,6 +4117,18 @@
      "odczyt": "skan"
     },
     {
+     "data": "2025-11-08",
+     "godziny": "7:30-16:00",
+     "miejsce": "Radosty, Tuławki",
+     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
+     "obwod": "140 i 177",
+     "pewnosc": "wysoka",
+     "uwaga": "Godziny podano w dokumencie jako ogólny czas przeszukiwań: początek 7:30, zakończenie o 16. Dokument mówi o przeszukiwaniach obwodów w związku z ASF oraz o polowaniach zbiorowych i odstrzale sanitarnym dzików.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "skan"
+    },
+    {
      "data": "2025-11-15",
      "godziny": "8:00",
      "miejsce": "Wiata Bartniki",
@@ -3652,6 +4137,18 @@
      "pewnosc": "wysoka",
      "uwaga": "Lp 4. Zwierzyna: jeleń, sarna, dzik, zając, drapieżniki.",
      "zrodlo": "https://bip.jeziorany.com.pl/download/388/48200/SKMC364e25081413460.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-11-21",
+     "godziny": null,
+     "miejsce": "Jeziorany, Kiersztanowo, Radosty, Tuławki, Derc, Krokowo, Lekity, Radostowo, Frączki, Studzianka, Orzechowo",
+     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
+     "obwod": "140 i 177",
+     "pewnosc": "srednia",
+     "uwaga": "W dokumencie jest zakres dat 21-23/11/2025 z dopiskiem POLOWANIE DEWIZOWE, rozpisany tu na trzy dni. Ogólna informacja o godzinach 7:30-16 dotyczy przeszukiwań i nie wynika wprost, że obejmuje polowanie dewizowe, więc godziny ustawiono na null.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
      "sezon": "2025/2026",
      "odczyt": "skan"
     },
@@ -3668,6 +4165,18 @@
      "odczyt": "skan"
     },
     {
+     "data": "2025-11-22",
+     "godziny": null,
+     "miejsce": "Jeziorany, Kiersztanowo, Radosty, Tuławki, Derc, Krokowo, Lekity, Radostowo, Frączki, Studzianka, Orzechowo",
+     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
+     "obwod": "140 i 177",
+     "pewnosc": "srednia",
+     "uwaga": "Dzień z zakresu 21-23/11/2025 (POLOWANIE DEWIZOWE). Dokument nie podaje dni osobno ani godzin dla tego polowania.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "skan"
+    },
+    {
      "data": "2025-11-23",
      "godziny": "7:00-15:00",
      "miejsce": "Jarandowo, Miłogórze, Kraszewo, Kierz, Nowosady; leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Kaźmierowo, Biały Krzyż, Sarny",
@@ -3677,6 +4186,18 @@
      "uwaga": "Niedziela.",
      "zrodlo": "https://bip.jeziorany.com.pl/download/388/47800/Planpolowan.pdf",
      "sezon": "2025-2026",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-11-23",
+     "godziny": null,
+     "miejsce": "Jeziorany, Kiersztanowo, Radosty, Tuławki, Derc, Krokowo, Lekity, Radostowo, Frączki, Studzianka, Orzechowo",
+     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
+     "obwod": "140 i 177",
+     "pewnosc": "srednia",
+     "uwaga": "Dzień z zakresu 21-23/11/2025 (POLOWANIE DEWIZOWE). Dokument nie podaje dni osobno ani godzin dla tego polowania.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
+     "sezon": "2025/2026",
      "odczyt": "skan"
     },
     {
@@ -3740,6 +4261,18 @@
      "odczyt": "skan"
     },
     {
+     "data": "2025-12-06",
+     "godziny": "7:30-16:00",
+     "miejsce": "Radostowo, Studzianka",
+     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
+     "obwod": "140 i 177",
+     "pewnosc": "wysoka",
+     "uwaga": "Godziny podano w dokumencie jako ogólny czas przeszukiwań: początek 7:30, zakończenie o 16.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "skan"
+    },
+    {
      "data": "2025-12-13",
      "godziny": "8:00",
      "miejsce": "Wiata Bartniki",
@@ -3776,6 +4309,18 @@
      "odczyt": "skan"
     },
     {
+     "data": "2025-12-21",
+     "godziny": "7:30-16:00",
+     "miejsce": "Jeziorany, Kiersztanowo",
+     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
+     "obwod": "140",
+     "pewnosc": "wysoka",
+     "uwaga": "Godziny podano w dokumencie jako ogólny czas przeszukiwań: początek 7:30, zakończenie o 16.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "skan"
+    },
+    {
      "data": "2026-01-03",
      "godziny": "8:00",
      "miejsce": "Wiata Bartniki",
@@ -3784,6 +4329,18 @@
      "pewnosc": "wysoka",
      "uwaga": "Lp 10. Noworoczne. Zwierzyna: jeleń, sarna, dzik, drapieżniki.",
      "zrodlo": "https://bip.jeziorany.com.pl/download/388/48200/SKMC364e25081413460.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-01-03",
+     "godziny": "7:30-16:00",
+     "miejsce": "Krokowo, Lekity, Derc",
+     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
+     "obwod": "140",
+     "pewnosc": "wysoka",
+     "uwaga": "Godziny podano w dokumencie jako ogólny czas przeszukiwań: początek 7:30, zakończenie o 16.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
      "sezon": "2025/2026",
      "odczyt": "skan"
     },
@@ -3800,28 +4357,16 @@
      "odczyt": "skan"
     },
     {
-     "data": null,
-     "godziny": null,
-     "miejsce": null,
+     "data": "2026-01-11",
+     "godziny": "7:30-16:00",
+     "miejsce": "Frączki, Studzianka, Orzechowo",
      "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
-     "obwod": null,
-     "pewnosc": "niska",
-     "uwaga": "Dokument to tylko strona BIP z informacją o publikacji planu polowań zbiorowych (załącznik PDF 'Plan polowań zbiorowych KŁ im. J. Ejsmonda_2026', 334.2 KB, opublikowany 10.08.2026). Treść samego planu, czyli terminy, godziny i miejsca polowań, nie jest w dokumencie zawarta, więc nie można wyciągnąć żadnych terminów. Ten wpis jest jedynie zastępczy.",
-     "zrodlo": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf",
-     "sezon": "2026-2027",
-     "odczyt": "tekst"
-    },
-    {
-     "data": null,
-     "godziny": null,
-     "miejsce": null,
-     "kolo": "Koło Łowieckie BÓR w Wipsowie",
-     "obwod": "175",
-     "pewnosc": "niska",
-     "uwaga": "Dokument zawiera tylko stronę BIP z odnośnikiem do pliku PDF (Plan polowań zbiorowych KŁ Bór (obwód 175), 27.24 KB, opublikowany 18.08.2026). Treść samego planu nie jest podana, więc nie ma w nim konkretnych terminów, godzin ani miejsc polowań.",
-     "zrodlo": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf",
-     "sezon": "2026-2027",
-     "odczyt": "tekst"
+     "obwod": "177",
+     "pewnosc": "wysoka",
+     "uwaga": "Godziny podano w dokumencie jako ogólny czas przeszukiwań: początek 7:30, zakończenie o 16.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
+     "sezon": "2025/2026",
+     "odczyt": "skan"
     },
     {
      "data": null,
@@ -3888,29 +4433,9 @@
    ],
    "unread": [
     {
-     "url": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
-     "title": "Terminarz  polowań zbiorowych w sezonie łowieckim 2026/2027 w Kole łowieckim „Głuszec” w Olsztynie p",
-     "reason": "blad_odczytu"
-    },
-    {
-     "url": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
-     "title": "Terminarz polowań zbiorowych w sezonie łowieckim 2026/2027 w Kole łowieckim „Żubr” w Olsztynie prowa",
-     "reason": "blad_odczytu"
-    },
-    {
      "url": "https://bip.barczewo.pl/9/pobierz-programy.html",
      "title": "Pobierz programy",
      "reason": "nie_pdf"
-    },
-    {
-     "url": "https://bip.barczewo.pl/download/attachment/6332/obwieszczenie-starosty-olsztynskiego-w-sprawie-wszczecia-postepowania-w-sprawie-pozwolenia-na-przebudowe-ul-brzechwy-w-barczewie.pdf?v=1784876813",
-     "title": "Obwieszczenie Starosty Olsztyńskiego w sprawie wszczecia postepowania w sprawie pozwolenia na przebu",
-     "reason": "blad_odczytu"
-    },
-    {
-     "url": "https://bip.barczewo.pl/download/attachment/6469/win-ii78201122025_obwieszczenie.pdf?v=1788169036",
-     "title": "WIN-II.7820.1.12.2025_obwieszczenie (PDF | 162,83KB)",
-     "reason": "blad_odczytu"
     }
    ],
    "added": "0000-00-00",
@@ -3918,12 +4443,11 @@
    "status": "ok",
    "docs": {
     "found": 22,
-    "read": 1,
-    "empty": 0,
+    "read": 13,
+    "empty": 9,
     "reasons": {
-     "blad_odczytu": 4,
      "nie_pdf": 1,
-     "kolejka": 16
+     "kolejka": 8
     }
    },
    "pages": [
@@ -3946,9 +4470,93 @@
      "title": "Terminarz przeszukiwania obwodów łowieckich związku z zwalczaniem i zapobieganiem ASF oraz polowań zbiorowych w sezonie łowieckim 2026/2027 w Kole łowieckim „im. J Ejsmonda” w Olsztynie (PDF | 206,48KB)",
      "checked": "2026-12-22",
      "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "title": "Terminarz  polowań zbiorowych w sezonie łowieckim 2026/2027 w Kole łowieckim „Głuszec” w Olsztynie prowadzonych na terenie Gminy Barczewo. (PDF | 207,97KB)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
+     "title": "Terminarz polowań zbiorowych w sezonie łowieckim 2026/2027 w Kole łowieckim „Żubr” w Olsztynie prowadzonych na terenie Gminy Barczewo. (PDF | 348,27KB)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6332/obwieszczenie-starosty-olsztynskiego-w-sprawie-wszczecia-postepowania-w-sprawie-pozwolenia-na-przebudowe-ul-brzechwy-w-barczewie.pdf?v=1784876813",
+     "title": "Obwieszczenie Starosty Olsztyńskiego w sprawie wszczecia postepowania w sprawie pozwolenia na przebudowę ul. Brzechwy w Barczewie (PDF | 29,19KB)",
+     "checked": "2026-12-23",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6469/win-ii78201122025_obwieszczenie.pdf?v=1788169036",
+     "title": "WIN-II.7820.1.12.2025_obwieszczenie (PDF | 162,83KB)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6511/obwieszczenie_o_wszczeciu_bi-ii674041432026et6_zrid.pdf?v=1788503709",
+     "title": "Obwieszczenie_o_wszczeciu_BI-II.6740.4.143.2026.ET6_ZRID (PDF | 163,74KB)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6538/obwieszczenie-o-rozpoczeciu-budowy-s16.pdf?v=1789031553",
+     "title": "Obwieszczenie o rozpoczęciu budowy S16 (PDF | 410,51KB)",
+     "checked": "2026-12-23",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6616/bi-ii674041652025dt16_obwieszczenie_o_wydaniu_decyzji.pdf?v=1790320027",
+     "title": "BI-II.6740.4.165.2025.DT16_Obwieszczenie_o_wydaniu_decyzji (PDF | 178,67KB)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6898/obwieszczenie_o_wydaniu_decyzji_bwo1432026.pdf?v=1794295938",
+     "title": "Obwieszczenie_o_wydaniu_decyzji_Bwo.143.2026 (PDF | 259,20KB)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/5188/obwieszczenie_wojewody_w-m_w_2026_r.pdf?v=1768475124",
+     "title": "Obwieszczenie_Wojewody_W-M_w_2026_r (PDF | 101,34KB)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6413/obwieszczenie-2025zbiorowe-bor0826-sig.pdf?v=1786975385",
+     "title": "obwieszczenie 2025zbiorowe BÓr08.26-sig (PDF | 203,90KB)",
+     "checked": "2026-12-23",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6383/obwieszczenie-burmistrza-barczewa-z-dnia-05082026-r-znak-gktos6220112024-informujace-o-rozpoczeciu-procedury-ponownego-udzialu-spoleczenstwa-w-ramach-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniachpdf.pdf?v=1785929219",
+     "title": "Obwieszczenie Burmistrza Barczewa z dnia 05.08.2026 r. znak: GKTOŚ.6220.11.2024 informujące o rozpoczęciu procedury ponownego udziału społeczeństwa w ramach postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla przedsięwzięcia polegającego na budowie i eksploatacji elektrowni fotowoltaicznej o mocy do 15 MW z GPO i magazynami energii wraz z infrastrukturą towarzyszącą na działce nr 12/8 obręb Maruny, gm. Barczewo. (PDF | 810,15KB)",
+     "checked": "2026-12-23",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/4933/obwieszczenie-burmistrza-barczewa-z-dnia-08122025-r-znak-gktos6220112024-zawiadamiajace-o-przystapieniu-do-przeprowadzenia-oceny-oddzialywania-na-srodowisko.pdf?v=1765201361",
+     "title": "Obwieszczenie Burmistrza Barczewa z dnia 08.12.2025 r. znak: GKTOŚ.6220.11.2024 zawiadamiające o przystąpieniu do przeprowadzenia oceny oddziaływania na środowisko i rozpoczęciu procedury udziału społeczeństwa w ramach postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla przedsięwzięcia polegającego na budowie i eksploatacji elektrowni fotowoltaicznej o mocy do 20 MW z GPO i magazynem energii wraz z infrastrukturą towarzyszącą na działce nr 12/8 obręb Maruny, gm. Barczewo. (PDF | 802,08KB)",
+     "checked": "2026-12-23",
+     "mode": "skan"
     }
    ],
    "hunts": [
+    {
+     "data": "2026-01-12",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 176, 212, 213",
+     "kolo": "Głuszec",
+     "obwod": "176, 212, 213",
+     "pewnosc": "niska",
+     "uwaga": "W dokumencie jest data „12.01.2026r.”, przepisana tu bez zmian. Wypada ona przed sezonem 2026/2027 i poza kolejnością terminarza (po 01.01.2027, przed 09.01.2027), więc może to być błąd w dokumencie. Prawidłowej daty nie da się ustalić z samego dokumentu.",
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
     {
      "data": "2026-09-05",
      "godziny": "07:30-16:00",
@@ -3962,6 +4570,90 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2026-09-06",
+     "godziny": "7:30-15:30",
+     "miejsce": "Obwód łowiecki nr 175",
+     "kolo": "Koło Łowieckie \"Bór\" w Wipsowie",
+     "obwod": "175",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6413/obwieszczenie-2025zbiorowe-bor0826-sig.pdf?v=1786975385",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-09-13",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 176",
+     "kolo": "Głuszec",
+     "obwod": "176",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 8:00 to początek polowań podany w dokumencie dla wszystkich terminów.",
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-09-20",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 213",
+     "kolo": "Głuszec",
+     "obwod": "213",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-09-27",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 212",
+     "kolo": "Głuszec",
+     "obwod": "212",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-10-04",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 176",
+     "kolo": "Głuszec",
+     "obwod": "176",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-10-11",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 213",
+     "kolo": "Głuszec",
+     "obwod": "213",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-10-25",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 212",
+     "kolo": "Głuszec",
+     "obwod": "212",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2026-11-07",
      "godziny": "07:30-16:00",
      "miejsce": "Obwód łowiecki nr 140, 177",
@@ -3970,6 +4662,102 @@
      "pewnosc": "wysoka",
      "uwaga": "Godziny podane ogólnie dla wszystkich polowań w dokumencie.",
      "zrodlo": "https://bip.barczewo.pl/download/attachment/6392/terminarz-przeszukiwania-obwodow-lowieckich-zwiazku-z-zwalczaniem-i-zapobieganiem-asf-oraz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-im-j-ejsmonda-w-olsztyniepdf.pdf?v=1786104585",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-07",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 176, 212, 213",
+     "kolo": "Głuszec",
+     "obwod": "176, 212, 213",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-07",
+     "godziny": "07:30-15:15",
+     "miejsce": "Obwód łowiecki nr. 209",
+     "kolo": "Koło łowieckie \"Żubr\" w Olsztynie",
+     "obwod": "209",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-07",
+     "godziny": "7:30-15:30",
+     "miejsce": "Obwód łowiecki nr 175",
+     "kolo": "Koło Łowieckie \"Bór\" w Wipsowie",
+     "obwod": "175",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6413/obwieszczenie-2025zbiorowe-bor0826-sig.pdf?v=1786975385",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-10",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 212",
+     "kolo": "Głuszec",
+     "obwod": "212",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-12",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 212, 176",
+     "kolo": "Głuszec",
+     "obwod": "212, 176",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-14",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 213, 176, 212",
+     "kolo": "Głuszec",
+     "obwod": "213, 176, 212",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-14",
+     "godziny": "07:30-15:15",
+     "miejsce": "Obwód łowiecki nr. 240",
+     "kolo": "Koło łowieckie \"Żubr\" w Olsztynie",
+     "obwod": "240",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-15",
+     "godziny": "7:30-15:30",
+     "miejsce": "Obwód łowiecki nr 175",
+     "kolo": "Koło Łowieckie \"Bór\" w Wipsowie",
+     "obwod": "175",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6413/obwieszczenie-2025zbiorowe-bor0826-sig.pdf?v=1786975385",
      "sezon": "2026/2027",
      "odczyt": "tekst"
     },
@@ -3998,6 +4786,30 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2026-11-21",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 176, 212, 213",
+     "kolo": "Głuszec",
+     "obwod": "176, 212, 213",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-21",
+     "godziny": "07:30-15:15",
+     "miejsce": "Obwód łowiecki nr. 239",
+     "kolo": "Koło łowieckie \"Żubr\" w Olsztynie",
+     "obwod": "239",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2026-11-22",
      "godziny": "07:30-16:00",
      "miejsce": "Obwód łowiecki nr 140, 177 (Polowanie dewizowe)",
@@ -4010,6 +4822,18 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2026-11-22",
+     "godziny": "7:30-15:30",
+     "miejsce": "Obwód łowiecki nr 175",
+     "kolo": "Koło Łowieckie \"Bór\" w Wipsowie",
+     "obwod": "175",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6413/obwieszczenie-2025zbiorowe-bor0826-sig.pdf?v=1786975385",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2026-11-28",
      "godziny": "07:30-16:00",
      "miejsce": "Obwód łowiecki nr 140",
@@ -4018,6 +4842,54 @@
      "pewnosc": "wysoka",
      "uwaga": "Godziny podane ogólnie dla wszystkich polowań w dokumencie.",
      "zrodlo": "https://bip.barczewo.pl/download/attachment/6392/terminarz-przeszukiwania-obwodow-lowieckich-zwiazku-z-zwalczaniem-i-zapobieganiem-asf-oraz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-im-j-ejsmonda-w-olsztyniepdf.pdf?v=1786104585",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-11-28",
+     "godziny": "07:30-15:15",
+     "miejsce": "Obwód łowiecki nr. 209 A",
+     "kolo": "Koło łowieckie \"Żubr\" w Olsztynie",
+     "obwod": "209 A",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-12-05",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 212, 213, 176",
+     "kolo": "Głuszec",
+     "obwod": "212, 213, 176",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-12-05",
+     "godziny": "07:30-15:15",
+     "miejsce": "Obwód łowiecki nr. 239",
+     "kolo": "Koło łowieckie \"Żubr\" w Olsztynie",
+     "obwod": "239",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-12-06",
+     "godziny": "7:30-15:30",
+     "miejsce": "Obwód łowiecki nr 175",
+     "kolo": "Koło Łowieckie \"Bór\" w Wipsowie",
+     "obwod": "175",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6413/obwieszczenie-2025zbiorowe-bor0826-sig.pdf?v=1786975385",
      "sezon": "2026/2027",
      "odczyt": "tekst"
     },
@@ -4046,6 +4918,30 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2026-12-12",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 213, 212, 176",
+     "kolo": "Głuszec",
+     "obwod": "213, 212, 176",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-12-12",
+     "godziny": "07:30-15:15",
+     "miejsce": "Obwód łowiecki nr. 211",
+     "kolo": "Koło łowieckie \"Żubr\" w Olsztynie",
+     "obwod": "211",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2026-12-13",
      "godziny": "07:30-16:00",
      "miejsce": "Obwód łowiecki nr 140, 177 (Polowanie dewizowe)",
@@ -4054,6 +4950,18 @@
      "pewnosc": "srednia",
      "uwaga": "Dzień z zakresu 11-13.12.2026 (polowanie dewizowe). Godziny podane ogólnie w dokumencie.",
      "zrodlo": "https://bip.barczewo.pl/download/attachment/6392/terminarz-przeszukiwania-obwodow-lowieckich-zwiazku-z-zwalczaniem-i-zapobieganiem-asf-oraz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-im-j-ejsmonda-w-olsztyniepdf.pdf?v=1786104585",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-12-19",
+     "godziny": "07:30-15:15",
+     "miejsce": "Obwód łowiecki nr. 209",
+     "kolo": "Koło łowieckie \"Żubr\" w Olsztynie",
+     "obwod": "209",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
      "sezon": "2026/2027",
      "odczyt": "tekst"
     },
@@ -4070,6 +4978,54 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2026-12-20",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 212, 213, 176",
+     "kolo": "Głuszec",
+     "obwod": "212, 213, 176",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-12-27",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 213",
+     "kolo": "Głuszec",
+     "obwod": "213",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2027-01-01",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 213",
+     "kolo": "Głuszec",
+     "obwod": "213",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2027-01-02",
+     "godziny": "07:30-15:15",
+     "miejsce": "Obwód łowiecki nr. 240",
+     "kolo": "Koło łowieckie \"Żubr\" w Olsztynie",
+     "obwod": "240",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2027-01-03",
      "godziny": "07:30-16:00",
      "miejsce": "Obwód łowiecki nr 177",
@@ -4082,6 +5038,54 @@
      "odczyt": "tekst"
     },
     {
+     "data": "2027-01-03",
+     "godziny": "7:30-15:30",
+     "miejsce": "Obwód łowiecki nr 175",
+     "kolo": "Koło Łowieckie \"Bór\" w Wipsowie",
+     "obwod": "175",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6413/obwieszczenie-2025zbiorowe-bor0826-sig.pdf?v=1786975385",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2027-01-09",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 176, 212, 213",
+     "kolo": "Głuszec",
+     "obwod": "176, 212, 213",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2027-01-09",
+     "godziny": "07:30-15:15",
+     "miejsce": "Obwód łowiecki nr. 209",
+     "kolo": "Koło łowieckie \"Żubr\" w Olsztynie",
+     "obwod": "209",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6710/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-zubr-w-olsztynie-prowadzonych-na-terenie-gminy-barczewo-pdf.pdf?v=1791870046",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2027-01-10",
+     "godziny": "7:30-15:30",
+     "miejsce": "Obwód łowiecki nr 175",
+     "kolo": "Koło Łowieckie \"Bór\" w Wipsowie",
+     "obwod": "175",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6413/obwieszczenie-2025zbiorowe-bor0826-sig.pdf?v=1786975385",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
      "data": "2027-01-16",
      "godziny": "07:30-16:00",
      "miejsce": "Obwód łowiecki nr 140",
@@ -4090,6 +5094,18 @@
      "pewnosc": "wysoka",
      "uwaga": "Godziny podane ogólnie dla wszystkich polowań w dokumencie.",
      "zrodlo": "https://bip.barczewo.pl/download/attachment/6392/terminarz-przeszukiwania-obwodow-lowieckich-zwiazku-z-zwalczaniem-i-zapobieganiem-asf-oraz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-im-j-ejsmonda-w-olsztyniepdf.pdf?v=1786104585",
+     "sezon": "2026/2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2027-01-16",
+     "godziny": "8:00",
+     "miejsce": "Obwód łowiecki nr 176, 212, 213",
+     "kolo": "Głuszec",
+     "obwod": "176, 212, 213",
+     "pewnosc": "wysoka",
+     "uwaga": null,
+     "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
      "sezon": "2026/2027",
      "odczyt": "tekst"
     }
@@ -4228,7 +5244,7 @@
     {
      "url": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
      "title": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
-     "checked": "2026-12-22",
+     "checked": "2026-12-23",
      "mode": "tekst"
     }
    ],
