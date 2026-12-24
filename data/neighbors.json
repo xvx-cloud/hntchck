@@ -14,5 +14,13 @@
    "wiazowna",
    "otwock"
   ]
+ },
+ "sawin": {
+  "powiat": "chełmski",
+  "ids": [
+   "chelm-gmina-wiejska",
+   "ruda-huta",
+   "wierzbica-powiat-chelmski"
+  ]
  }
 }

@@ -97,5 +97,36 @@
   "start": [],
   "proby": 1,
   "fallback_for": "karczew"
+ },
+ {
+  "id": "chelm-gmina-wiejska",
+  "name": "Chełm (gmina wiejska)",
+  "start": [
+   "https://gminachelm.pl/srodowisko/terminarz-polowan-pzl"
+  ],
+  "proby": 1,
+  "fallback_for": "sawin"
+ },
+ {
+  "id": "ruda-huta",
+  "name": "Ruda-Huta",
+  "start": [
+   "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-23-szarak-w-chelmie-w-sezonie-2024-2025/",
+   "https://ruda-huta.pl/category/aktualnosci/page/13/",
+   "https://ruda-huta.pl/harmonogram-polowan-kola-lowieckiego-nr-53-bazant/"
+  ],
+  "proby": 1,
+  "fallback_for": "sawin"
+ },
+ {
+  "id": "wierzbica-powiat-chelmski",
+  "name": "Wierzbica (powiat chełmski)",
+  "start": [
+   "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
+   "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025",
+   "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-na-sezon-lowiecki-20222023"
+  ],
+  "proby": 1,
+  "fallback_for": "sawin"
  }
 ]
