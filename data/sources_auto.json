@@ -128,5 +128,32 @@
   ],
   "proby": 1,
   "fallback_for": "sawin"
+ },
+ {
+  "id": "hansk",
+  "name": "Hańsk",
+  "start": [],
+  "proby": 1,
+  "fallback_for": "bachus"
+ },
+ {
+  "id": "wierzbica",
+  "name": "Wierzbica",
+  "start": [
+   "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
+   "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025"
+  ],
+  "proby": 1,
+  "fallback_for": "bachus"
+ },
+ {
+  "id": "wola-uhruska",
+  "name": "Wola Uhruska",
+  "start": [
+   "https://wolauhruska.pl/polowania-pzl/",
+   "https://ugwolauhruska.bip.lubelskie.pl/index.php?id=328"
+  ],
+  "proby": 1,
+  "fallback_for": "bachus"
  }
 ]

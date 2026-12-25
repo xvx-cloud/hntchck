@@ -50,5 +50,17 @@
  "celestynow": {
   "added": "2026-12-24",
   "first_data": "2026-12-24"
+ },
+ "wierzbica-powiat-chelmski": {
+  "added": "2026-12-25",
+  "first_data": null
+ },
+ "ruda-huta": {
+  "added": "2026-12-25",
+  "first_data": "2026-12-25"
+ },
+ "chelm-gmina-wiejska": {
+  "added": "2026-12-25",
+  "first_data": null
  }
 }

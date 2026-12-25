@@ -1,1474 +1,222 @@
 {
- "generated": "2026-12-24T05:42:48Z",
+ "generated": "2026-12-25T05:45:19Z",
  "gminy": {
-  "otwock": {
-   "name": "Otwock",
-   "start": [],
-   "status": "brak_zrodla",
-   "sources": [],
-   "hunts": [],
-   "fallback_for": "karczew",
-   "added": "2026-12-24",
-   "first_data": null
-  },
-  "wiazowna": {
-   "name": "Wiązowna",
+  "wierzbica-powiat-chelmski": {
+   "name": "Wierzbica (powiat chełmski)",
    "start": [
-    "https://tuwiazowna.pl/gospodarka-lowiecka/"
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025",
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-na-sezon-lowiecki-20222023"
    ],
-   "unread": [
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2018/11/informacja-dot.-książki.pdf",
-     "title": "Informacja dotycząca książki",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2019/12/00_Obwieszczenie_o_III_wyłożeniu_Lipowo.pdf",
-     "title": "OBWIESZCZENIE O III WYŁOŻENIU PLANU",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2019/11/03_Obwieszczenie_o_przystapieniu_mpzp_Żabia_Liliowa_DAGIII_2.pdf",
-     "title": "OBWIESZCZENIE WÓJTA GMINY WIĄZOWNA",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2020/11/03_Obwieszczenie_o_wyłożeniu_Liliowa.pdf",
-     "title": "OBWIESZCZENIE O WYŁOŻENIU",
-     "reason": "blad_pobierania"
-    }
-   ],
-   "added": "2026-12-24",
-   "first_data": "2026-12-24",
-   "status": "ok",
+   "unread": [],
+   "added": "2026-12-25",
+   "first_data": null,
+   "status": "blad_pobierania",
    "docs": {
-    "found": 18,
-    "read": 12,
-    "empty": 6,
-    "reasons": {
-     "blad_pobierania": 4,
-     "kolejka": 2
-    }
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
    },
-   "pages": [
-    {
-     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/"
-    }
-   ],
+   "pages": [],
    "blocked": [],
-   "fallback_for": "karczew",
-   "latest": "2026-02-07",
-   "sources": [
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "title": "KOŁO ŁOWIECKIE „DZIK” PLAN POLOWAŃ W TERMINIE 01.09. – 20.11. 2023 R.",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2025/11/Kolo-Lowieckie-bazant.pdf",
-     "title": "Plany polowań WKŁ Bażant",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2018/11/Image.pdf",
-     "title": "OBWIESZCZENIE",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2021/12/obwieszczenie_marszalka_obwody_lowieckie-1.pdf",
-     "title": "OBWIESZCZENIE",
-     "checked": "2026-12-24",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2019/12/01_Obwieszczenie_o_przystapieniu_mpzp_Duchnow_Poludniowy.pdf",
-     "title": "OBWIESZCZENIE O PRZYSTĄPIENIU DO SPORZĄDZENIA MIEJSCOWEGO PLANU",
-     "checked": "2026-12-24",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2022/03/01_Obwieszczenie_wylozenie_MMJ_2022_A3-1.pdf",
-     "title": "OBWIESZCZENIE WÓJTA GMINY WIĄZOWNA",
-     "checked": "2026-12-24",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2022/03/01_Obwieszczenie_wylozenie_MMJ_2022_A3.pdf",
-     "title": "OBWIESZCZENIE",
-     "checked": "2026-12-24",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://tuwiazowna.pl/wp-content/uploads/2023/06/Obwieszczenie-o-wylozeniu-projektow_Duchnow-Wspolna-i-Duchnow-Wspolna-II.pdf",
-     "title": "Obwieszczenie o wylozeniu projektów Duchnów Wspólna i Duchnów Wspólna II",
-     "checked": "2026-12-24",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "title": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "checked": "2026-12-24",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "title": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "checked": "2026-12-24",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "title": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "checked": "2026-12-24",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "title": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "checked": "2026-12-24",
-     "mode": "tekst"
-    }
-   ],
-   "hunts": [
-    {
-     "data": "2023-09-03",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101/86",
-     "pewnosc": "wysoka",
-     "uwaga": "Rozpoczęcie sezonu; „Zachowanie bezpieczeństwa na polowaniach”; zwierzyna: lis, kaczka, gołąb grzywacz; prowadzący: Grabowski Ireneusz, Pawluk Karol. W uwagach dokumentu: zbiórka o godz. 7:30.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-09-10",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101/86",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Pawluk Karol. W uwagach dokumentu: zbiórka o godz. 7:30.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-09-17",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "369",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Kopka Jerzy. W uwagach dokumentu: zbiórka o godz. 7:30.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-09-24",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101/86",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Pawluk Karol. W uwagach dokumentu: zbiórka o godz. 7:30.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-10-01",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101/86",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Pawluk Karol. W uwagach dokumentu: zbiórka o godz. 7:30.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-10-08",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101/86",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Jędrych Mirosław. W uwagach dokumentu: zbiórka o godz. 7:30.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-10-15",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Reczek Karol, Rafał Drzązga (komórki połączone z poz. 8). W uwagach dokumentu: zbiórka o godz. 7:30.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-10-16",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Reczek Karol, Rafał Drzązga (komórki połączone z poz. 7). Data tak jak w dokumencie.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-10-22",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "369",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, bażant, kaczka, gołąb grzywacz, sarna, dzik; prowadzący: Mazurek Jerzy.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-10-29",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101/86",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, sarna, dzik, kaczka, bażant, gołąb grzywacz; prowadzący: Pawluk Karol.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-11-04",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Polowanie hubertowskie; lis, jenot, sarna, dzik, jeleń; prowadzący: Łągiewka Wojciech, Andrzej Wójcik (komórki połączone z 5.11).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-11-05",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Polowanie hubertowskie; lis, jenot, sarna, dzik, jeleń; prowadzący: Łągiewka Wojciech, Andrzej Wójcik (komórki połączone z 4.11).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-11-12",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "369",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, bażant, kaczka, gołąb grzywacz, sarna, dzik; prowadzący: Abramek Jarosław.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-11-18",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Gajda Tomasz, Reczek Karol (komórki połączone z 19.11; nr obwodu wpisany raz dla obu terminów).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-11-19",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Gajda Tomasz, Reczek Karol.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-11-26",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101, 86",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, sarna, dzik, kaczka, bażant; prowadzący: Krawczak Krzysztof. Zbiórka o godz. 7:30 (z uwag dokumentu).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-12-03",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "369",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, sarna, dzik, kaczka, bażant; prowadzący: Kopka Jerzy.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-12-09",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Gajda Tomasz (komórki połączone z 10.12).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-12-10",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Gajda Tomasz.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-12-17",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "369",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie wigilijne; lis, sarna, dzik, kaczka, bażant; prowadzący: Łągiewka Wojciech. Numer porządkowy w dokumencie powtórzony (4).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2023-12-30",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101, 86",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, sarna, dzik, kaczka, bażant; prowadzący: Pawluk Karol.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-01-06",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Grabowski Ireneusz, Gajda Tomasz (komórki połączone z 7.01).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-01-07",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Grabowski Ireneusz, Gajda Tomasz.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-01-14",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "369",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, bażant, sarna, dzik; prowadzący: Trojan Roman.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-01-20",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Mazurek Jerzy (komórki połączone z 21.01).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-01-21",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Mazurek Jerzy.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-01-28",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "369",
-     "pewnosc": "wysoka",
-     "uwaga": "Lis, sarna, dzik; prowadzący: Reczek Karol.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-02-03",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101, 86",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, bażant; prowadzący: Pawluk Karol, Jędrych Mirosław (komórki połączone z 4.02).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-02-04",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "101, 86",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, bażant; prowadzący: Pawluk Karol, Jędrych Mirosław.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-02-10",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Drzązga Rafał (komórki połączone z 11.02).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-02-11",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Drzązga Rafał.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-02-17",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Trojan Roman, Abramek Jarosław (komórki połączone z 18.02).",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-02-18",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "558",
-     "pewnosc": "srednia",
-     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Trojan Roman, Abramek Jarosław.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-02-25",
-     "godziny": "6 g.",
-     "miejsce": "Kwatera (zbiórka)",
-     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
-     "obwod": "369",
-     "pewnosc": "wysoka",
-     "uwaga": "Zamknięcie sezonu; lis, jenot, sarna, dzik, bażant; prowadzący: Mazurek Jerzy.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
-     "sezon": "2023/24",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2025-11-15",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-11-15",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-11-15",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-11-15",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-11-16",
-     "godziny": null,
-     "miejsce": "obwód łowiecki nr 389",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Teren polowania zostanie oznaczony tablicami ostrzegawczymi. Dokument nie podaje godzin ani bardziej szczegółowego miejsca.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2025/11/Kolo-Lowieckie-bazant.pdf",
-     "sezon": null,
-     "odczyt": "skan"
-    },
-    {
-     "data": "2025-11-22",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-11-22",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-11-22",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-11-22",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-12-06",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-12-06",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-12-06",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-12-06",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-12-20",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-12-20",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-12-20",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-12-20",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2025-12-21",
-     "godziny": null,
-     "miejsce": "obwód łowiecki nr 389",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Teren polowania zostanie oznaczony tablicami ostrzegawczymi. Dokument nie podaje godzin ani bardziej szczegółowego miejsca.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2025/11/Kolo-Lowieckie-bazant.pdf",
-     "sezon": null,
-     "odczyt": "skan"
-    },
-    {
-     "data": "2026-01-03",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-03",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-03",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-03",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-04",
-     "godziny": null,
-     "miejsce": "obwód łowiecki nr 389",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Teren polowania zostanie oznaczony tablicami ostrzegawczymi. Dokument nie podaje godzin ani bardziej szczegółowego miejsca.",
-     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2025/11/Kolo-Lowieckie-bazant.pdf",
-     "sezon": null,
-     "odczyt": "skan"
-    },
-    {
-     "data": "2026-01-10",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-10",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-10",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-10",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-17",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-17",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-17",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-17",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-18",
-     "godziny": null,
-     "miejsce": null,
-     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. W dokumencie nie podano godzin ani miejsca.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-18",
-     "godziny": null,
-     "miejsce": "obwód łowiecki nr 389",
-     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. W dokumencie nie podano godzin.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-18",
-     "godziny": null,
-     "miejsce": null,
-     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. Dokument nie podaje godzin ani dokładnego miejsca, tylko obwód łowiecki nr 389.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-18",
-     "godziny": null,
-     "miejsce": "obwód łowiecki nr 389",
-     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. Godzin nie podano.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-24",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-24",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-24",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-24",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-25",
-     "godziny": null,
-     "miejsce": null,
-     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. W dokumencie nie podano godzin ani miejsca.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-25",
-     "godziny": null,
-     "miejsce": "obwód łowiecki nr 389",
-     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. W dokumencie nie podano godzin.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-25",
-     "godziny": null,
-     "miejsce": null,
-     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. Dokument nie podaje godzin ani dokładnego miejsca, tylko obwód łowiecki nr 389.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-25",
-     "godziny": null,
-     "miejsce": "obwód łowiecki nr 389",
-     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. Godzin nie podano.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-31",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-31",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-31",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-01-31",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-02-07",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-02-07",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-02-07",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
-     "sezon": null,
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2026-02-07",
-     "godziny": "między wschodem a zachodem słońca",
-     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
-     "kolo": "Nadświdrzańskie Koło Łowieckie",
-     "obwod": "376",
-     "pewnosc": "wysoka",
-     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
-     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
-     "sezon": null,
-     "odczyt": "tekst"
-    }
-   ]
+   "fallback_for": "sawin",
+   "latest": "",
+   "sources": [],
+   "hunts": []
   },
-  "celestynow": {
-   "name": "Celestynów",
+  "ruda-huta": {
+   "name": "Ruda-Huta",
    "start": [
-    "https://www.celestynow.pl/strona-3344-lowiectwo.html",
-    "https://www.celestynow.pl/aktualnosc-1670-plan_polowan.html"
+    "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-23-szarak-w-chelmie-w-sezonie-2024-2025/",
+    "https://ruda-huta.pl/category/aktualnosci/page/13/",
+    "https://ruda-huta.pl/harmonogram-polowan-kola-lowieckiego-nr-53-bazant/"
    ],
    "unread": [
     {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/świerk%202026%20i%202027.pdf",
-     "title": "Koło Łowieckie Nr 244 \"Świerk\" Plan łowiecki KŁ Świerk na 2026/2027",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/Koło Łowieckie Nr 23 Szarak w Chełmie ZO Chełm.pdf",
+     "title": "Plan polowań zbiorowych KŁ Nr 23 Szarak 2024/2025",
      "reason": "blad_pobierania"
     },
     {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/terminy%20polowan%20zbiorowych%20celestynów%20Bażant.pdf",
-     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\" plan polowań Koła Łowieckiego Bażant",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/Koło Łowieckie Nr 86 SZPAK w Woli Uhruskiej.pdf",
+     "title": "Plan polowań zbiorowych KŁ Nr 86 Szpak 2024/2025",
      "reason": "blad_pobierania"
     },
     {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20Drop%2026-27%20417.pdf",
-     "title": "Koło Łowieckie Nr 103 „Drop” Plan polowań",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/Koło Łowieckie Nr 53 Bażant w Świdniku.pdf",
+     "title": "Plan polowań zbiorowych KŁ Nr 53 Bażant 2024/2025",
      "reason": "blad_pobierania"
     },
     {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20zbiorowych%20DROP%20obw%20417_1.pdf",
-     "title": "Koło Łowieckie Nr 103 „Drop”",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/plan zbiorowych polowań SOKÓŁ 2024.pdf",
+     "title": "plan zbiorowych polowań SOKÓŁ 2024.pdf",
      "reason": "blad_pobierania"
     },
     {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Polowania%20bażant.pdf",
-     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\"",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2023/10/Plan polowań zbiorowych w sezonie 2023 2024 Szarak.pdf",
+     "title": "Plan polowań zbiorowych w sezonie 2023 2024 Szarak.pdf",
      "reason": "blad_pobierania"
     },
     {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20417.pdf",
-     "title": "Koło Łowieckie Nr 103 „Drop” Plan polowań Drop",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2023/10/Plan polowań zbiorowych w sezonie 2023 2024 Sokół.pdf",
+     "title": "Plan polowań zbiorowych w sezonie 2023 2024 Sokół.pdf",
      "reason": "blad_pobierania"
     },
     {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/PlanPolowanZbiorowych(27)Świerk.pdf",
-     "title": "Koło Łowieckie Nr 244 \"Świerk\" Plan polowań koło Świerk",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2019/07/obwieszczenie_lista_kandydatów.pdf",
+     "title": "Obwieszczenie lista kandydatów",
      "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://cms.celestynow.maxus.pl//upload/plan%C5%82owiecki20202012.pdf",
-     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\"",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://www.celestynow.pl/uploads/pub/strony/strona_3343/text/OBWIESZCZENIE%20skład%20KO.pdf",
-     "title": "Obwieszczenie o powołaniu Komisji Okręgowej Obwieszczenie o składzie KO",
-     "reason": "zablokowane"
     }
    ],
-   "added": "2026-12-24",
-   "first_data": "2026-12-24",
+   "added": "2026-12-25",
+   "first_data": "2026-12-25",
    "status": "ok",
    "docs": {
-    "found": 22,
+    "found": 26,
     "read": 12,
     "empty": 11,
     "reasons": {
-     "blad_pobierania": 8,
-     "zablokowane": 1,
-     "kolejka": 1
+     "blad_pobierania": 7,
+     "kolejka": 7
     }
    },
    "pages": [
     {
-     "url": "https://www.celestynow.pl/aktualnosc-1670-plan_polowan.html"
+     "url": "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-23-szarak-w-chelmie-w-sezonie-2024-2025/"
     },
     {
-     "url": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html"
+     "url": "https://ruda-huta.pl/harmonogram-polowan-kola-lowieckiego-nr-53-bazant/"
     },
     {
-     "url": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html"
+     "url": "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-86-szpak-w-woli-uhruskiej-w-sezonie-2024-2025/"
     }
    ],
-   "blocked": [
-    "https://www.celestynow.pl/uploads/pub/strony/strona_3343/text/OBWIESZCZENIE%20skład%20KO.pdf"
-   ],
-   "fallback_for": "karczew",
-   "latest": "2025-01-18",
+   "blocked": [],
+   "fallback_for": "sawin",
+   "latest": "2018-12-01",
    "sources": [
     {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\" plan koła Bażant",
-     "checked": "2026-12-24",
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12443",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
      "mode": "skan"
     },
     {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1377/text/skan%20obwieszczenia.pdf",
-     "title": "Treść obwieszczenia",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1524/text/ZMIANA%20GODZINY%20DYSKUSJI.pdf",
-     "title": "Obwieszczenie Wójta Gminy Celestynów o zmianie godziny dyskusji publicznej zorganizowanej w związku z wyłożeniem do publicznego wglądu projektu miejscowego planu zagospodarowania przestrzennego dla częśći miejscowości Lasek, gm. Celestynów.",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1375/text/OBWIESZCZENIE_2.pdf",
-     "title": "Ogłoszenie Sądu Rejonowego w Piasecznie w sprawie z wniosku Polskich Sieci Elektroenergetycznych SA o wydaniu zezwolenia na złożenie przedmiotu świadczenia  do depozytu sądowego tytułem odszkodowania za ograniczenie sposobu korzystania z nieruchomości w miejscowości Tabor. (Sygn. akt I Ns 513/25)",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1374/text/Obwieszczenie_1.pdf",
-     "title": "Ogłoszenie Sądu Rejonowego w Piasecznie w sprawie z wniosku Polskich Sieci Elektroenergetycznych SA o wydaniu zezwolenia na złożenie przedmiotu świadczenia  do depozytu sądowego tytułem odszkodowania za ograniczenie sposobu korzystania z nieruchomości w miejscowości Tabor. (Sygn. akt I Ns 351/25)",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1400/text/24092025.pdf",
-     "title": "Treść obwieszczenia Obwieszczenie o wydaniu decyzji o ustaleniu lokalizacji linii kolejowej dla inwestycji pod nazwą:",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/strona-3321-ekologia.html",
-     "title": "https://www.celestynow.pl/strona-3321-ekologia.html",
-     "checked": "2026-12-24",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
+     "title": "2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
-     "url": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
-     "title": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
-     "checked": "2026-12-24",
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=1747",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
-     "url": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
-     "title": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
-     "checked": "2026-12-24",
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12448",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12446",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12441",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12151",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
-     "url": "https://www.celestynow.pl/aktualnosci-31-zdrowie.html",
-     "title": "https://www.celestynow.pl/aktualnosci-31-zdrowie.html",
-     "checked": "2026-12-24",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2021/07/2021_07_05_obwieszczenie.pdf",
+     "title": "2021_07_05_obwieszczenie.pdf",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
-     "url": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html",
-     "title": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html",
-     "checked": "2026-12-24",
+     "url": "https://ruda-huta.pl/wp-content/uploads/2018/11/2018_11_02_obwieszczenie_polowania_86_szpak.pdf",
+     "title": "2018_11_02_obwieszczenie_polowania_86_szpak.pdf",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
-     "url": "https://www.celestynow.pl/aktualnosci-lista-strona-2.html",
-     "title": "https://www.celestynow.pl/aktualnosci-lista-strona-2.html",
-     "checked": "2026-12-24",
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=1757",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2018/08/obwieszczenie_o_okregach_wyborczych_060309_2018.pdf",
+     "title": "Obwieszczenie z dnia 24 sierpnia 2018 r.",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2014/02/obwieszczenie_wojewody_nr_1_2014_A3.pdf",
+     "title": "Obwieszczenie Wojewody Lubelskiego",
+     "checked": "2026-12-25",
      "mode": "tekst"
     }
    ],
    "hunts": [
     {
-     "data": "2023-12-01",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "niska",
-     "uwaga": "W dokumencie wpisano rok 2023 (1.12.2023r.), co nie zgadza się z sezonem 2024/2025. Może to być błąd w dokumencie, ale podano datę dokładnie tak, jak jest zapisana. Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Jacek Bober.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
+     "data": "2018-11-18",
+     "godziny": "800",
+     "miejsce": "Dobryłów; zbiórka: Ludwinów, kapliczka",
+     "kolo": "Koło Łowieckie nr 53 Bażant w Świdniku",
+     "obwod": "166",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 800 to godzina zbiórki (w dokumencie zapis 'godz. 800', prawdopodobnie 8:00); nie podano godziny rozpoczęcia polowania.",
+     "zrodlo": "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
+     "sezon": "2018/2019",
+     "odczyt": "tekst"
     },
     {
-     "data": "2024-10-20",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106",
+     "data": "2018-12-01",
+     "godziny": "800",
+     "miejsce": "Karolinów; zbiórka: Ludwinów, kapliczka",
+     "kolo": "Koło Łowieckie nr 53 Bażant w Świdniku",
+     "obwod": "166",
      "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Cieślak.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-10-26",
-     "godziny": "7:30",
-     "miejsce": "Cezaryn",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Michał Ragus. W uwagach: Hubertus Nadwiślański.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-11-03",
-     "godziny": "6:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Krzysztof Stoń. W uwagach: Hubertus WKŁ 194 Bażant. Godzina 6:30 jest wyróżniona pogrubieniem.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-11-10",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Grzegorz Kępa.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-11-17",
-     "godziny": "7:30",
-     "miejsce": "Parking leśny przy S17",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Łukasz Krzemiński.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-11-24",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Grządka.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-12-08",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Artur Bajerowski.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-12-22",
-     "godziny": "7:30",
-     "miejsce": "Parking leśny przy S17",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Kacper Siwik. W uwagach: Polowanie Wigilijne.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-12-29",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Maciej Niezgoda.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2025-01-05",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Cieślak.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2025-01-12",
-     "godziny": "7:30",
-     "miejsce": "Parking leśny przy S17",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Piotr Konowrocki.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2025-01-18",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: lis, bażant. Prowadzący: Krzysztof Stoń.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
+     "uwaga": "Godzina 800 to godzina zbiórki (w dokumencie zapis 'godz. 800', prawdopodobnie 8:00); nie podano godziny rozpoczęcia polowania.",
+     "zrodlo": "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
+     "sezon": "2018/2019",
+     "odczyt": "tekst"
     }
    ]
+  },
+  "chelm-gmina-wiejska": {
+   "name": "Chełm (gmina wiejska)",
+   "start": [
+    "https://gminachelm.pl/srodowisko/terminarz-polowan-pzl"
+   ],
+   "unread": [],
+   "added": "2026-12-25",
+   "first_data": null,
+   "status": "blad_pobierania",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [],
+   "fallback_for": "sawin",
+   "latest": "",
+   "sources": [],
+   "hunts": []
   },
   "minsk-mazowiecki": {
    "name": "Mińsk Mazowiecki (gmina)",
@@ -1476,11 +224,6 @@
     "https://www.minskmazowiecki.pl/"
    ],
    "unread": [
-    {
-     "url": "https://www.minskmazowiecki.pl/plik,14284,obwieszczenie-nr-lx-1-2023-rady-gminy-minsk-mazowiecki-z-dnia-23-listopada-2023-r-w-sprawie-ogloszenia-jednolitego-tekstu-uchwaly-w-sprawie-uchwalenia-zmiany-miejscowego-planu-zagospodarowania-przestrzennego-dla-miejscowosci-stojadla-w.pdf",
-     "title": "Obwieszczenie Nr LX.1.2023 Rady Gminy Mińsk Mazowiecki z dnia 23 listopada 2023 r. w sprawie ogłosze",
-     "reason": "blad_pobierania"
-    },
     {
      "url": "https://www.minskmazowiecki.pl/plik,7527,obwieszczenie-nr-ab-6740-15-129-2020r-z-dnia-15-maja-2020-r-o-wszczeciu-postepowania-w-sprawie-zmiany-ostatecznej-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej.pdf",
      "title": "Obwieszczenie Nr AB.6740.15.129.2020r. z dnia 15 maja 2020 r. o wszczęciu postępowania w sprawie zmi",
@@ -1525,6 +268,11 @@
      "url": "https://www.minskmazowiecki.pl/grafika,2772,pismo-dostepne-w-zalacznikach-w-wersji-pdf.jpg",
      "title": "pismo dostępne w załącznikach w wersji PDF",
      "reason": "nie_pdf"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/grafika,2773,pismo-dostepne-w-zalacznikach-w-wersji-pdf.jpg",
+     "title": "pismo dostępne w załącznikach w wersji PDF",
+     "reason": "nie_pdf"
     }
    ],
    "added": "0000-00-00",
@@ -1532,11 +280,10 @@
    "status": "ok",
    "docs": {
     "found": 660,
-    "read": 143,
-    "empty": 115,
+    "read": 155,
+    "empty": 127,
     "reasons": {
-     "kolejka": 497,
-     "blad_pobierania": 1,
+     "kolejka": 486,
      "nie_pdf": 19
     }
    },
@@ -2411,6 +1158,78 @@
      "url": "https://www.minskmazowiecki.pl/plik,18100,obwieszczenie-o-udzieleniu-pozwolen-wodnoprawnych-na-wykonanie-i-likwidacje-urzadzen-wodnych-tj-rowow-i-wylotow-w1-w16-oraz-na-odprowadzanie-wod-opadowych-lub-roztopowych-ww-wylotami-do-ww-rowow-w-zwiazku-z-rozbudowa-drogi-gminnej-nr.pdf",
      "title": "OBWIESZCZENIE o udzieleniu pozwoleń wodnoprawnych na wykonanie i likwidację urządzeń wodnych, tj. rowów i wylotów W1-W16 oraz na odprowadzanie wód opadowych lub roztopowych ww. wylotami do ww. rowów w związku z rozbudową drogi gminnej nr 220804W w obrębie skrzyżowania ulic Akacjowej i Sosnowej w miejscowości Grabina, gm. Mińsk Mazowiecki. znak WW.ZUZ.4210.421.2025 (PDF)",
      "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18098,obwieszczenie-o-wystapieniu-o-opinie-dla-zdania-pn-budowa-sieci-kanalizacji-sanitarnej-dla-miejscowosci-anielew-w-gminie-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wystąpieniu o opinię dla zdania pn. ,,Budowa sieci kanalizacji sanitarnej dla miejscowości Anielew w gminie Mińsk Mazowiecki\". (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18097,obwieszczenie-o-wszczeciu-postepowania-dla-zadania-pn-budowa-sieci-kanalizacji-sanitarnej-dla-miejscowosci-anielew-w-gminie-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wszczęciu postępowania dla zadania pn. ,,Budowa sieci kanalizacji sanitarnej dla miejscowości Anielew w gminie Mińsk Mazowiecki\". (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18090,obwieszczenie-o-wystapieniu-o-uzgodnienie-warunkow-realizacji-przedsiewziecia-w-toku-postepowania-o-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazem-w-bryle-budynku-i.pdf",
+     "title": "Obwieszczenie o wystąpieniu o uzgodnienie warunków realizacji przedsięwzięcia  w toku postępowania o  wydanie decyzji o środowiskowych uwarunkowaniach dla zadania ,,Budowa budynków mieszkalnych jednorodzinnych z garażem w bryle budynku i infrastrukturą techniczną na terenie działek o nr 211/1, 211/2, 211/3, 211/4, 212, 213, 214 usytuowanych we wsi Anielew, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18089,obwieszczenie-o-przystapieniu-do-przeprowadzania-oceny-oddzialywania-na-srodowisko-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na-nieczystosci-ciekle-lub.pdf",
+     "title": "Obwieszczenie o przystąpieniu do przeprowadzania oceny oddziaływania na środowisko  dla zadania „ Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 214/1 i 214/2 usytuowanych we wsi Budy Barcząckie, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\" (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18088,obwieszczenie-o-podjeciu-postepowania-w-toku-postepowania-o-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazem-w-bryle-budynku-i-infrastruktura-techniczna-na-terenie-dzialek-o.pdf",
+     "title": "Obwieszczenie o podjęciu postępowania w toku postępowania o wydanie decyzji o środowiskowych uwarunkowaniach dla zadania ,,Budowa budynków mieszkalnych jednorodzinnych z garażem w bryle budynku i infrastrukturą techniczną na terenie działek o nr 211/1, 211/2, 211/3, 211/4, 212, 213, 214 usytuowanych we wsi Anielew, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18087,obwieszczenie-o-przesunieciu-zalatwienia-sprawy-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na-nieczystosci-ciekle.pdf",
+     "title": "Obwieszczenie o przesunięciu załatwienia sprawy wydania decyzji o środowiskowych  uwarunkowaniach dla zadania „ Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 214/1 i 214/2 usytuowanych we wsi Budy Barcząckie, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\" (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18086,obwieszczenie-o-zebraniu-materialu-dowodowego-przed-wydaniem-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-brzoze-dluzka-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o zebraniu materiału dowodowego przed wydaniem decyzji o środowiskowych uwarunkowaniach dla zadania „Budowa sieci kanalizacji sanitarnej w miejscowości Brzóze, Dłużka; gmina Mińsk Mazowiecki\"  (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18085,obwieszczenie-o-przystapieniu-do-przeprowadzania-oceny-oddzialywania-przedsiewziecia-na-srodowisko-zadania-polegajacego-na-produkcji-wyrobow-do-systemow-ocieplen-budynkow-na-dzialkach-o-nr-ewid-7-11-7-14-8-4-obreb-dziekowizna.pdf",
+     "title": "Obwieszczenie o przystąpieniu do przeprowadzania oceny oddziaływania przedsięwzięcia na środowisko  zadania polegającego na produkcji wyrobów do systemów ociepleń budynków, na działkach o nr ewid. 7/11, 7/14, 8/4 obręb Dziękowizna (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18084,obwieszczenie-o-wystapieniu-o-uzgodnienie-warunkow-realizacji-zadania-polegajacego-na-produkcji-wyrobow-do-systemow-ocieplen-budynkow-na-dzialkach-o-nr-ewid-7-11-7-14-8-4-obreb-dziekowizna.pdf",
+     "title": "Obwieszczenie o wystąpieniu o uzgodnienie warunków realizacji zadania polegającego na produkcji wyrobów do systemów ociepleń budynków, na działkach o nr ewid. 7/11, 7/14, 8/4 obręb Dziękowizna (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,18047,obwieszczenie-o-zgromadzeniu-materialu-dowodowego-w-sprawie-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na-nieczystosci-ciekle-lub-przydomowymi-oczyszczalniami-sciekow-na.pdf",
+     "title": "Obwieszczenie o zgromadzeniu materiału dowodowego w sprawie „Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 137/15 i 137/39 usytuowanych we wsi Gamratka, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17988,obwieszczenie-o-przystapieniu-do-przeprowadzenia-oceny-oddzialywania-na-srodowisko-inwestycji-w-postepowania-w-sprawie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazami-i.pdf",
+     "title": "Obwieszczenie o przystąpieniu  do przeprowadzenia oceny oddziaływania na środowisko inwestycji w postępowania w sprawie decyzji o środowiskowych uwarunkowaniach dla zadania pn.  ,,Budowa budynków mieszkalnych jednorodzinnych z garażami i infrastrukturą techniczną oraz utwardzeniem terenu na terenie działek o nr 101/4, 103, 104/1, 104/2 i 107/3 usytuowanych we wsi Osiny, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\". (PDF)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17987,obwieszczenie-o-wystapieniu-o-uzgodnienie-realizacji-inwestycji-w-postepowania-w-sprawie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazami-i-infrastruktura-techniczna-oraz.pdf",
+     "title": "Obwieszczenie o wystąpieniu o uzgodnienie realizacji inwestycji w postępowania w sprawie decyzji o środowiskowych uwarunkowaniach dla zadania pn.  ,,Budowa budynków mieszkalnych jednorodzinnych z garażami i infrastrukturą techniczną oraz utwardzeniem terenu na terenie działek o nr 101/4, 103, 104/1, 104/2 i 107/3 usytuowanych we wsi Osiny, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\". (PDF)",
+     "checked": "2026-12-25",
      "mode": "tekst"
     }
    ],
@@ -4770,10 +3589,10 @@
    "status": "ok",
    "docs": {
     "found": 48,
-    "read": 28,
+    "read": 30,
     "empty": 24,
     "reasons": {
-     "kolejka": 20
+     "kolejka": 18
     }
    },
    "pages": [
@@ -4848,31 +3667,31 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-24",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-24",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21996,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-24",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-24",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/22966,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-quotWrzosquot-Olsztyn.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-23",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
@@ -4896,7 +3715,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
      "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
-     "checked": "2026-12-23",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
@@ -4914,7 +3733,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
      "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
-     "checked": "2026-12-23",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
@@ -4926,7 +3745,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17437,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowiecki-nr-54-Knieja-Olsztyn.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-23",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
@@ -4938,7 +3757,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17633,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-quotWrzosquot-Lidzbar.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-23",
+     "checked": "2026-12-25",
      "mode": "tekst"
     },
     {
@@ -4956,7 +3775,19 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17695,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-lowieckie-nr-59-w-Olsztynie-im-.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-23",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf",
+     "title": "Plan polowań zbiorowych w sezonie 2025-2026 - Koło Łowieckie Wrzos w Olsztynie, obwód łowiecki nr 139  \r\n        pdf, 202.39 KB, 28.10.2025",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/18492,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-Wrzos-w-Olsztynie-obw.pdf",
+     "title": "Generuj PDF z tej stronie",
+     "checked": "2026-12-25",
      "mode": "tekst"
     }
    ],
@@ -5034,6 +3865,18 @@
      "odczyt": "skan"
     },
     {
+     "data": "2025-11-07",
+     "godziny": "7:00-15:00",
+     "miejsce": "las",
+     "kolo": "Koło Łowieckie „Wrzos” w Olsztynie",
+     "obwod": "139",
+     "pewnosc": "wysoka",
+     "uwaga": "Piątek. Polowanie zbiorowe połączone z poszukiwaniem padłych dzików lub ich szczątków, nakierowane głównie na pozyskanie dzików.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf",
+     "sezon": null,
+     "odczyt": "skan"
+    },
+    {
      "data": "2025-11-08",
      "godziny": "7:00-15:00",
      "miejsce": "Jarandowo, Miłogórze, Kraszewo, Kierz, Nowosady; leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Kaźmierowo, Biały Krzyż, Sarny",
@@ -5067,6 +3910,18 @@
      "uwaga": "Godziny podano w dokumencie jako ogólny czas przeszukiwań: początek 7:30, zakończenie o 16. Dokument mówi o przeszukiwaniach obwodów w związku z ASF oraz o polowaniach zbiorowych i odstrzale sanitarnym dzików.",
      "zrodlo": "https://bip.jeziorany.com.pl/download/388/48384/PrzeszukiwanieobwodowLwoieckich.pdf",
      "sezon": "2025/2026",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-11-08",
+     "godziny": "7:00-15:00",
+     "miejsce": "las",
+     "kolo": "Koło Łowieckie „Wrzos” w Olsztynie",
+     "obwod": "139",
+     "pewnosc": "wysoka",
+     "uwaga": "Sobota. Polowanie zbiorowe połączone z poszukiwaniem padłych dzików lub ich szczątków, nakierowane głównie na pozyskanie dzików.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf",
+     "sezon": null,
      "odczyt": "skan"
     },
     {
@@ -5166,6 +4021,18 @@
      "odczyt": "skan"
     },
     {
+     "data": "2025-11-28",
+     "godziny": "7:00-15:00",
+     "miejsce": "las",
+     "kolo": "Koło Łowieckie „Wrzos” w Olsztynie",
+     "obwod": "139",
+     "pewnosc": "wysoka",
+     "uwaga": "Piątek. Polowanie zbiorowe połączone z poszukiwaniem padłych dzików lub ich szczątków, nakierowane głównie na pozyskanie dzików.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf",
+     "sezon": null,
+     "odczyt": "skan"
+    },
+    {
      "data": "2025-11-29",
      "godziny": "7:00-15:00",
      "miejsce": "Jarandowo, Miłogórze, Kraszewo, Kierz, Nowosady; leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Kaźmierowo, Biały Krzyż, Sarny",
@@ -5175,6 +4042,18 @@
      "uwaga": "W dokumencie jest zapis „27/28/29.11.2025, Czwartek/Piątek/Sobota”. Nie wiadomo, czy polowanie trwa trzy dni, czy odbędzie się w jednym z tych dni. Sobota odpowiada 29.11.",
      "zrodlo": "https://bip.jeziorany.com.pl/download/388/47800/Planpolowan.pdf",
      "sezon": "2025-2026",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-11-29",
+     "godziny": "7:00-15:00",
+     "miejsce": "las",
+     "kolo": "Koło Łowieckie „Wrzos” w Olsztynie",
+     "obwod": "139",
+     "pewnosc": "wysoka",
+     "uwaga": "Sobota. Polowanie zbiorowe połączone z poszukiwaniem padłych dzików lub ich szczątków, nakierowane głównie na pozyskanie dzików.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf",
+     "sezon": null,
      "odczyt": "skan"
     },
     {
@@ -5223,6 +4102,18 @@
      "uwaga": "Lp 8. Zwierzyna: jeleń, sarna, dzik, drapieżniki, zając.",
      "zrodlo": "https://bip.jeziorany.com.pl/download/388/48200/SKMC364e25081413460.pdf",
      "sezon": "2025/2026",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-12-13",
+     "godziny": "7:00-15:00",
+     "miejsce": "las",
+     "kolo": "Koło Łowieckie „Wrzos” w Olsztynie",
+     "obwod": "139",
+     "pewnosc": "wysoka",
+     "uwaga": "Sobota. Polowanie zbiorowe połączone z poszukiwaniem padłych dzików lub ich szczątków, nakierowane głównie na pozyskanie dzików.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf",
+     "sezon": null,
      "odczyt": "skan"
     },
     {
@@ -5311,6 +4202,18 @@
     },
     {
      "data": null,
+     "godziny": null,
+     "miejsce": null,
+     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
+     "obwod": null,
+     "pewnosc": "niska",
+     "uwaga": "Dokument to tylko strona BIP z informacją o publikacji planu polowań zbiorowych na sezon 2026-2027 (data publikacji 10.08.2026). Właściwy plan znajduje się w załączniku PDF 'Plan polowań zbiorowych KŁ im. J. Ejsmonda_2026', którego treści nie podano. Dokument nie zawiera konkretnych terminów, godzin ani miejsc polowań.",
+     "zrodlo": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "tekst"
+    },
+    {
+     "data": null,
      "godziny": "7:00-15:00",
      "miejsce": "Leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Sarny, Biały Krzyż",
      "kolo": "Koło Łowieckie nr 54 Knieja Olsztyn",
@@ -5384,11 +4287,11 @@
    "status": "ok",
    "docs": {
     "found": 22,
-    "read": 13,
-    "empty": 9,
+    "read": 17,
+    "empty": 13,
     "reasons": {
      "nie_pdf": 1,
-     "kolejka": 8
+     "kolejka": 4
     }
    },
    "pages": [
@@ -5483,6 +4386,30 @@
      "title": "Obwieszczenie Burmistrza Barczewa z dnia 08.12.2025 r. znak: GKTOŚ.6220.11.2024 zawiadamiające o przystąpieniu do przeprowadzenia oceny oddziaływania na środowisko i rozpoczęciu procedury udziału społeczeństwa w ramach postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla przedsięwzięcia polegającego na budowie i eksploatacji elektrowni fotowoltaicznej o mocy do 20 MW z GPO i magazynem energii wraz z infrastrukturą towarzyszącą na działce nr 12/8 obręb Maruny, gm. Barczewo. (PDF | 802,08KB)",
      "checked": "2026-12-23",
      "mode": "skan"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6300/obwieszczenie-bartolty-wielkie.pdf?v=1784288538",
+     "title": "obwieszczenie Bartolty Wielkie (PDF | 502,34KB)",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/6472/obwieszczenie-o-wydanym-postanowieniu.pdf?v=1788184924",
+     "title": "obwieszczenie o wydanym postanowieniu (PDF | 385,95KB)",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/7144/obwieszczenie-burmistrza-barczewa-dla-stron-postepowania.pdf?v=1797586249",
+     "title": "Obwieszczenie Burmistrza Barczewa dla stron postępowania (PDF | 251,51KB)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/7145/obwieszczenie-burmistrza-barczewa-dla-spoleczenstwa.pdf?v=1797586291",
+     "title": "Obwieszczenie Burmistrza Barczewa dla społeczeństwa (PDF | 305,69KB)",
+     "checked": "2026-12-25",
+     "mode": "tekst"
     }
    ],
    "hunts": [
@@ -6052,6 +4979,1533 @@
     }
    ]
   },
+  "celestynow": {
+   "name": "Celestynów",
+   "start": [
+    "https://www.celestynow.pl/strona-3344-lowiectwo.html",
+    "https://www.celestynow.pl/aktualnosc-1670-plan_polowan.html"
+   ],
+   "unread": [
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/świerk%202026%20i%202027.pdf",
+     "title": "Koło Łowieckie Nr 244 \"Świerk\" Plan łowiecki KŁ Świerk na 2026/2027",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/terminy%20polowan%20zbiorowych%20celestynów%20Bażant.pdf",
+     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\" plan polowań Koła Łowieckiego Bażant",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20Drop%2026-27%20417.pdf",
+     "title": "Koło Łowieckie Nr 103 „Drop” Plan polowań",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20zbiorowych%20DROP%20obw%20417_1.pdf",
+     "title": "Koło Łowieckie Nr 103 „Drop”",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Polowania%20bażant.pdf",
+     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\"",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20417.pdf",
+     "title": "Koło Łowieckie Nr 103 „Drop” Plan polowań Drop",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/PlanPolowanZbiorowych(27)Świerk.pdf",
+     "title": "Koło Łowieckie Nr 244 \"Świerk\" Plan polowań koło Świerk",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://cms.celestynow.maxus.pl//upload/plan%C5%82owiecki20202012.pdf",
+     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\"",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/uploads/pub/strony/strona_3343/text/OBWIESZCZENIE%20skład%20KO.pdf",
+     "title": "Obwieszczenie o powołaniu Komisji Okręgowej Obwieszczenie o składzie KO",
+     "reason": "zablokowane"
+    }
+   ],
+   "added": "2026-12-24",
+   "first_data": "2026-12-24",
+   "status": "ok",
+   "docs": {
+    "found": 22,
+    "read": 12,
+    "empty": 11,
+    "reasons": {
+     "blad_pobierania": 8,
+     "zablokowane": 1,
+     "kolejka": 1
+    }
+   },
+   "pages": [
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1670-plan_polowan.html"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html"
+    }
+   ],
+   "blocked": [
+    "https://www.celestynow.pl/uploads/pub/strony/strona_3343/text/OBWIESZCZENIE%20skład%20KO.pdf"
+   ],
+   "fallback_for": "karczew",
+   "latest": "2025-01-18",
+   "sources": [
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\" plan koła Bażant",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1377/text/skan%20obwieszczenia.pdf",
+     "title": "Treść obwieszczenia",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1524/text/ZMIANA%20GODZINY%20DYSKUSJI.pdf",
+     "title": "Obwieszczenie Wójta Gminy Celestynów o zmianie godziny dyskusji publicznej zorganizowanej w związku z wyłożeniem do publicznego wglądu projektu miejscowego planu zagospodarowania przestrzennego dla częśći miejscowości Lasek, gm. Celestynów.",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1375/text/OBWIESZCZENIE_2.pdf",
+     "title": "Ogłoszenie Sądu Rejonowego w Piasecznie w sprawie z wniosku Polskich Sieci Elektroenergetycznych SA o wydaniu zezwolenia na złożenie przedmiotu świadczenia  do depozytu sądowego tytułem odszkodowania za ograniczenie sposobu korzystania z nieruchomości w miejscowości Tabor. (Sygn. akt I Ns 513/25)",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1374/text/Obwieszczenie_1.pdf",
+     "title": "Ogłoszenie Sądu Rejonowego w Piasecznie w sprawie z wniosku Polskich Sieci Elektroenergetycznych SA o wydaniu zezwolenia na złożenie przedmiotu świadczenia  do depozytu sądowego tytułem odszkodowania za ograniczenie sposobu korzystania z nieruchomości w miejscowości Tabor. (Sygn. akt I Ns 351/25)",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1400/text/24092025.pdf",
+     "title": "Treść obwieszczenia Obwieszczenie o wydaniu decyzji o ustaleniu lokalizacji linii kolejowej dla inwestycji pod nazwą:",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/strona-3321-ekologia.html",
+     "title": "https://www.celestynow.pl/strona-3321-ekologia.html",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
+     "title": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
+     "title": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosci-31-zdrowie.html",
+     "title": "https://www.celestynow.pl/aktualnosci-31-zdrowie.html",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html",
+     "title": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosci-lista-strona-2.html",
+     "title": "https://www.celestynow.pl/aktualnosci-lista-strona-2.html",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    }
+   ],
+   "hunts": [
+    {
+     "data": "2023-12-01",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "niska",
+     "uwaga": "W dokumencie wpisano rok 2023 (1.12.2023r.), co nie zgadza się z sezonem 2024/2025. Może to być błąd w dokumencie, ale podano datę dokładnie tak, jak jest zapisana. Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Jacek Bober.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-10-20",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Cieślak.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-10-26",
+     "godziny": "7:30",
+     "miejsce": "Cezaryn",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Michał Ragus. W uwagach: Hubertus Nadwiślański.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-11-03",
+     "godziny": "6:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Krzysztof Stoń. W uwagach: Hubertus WKŁ 194 Bażant. Godzina 6:30 jest wyróżniona pogrubieniem.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-11-10",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Grzegorz Kępa.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-11-17",
+     "godziny": "7:30",
+     "miejsce": "Parking leśny przy S17",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Łukasz Krzemiński.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-11-24",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Grządka.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-12-08",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Artur Bajerowski.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-12-22",
+     "godziny": "7:30",
+     "miejsce": "Parking leśny przy S17",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Kacper Siwik. W uwagach: Polowanie Wigilijne.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-12-29",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Maciej Niezgoda.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-01-05",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Cieślak.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-01-12",
+     "godziny": "7:30",
+     "miejsce": "Parking leśny przy S17",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Piotr Konowrocki.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-01-18",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: lis, bażant. Prowadzący: Krzysztof Stoń.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    }
+   ]
+  },
+  "wiazowna": {
+   "name": "Wiązowna",
+   "start": [
+    "https://tuwiazowna.pl/gospodarka-lowiecka/"
+   ],
+   "unread": [
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2018/11/informacja-dot.-książki.pdf",
+     "title": "Informacja dotycząca książki",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2019/12/00_Obwieszczenie_o_III_wyłożeniu_Lipowo.pdf",
+     "title": "OBWIESZCZENIE O III WYŁOŻENIU PLANU",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2019/11/03_Obwieszczenie_o_przystapieniu_mpzp_Żabia_Liliowa_DAGIII_2.pdf",
+     "title": "OBWIESZCZENIE WÓJTA GMINY WIĄZOWNA",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2020/11/03_Obwieszczenie_o_wyłożeniu_Liliowa.pdf",
+     "title": "OBWIESZCZENIE O WYŁOŻENIU",
+     "reason": "blad_pobierania"
+    }
+   ],
+   "added": "2026-12-24",
+   "first_data": "2026-12-24",
+   "status": "ok",
+   "docs": {
+    "found": 18,
+    "read": 12,
+    "empty": 6,
+    "reasons": {
+     "blad_pobierania": 4,
+     "kolejka": 2
+    }
+   },
+   "pages": [
+    {
+     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/"
+    }
+   ],
+   "blocked": [],
+   "fallback_for": "karczew",
+   "latest": "2026-02-07",
+   "sources": [
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "title": "KOŁO ŁOWIECKIE „DZIK” PLAN POLOWAŃ W TERMINIE 01.09. – 20.11. 2023 R.",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2025/11/Kolo-Lowieckie-bazant.pdf",
+     "title": "Plany polowań WKŁ Bażant",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2018/11/Image.pdf",
+     "title": "OBWIESZCZENIE",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2021/12/obwieszczenie_marszalka_obwody_lowieckie-1.pdf",
+     "title": "OBWIESZCZENIE",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2019/12/01_Obwieszczenie_o_przystapieniu_mpzp_Duchnow_Poludniowy.pdf",
+     "title": "OBWIESZCZENIE O PRZYSTĄPIENIU DO SPORZĄDZENIA MIEJSCOWEGO PLANU",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2022/03/01_Obwieszczenie_wylozenie_MMJ_2022_A3-1.pdf",
+     "title": "OBWIESZCZENIE WÓJTA GMINY WIĄZOWNA",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2022/03/01_Obwieszczenie_wylozenie_MMJ_2022_A3.pdf",
+     "title": "OBWIESZCZENIE",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://tuwiazowna.pl/wp-content/uploads/2023/06/Obwieszczenie-o-wylozeniu-projektow_Duchnow-Wspolna-i-Duchnow-Wspolna-II.pdf",
+     "title": "Obwieszczenie o wylozeniu projektów Duchnów Wspólna i Duchnów Wspólna II",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "title": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "title": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "title": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "title": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "checked": "2026-12-24",
+     "mode": "tekst"
+    }
+   ],
+   "hunts": [
+    {
+     "data": "2023-09-03",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101/86",
+     "pewnosc": "wysoka",
+     "uwaga": "Rozpoczęcie sezonu; „Zachowanie bezpieczeństwa na polowaniach”; zwierzyna: lis, kaczka, gołąb grzywacz; prowadzący: Grabowski Ireneusz, Pawluk Karol. W uwagach dokumentu: zbiórka o godz. 7:30.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-09-10",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101/86",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Pawluk Karol. W uwagach dokumentu: zbiórka o godz. 7:30.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-09-17",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "369",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Kopka Jerzy. W uwagach dokumentu: zbiórka o godz. 7:30.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-09-24",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101/86",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Pawluk Karol. W uwagach dokumentu: zbiórka o godz. 7:30.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-10-01",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101/86",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Pawluk Karol. W uwagach dokumentu: zbiórka o godz. 7:30.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-10-08",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101/86",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, kaczka, gołąb grzywacz; prowadzący: Jędrych Mirosław. W uwagach dokumentu: zbiórka o godz. 7:30.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-10-15",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Reczek Karol, Rafał Drzązga (komórki połączone z poz. 8). W uwagach dokumentu: zbiórka o godz. 7:30.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-10-16",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Reczek Karol, Rafał Drzązga (komórki połączone z poz. 7). Data tak jak w dokumencie.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-10-22",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "369",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, bażant, kaczka, gołąb grzywacz, sarna, dzik; prowadzący: Mazurek Jerzy.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-10-29",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101/86",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, sarna, dzik, kaczka, bażant, gołąb grzywacz; prowadzący: Pawluk Karol.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-11-04",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Polowanie hubertowskie; lis, jenot, sarna, dzik, jeleń; prowadzący: Łągiewka Wojciech, Andrzej Wójcik (komórki połączone z 5.11).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-11-05",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Polowanie hubertowskie; lis, jenot, sarna, dzik, jeleń; prowadzący: Łągiewka Wojciech, Andrzej Wójcik (komórki połączone z 4.11).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-11-12",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "369",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, bażant, kaczka, gołąb grzywacz, sarna, dzik; prowadzący: Abramek Jarosław.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-11-18",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Gajda Tomasz, Reczek Karol (komórki połączone z 19.11; nr obwodu wpisany raz dla obu terminów).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-11-19",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Gajda Tomasz, Reczek Karol.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-11-26",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101, 86",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, sarna, dzik, kaczka, bażant; prowadzący: Krawczak Krzysztof. Zbiórka o godz. 7:30 (z uwag dokumentu).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-12-03",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "369",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, sarna, dzik, kaczka, bażant; prowadzący: Kopka Jerzy.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-12-09",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Gajda Tomasz (komórki połączone z 10.12).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-12-10",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Gajda Tomasz.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-12-17",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "369",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie wigilijne; lis, sarna, dzik, kaczka, bażant; prowadzący: Łągiewka Wojciech. Numer porządkowy w dokumencie powtórzony (4).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2023-12-30",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101, 86",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, sarna, dzik, kaczka, bażant; prowadzący: Pawluk Karol.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-01-06",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Grabowski Ireneusz, Gajda Tomasz (komórki połączone z 7.01).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-01-07",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Grabowski Ireneusz, Gajda Tomasz.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-01-14",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "369",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, bażant, sarna, dzik; prowadzący: Trojan Roman.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-01-20",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Mazurek Jerzy (komórki połączone z 21.01).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-01-21",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Mazurek Jerzy.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-01-28",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "369",
+     "pewnosc": "wysoka",
+     "uwaga": "Lis, sarna, dzik; prowadzący: Reczek Karol.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-02-03",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101, 86",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, bażant; prowadzący: Pawluk Karol, Jędrych Mirosław (komórki połączone z 4.02).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-02-04",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "101, 86",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, bażant; prowadzący: Pawluk Karol, Jędrych Mirosław.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-02-10",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Drzązga Rafał (komórki połączone z 11.02).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-02-11",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Wójcik Andrzej, Drzązga Rafał.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-02-17",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Trojan Roman, Abramek Jarosław (komórki połączone z 18.02).",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-02-18",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "558",
+     "pewnosc": "srednia",
+     "uwaga": "Lis, jenot, sarna, dzik, jeleń; prowadzący: Trojan Roman, Abramek Jarosław.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-02-25",
+     "godziny": "6 g.",
+     "miejsce": "Kwatera (zbiórka)",
+     "kolo": "Koło Łowieckie „Dzik 29” W-wa (odczytane z pieczątki, nie z treści tabeli)",
+     "obwod": "369",
+     "pewnosc": "wysoka",
+     "uwaga": "Zamknięcie sezonu; lis, jenot, sarna, dzik, bażant; prowadzący: Mazurek Jerzy.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2023/08/Kolo-Lowieckie-Dzik.pdf",
+     "sezon": "2023/24",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-11-15",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-15",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-15",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-15",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-16",
+     "godziny": null,
+     "miejsce": "obwód łowiecki nr 389",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Teren polowania zostanie oznaczony tablicami ostrzegawczymi. Dokument nie podaje godzin ani bardziej szczegółowego miejsca.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2025/11/Kolo-Lowieckie-bazant.pdf",
+     "sezon": null,
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-11-22",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-22",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-22",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-11-22",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-06",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-06",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-06",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-06",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-20",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-20",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-20",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-20",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2025-12-21",
+     "godziny": null,
+     "miejsce": "obwód łowiecki nr 389",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Teren polowania zostanie oznaczony tablicami ostrzegawczymi. Dokument nie podaje godzin ani bardziej szczegółowego miejsca.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2025/11/Kolo-Lowieckie-bazant.pdf",
+     "sezon": null,
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-01-03",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-03",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-03",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-03",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-04",
+     "godziny": null,
+     "miejsce": "obwód łowiecki nr 389",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Teren polowania zostanie oznaczony tablicami ostrzegawczymi. Dokument nie podaje godzin ani bardziej szczegółowego miejsca.",
+     "zrodlo": "https://tuwiazowna.pl/wp-content/uploads/2025/11/Kolo-Lowieckie-bazant.pdf",
+     "sezon": null,
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-01-10",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-10",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-10",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-10",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-17",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-17",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-17",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-17",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-18",
+     "godziny": null,
+     "miejsce": null,
+     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. W dokumencie nie podano godzin ani miejsca.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-18",
+     "godziny": null,
+     "miejsce": "obwód łowiecki nr 389",
+     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. W dokumencie nie podano godzin.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-18",
+     "godziny": null,
+     "miejsce": null,
+     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. Dokument nie podaje godzin ani dokładnego miejsca, tylko obwód łowiecki nr 389.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-18",
+     "godziny": null,
+     "miejsce": "obwód łowiecki nr 389",
+     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. Godzin nie podano.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-24",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-24",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-24",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-24",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-25",
+     "godziny": null,
+     "miejsce": null,
+     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. W dokumencie nie podano godzin ani miejsca.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-25",
+     "godziny": null,
+     "miejsce": "obwód łowiecki nr 389",
+     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. W dokumencie nie podano godzin.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-25",
+     "godziny": null,
+     "miejsce": null,
+     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. Dokument nie podaje godzin ani dokładnego miejsca, tylko obwód łowiecki nr 389.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-25",
+     "godziny": null,
+     "miejsce": "obwód łowiecki nr 389",
+     "kolo": "Wojskowe Koło Łowieckie nr 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Dodatkowe polowanie zbiorowe na dziki. Godzin nie podano.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-31",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-31",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-31",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-01-31",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-02-07",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe, planowane. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-dot-ksiazki/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-02-07",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/wkl-nr-194-bazant-plan-polowan-sezon_lowiecki-2018-2019/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-02-07",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/informacja-zarzadu-nadswidrzanskiego-kl-4/",
+     "sezon": null,
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2026-02-07",
+     "godziny": "między wschodem a zachodem słońca",
+     "miejsce": "część obwodu 376 położona na obszarze gminy Wiązowna",
+     "kolo": "Nadświdrzańskie Koło Łowieckie",
+     "obwod": "376",
+     "pewnosc": "wysoka",
+     "uwaga": "Polowanie zbiorowe. Może się nie odbyć z powodu warunków pogodowych lub zbyt niskiej frekwencji uczestników.",
+     "zrodlo": "https://tuwiazowna.pl/gospodarka-lowiecka/mapa-kol-lowieckich/",
+     "sezon": null,
+     "odczyt": "tekst"
+    }
+   ]
+  },
+  "sawin": {
+   "name": "Sawin (w tym Bachus)",
+   "start": [
+    "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2"
+   ],
+   "unread": [],
+   "added": "0000-00-00",
+   "first_data": "0000-00-00",
+   "status": "blad_pobierania",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [],
+   "fallback_for": null,
+   "latest": "",
+   "sources": [],
+   "hunts": [],
+   "neighbors": {
+    "powiat": "chełmski",
+    "ids": [
+     "chelm-gmina-wiejska",
+     "ruda-huta",
+     "wierzbica-powiat-chelmski"
+    ]
+   }
+  },
+  "bachus": {
+   "name": "Bachus",
+   "start": [
+    "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2",
+    "https://samorzad.gov.pl/web/gmina-sawin/strona-glowna",
+    "https://ugsawin.bip.lubelskie.pl/?id=6",
+    "https://ugsawin.bip.gov.pl/",
+    "http://sawin.pl/urzad-gminy.html"
+   ],
+   "unread": [],
+   "added": "0000-00-00",
+   "first_data": "0000-00-00",
+   "status": "zablokowane",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [
+    "https://ugsawin.bip.lubelskie.pl/?id=6",
+    "https://ugsawin.bip.gov.pl/",
+    "https://ugsawin.bip.lubelskie.pl/sitemap.xml"
+   ],
+   "fallback_for": null,
+   "latest": "",
+   "sources": [],
+   "hunts": [],
+   "neighbors": {
+    "powiat": "chełmski",
+    "ids": [
+     "hansk",
+     "wierzbica",
+     "wola-uhruska"
+    ]
+   }
+  },
   "karczew": {
    "name": "Karczew",
    "start": [
@@ -6138,6 +6592,16 @@
    "latest": "",
    "sources": [],
    "hunts": []
+  },
+  "otwock": {
+   "name": "Otwock",
+   "start": [],
+   "status": "brak_zrodla",
+   "sources": [],
+   "hunts": [],
+   "fallback_for": "karczew",
+   "added": "2026-12-24",
+   "first_data": null
   },
   "ceglow": {
    "name": "Cegłów",
@@ -6830,36 +7294,6 @@
     }
    ]
   },
-  "sawin": {
-   "name": "Sawin (w tym Bachus)",
-   "start": [
-    "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2"
-   ],
-   "unread": [],
-   "added": "0000-00-00",
-   "first_data": "0000-00-00",
-   "status": "blad_pobierania",
-   "docs": {
-    "found": 0,
-    "read": 0,
-    "empty": 0,
-    "reasons": {}
-   },
-   "pages": [],
-   "blocked": [],
-   "fallback_for": null,
-   "latest": "",
-   "sources": [],
-   "hunts": [],
-   "neighbors": {
-    "powiat": "chełmski",
-    "ids": [
-     "chelm-gmina-wiejska",
-     "ruda-huta",
-     "wierzbica-powiat-chelmski"
-    ]
-   }
-  },
   "halinow": {
    "name": "Halinów",
    "start": [
@@ -7422,36 +7856,6 @@
      "odczyt": "skan"
     }
    ]
-  },
-  "bachus": {
-   "name": "Bachus",
-   "start": [
-    "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2",
-    "https://samorzad.gov.pl/web/gmina-sawin/strona-glowna",
-    "https://ugsawin.bip.lubelskie.pl/?id=6",
-    "https://ugsawin.bip.gov.pl/",
-    "http://sawin.pl/urzad-gminy.html"
-   ],
-   "unread": [],
-   "added": "0000-00-00",
-   "first_data": "0000-00-00",
-   "status": "zablokowane",
-   "docs": {
-    "found": 0,
-    "read": 0,
-    "empty": 0,
-    "reasons": {}
-   },
-   "pages": [],
-   "blocked": [
-    "https://ugsawin.bip.lubelskie.pl/?id=6",
-    "https://ugsawin.bip.gov.pl/",
-    "https://ugsawin.bip.lubelskie.pl/sitemap.xml"
-   ],
-   "fallback_for": null,
-   "latest": "",
-   "sources": [],
-   "hunts": []
   }
  }
 }

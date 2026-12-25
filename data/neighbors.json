@@ -22,5 +22,13 @@
    "ruda-huta",
    "wierzbica-powiat-chelmski"
   ]
+ },
+ "bachus": {
+  "powiat": "chełmski",
+  "ids": [
+   "hansk",
+   "wierzbica",
+   "wola-uhruska"
+  ]
  }
 }
