@@ -155,5 +155,17 @@
   ],
   "proby": 1,
   "fallback_for": "bachus"
+ },
+ {
+  "id": "otrebusy",
+  "name": "otrębusy",
+  "region": "",
+  "start": [
+   "https://brwinow.pl/dla-mieszkanca/komunikaty/834-plan-polowan-zbiorowych-w-sezonie-2024-2025.html",
+   "https://www.brwinow.pl/aktualnosci.html",
+   "https://www.brwinow.pl",
+   "https://bip.brwinow.pl/m,3146,obwieszczenia.html?sort=13_&sort_dir=desc"
+  ],
+  "proby": 1
  }
 ]

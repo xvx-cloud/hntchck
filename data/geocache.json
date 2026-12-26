@@ -1,0 +1,42 @@
+{
+ "otrębusy, Polska": {
+  "lat": 52.1272,
+  "lon": 20.7614,
+  "label": "Otrębusy, gmina Brwinów, powiat pruszkowski, województwo mazowieckie, 05-805, Polska"
+ },
+ "Mińsk Mazowiecki, Polska": {
+  "lat": 52.1796,
+  "lon": 21.5695,
+  "label": "Mińsk Mazowiecki, powiat miński, województwo mazowieckie, Polska"
+ },
+ "Miejska Wieś, Polska": {
+  "lat": 53.9607,
+  "lon": 20.7902,
+  "label": "Miejska Wieś, gmina Jeziorany, powiat olsztyński, województwo warmińsko-mazurskie, 11-320, Polska"
+ },
+ "Sawin, Polska": {
+  "lat": 51.2724,
+  "lon": 23.4367,
+  "label": "Sawin, gmina Sawin, powiat chełmski, województwo lubelskie, 22-107, Polska"
+ },
+ "Bachus, Polska": {
+  "lat": 51.3167,
+  "lon": 23.4,
+  "label": "Bachus, gmina Sawin, powiat chełmski, województwo lubelskie, Polska"
+ },
+ "Karczew, Polska": {
+  "lat": 52.0783,
+  "lon": 21.2508,
+  "label": "Karczew, gmina Karczew, powiat otwocki, województwo mazowieckie, Polska"
+ },
+ "Cegłów, Polska": {
+  "lat": 52.147,
+  "lon": 21.7382,
+  "label": "Cegłów, gmina Cegłów, powiat miński, województwo mazowieckie, Polska"
+ },
+ "Halinów, Polska": {
+  "lat": 52.2259,
+  "lon": 21.353,
+  "label": "Halinów, gmina Halinów, powiat miński, województwo mazowieckie, 05-074, Polska"
+ }
+}
