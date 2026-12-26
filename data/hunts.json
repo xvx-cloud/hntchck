@@ -1,208 +1,114 @@
 {
- "generated": "2026-12-25T05:45:19Z",
+ "generated": "2026-12-26T05:32:57Z",
  "gminy": {
-  "wierzbica-powiat-chelmski": {
-   "name": "Wierzbica (powiat chełmski)",
+  "wola-uhruska": {
+   "name": "Wola Uhruska",
    "start": [
-    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
-    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025",
-    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-na-sezon-lowiecki-20222023"
-   ],
-   "unread": [],
-   "added": "2026-12-25",
-   "first_data": null,
-   "status": "blad_pobierania",
-   "docs": {
-    "found": 0,
-    "read": 0,
-    "empty": 0,
-    "reasons": {}
-   },
-   "pages": [],
-   "blocked": [],
-   "fallback_for": "sawin",
-   "latest": "",
-   "sources": [],
-   "hunts": []
-  },
-  "ruda-huta": {
-   "name": "Ruda-Huta",
-   "start": [
-    "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-23-szarak-w-chelmie-w-sezonie-2024-2025/",
-    "https://ruda-huta.pl/category/aktualnosci/page/13/",
-    "https://ruda-huta.pl/harmonogram-polowan-kola-lowieckiego-nr-53-bazant/"
+    "https://wolauhruska.pl/polowania-pzl/",
+    "https://ugwolauhruska.bip.lubelskie.pl/index.php?id=328"
    ],
    "unread": [
     {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/Koło Łowieckie Nr 23 Szarak w Chełmie ZO Chełm.pdf",
-     "title": "Plan polowań zbiorowych KŁ Nr 23 Szarak 2024/2025",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/Koło Łowieckie Nr 86 SZPAK w Woli Uhruskiej.pdf",
-     "title": "Plan polowań zbiorowych KŁ Nr 86 Szpak 2024/2025",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/Koło Łowieckie Nr 53 Bażant w Świdniku.pdf",
-     "title": "Plan polowań zbiorowych KŁ Nr 53 Bażant 2024/2025",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/plan zbiorowych polowań SOKÓŁ 2024.pdf",
-     "title": "plan zbiorowych polowań SOKÓŁ 2024.pdf",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2023/10/Plan polowań zbiorowych w sezonie 2023 2024 Szarak.pdf",
-     "title": "Plan polowań zbiorowych w sezonie 2023 2024 Szarak.pdf",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2023/10/Plan polowań zbiorowych w sezonie 2023 2024 Sokół.pdf",
-     "title": "Plan polowań zbiorowych w sezonie 2023 2024 Sokół.pdf",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2019/07/obwieszczenie_lista_kandydatów.pdf",
-     "title": "Obwieszczenie lista kandydatów",
+     "url": "https://wolauhruska.pl/pdf/?id=136",
+     "title": "Wyświetl stronę w formacie PDF",
      "reason": "blad_pobierania"
     }
    ],
-   "added": "2026-12-25",
-   "first_data": "2026-12-25",
+   "added": "2026-12-26",
+   "first_data": null,
    "status": "ok",
    "docs": {
-    "found": 26,
-    "read": 12,
-    "empty": 11,
+    "found": 11,
+    "read": 10,
+    "empty": 10,
     "reasons": {
-     "blad_pobierania": 7,
-     "kolejka": 7
+     "blad_pobierania": 1
     }
    },
    "pages": [
     {
-     "url": "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-23-szarak-w-chelmie-w-sezonie-2024-2025/"
-    },
-    {
-     "url": "https://ruda-huta.pl/harmonogram-polowan-kola-lowieckiego-nr-53-bazant/"
-    },
-    {
-     "url": "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-86-szpak-w-woli-uhruskiej-w-sezonie-2024-2025/"
+     "url": "https://wolauhruska.pl/polowania-pzl/"
     }
    ],
-   "blocked": [],
-   "fallback_for": "sawin",
-   "latest": "2018-12-01",
+   "blocked": [
+    "https://ugwolauhruska.bip.lubelskie.pl/index.php?id=328",
+    "https://ugwolauhruska.bip.lubelskie.pl/sitemap.xml",
+    "https://ugwolauhruska.bip.lubelskie.pl/mapa_strony.html"
+   ],
+   "fallback_for": "bachus",
+   "latest": "",
    "sources": [
     {
-     "url": "https://ruda-huta.pl/?action=print_pdf&id=12443",
-     "title": "Pobierz PDF",
-     "checked": "2026-12-25",
+     "url": "https://wolauhruska.pl/wp-content/uploads/2024/09/8.Obwieszczenie-o-wydaniu-decyzji_IF-II.747.38.2024.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://wolauhruska.pl/wp-content/uploads/2024/08/IF-I.78401.8.2024.BD-OBWIESZCZENIE-o-wszczeciu-postepowania_-przebudowa-linii-110-kV.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://wolauhruska.pl/wp-content/uploads/2024/08/4.Obwieszczenie-o-wszczeciu_IF-II.747.38.2024.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://wolauhruska.pl/wp-content/uploads/2024/06/obwieszczenie-2.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://wolauhruska.pl/wp-content/uploads/2024/04/Obwieszczenie-Marszalka.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
      "mode": "skan"
     },
     {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
-     "title": "2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
-     "checked": "2026-12-25",
+     "url": "https://wolauhruska.pl/wp-content/uploads/2024/04/Obwieszczenie-52_5-Macoszyn-Duzy-PGE-Dystrybucja-wejscie-na-teren_wydanie-decyzji.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
-     "url": "https://ruda-huta.pl/?action=print_pdf&id=1747",
-     "title": "Pobierz PDF",
-     "checked": "2026-12-25",
+     "url": "https://wolauhruska.pl/wp-content/uploads/2024/03/Obwieszczenie-Macoszyn-Duzy-dz.-525-PGE-Dystrybucja-wejscie-na-teren-wszczecie.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
-     "url": "https://ruda-huta.pl/?action=print_pdf&id=12448",
-     "title": "Pobierz PDF",
-     "checked": "2026-12-25",
-     "mode": "skan"
-    },
-    {
-     "url": "https://ruda-huta.pl/?action=print_pdf&id=12446",
-     "title": "Pobierz PDF",
-     "checked": "2026-12-25",
-     "mode": "skan"
-    },
-    {
-     "url": "https://ruda-huta.pl/?action=print_pdf&id=12441",
-     "title": "Pobierz PDF",
-     "checked": "2026-12-25",
-     "mode": "skan"
-    },
-    {
-     "url": "https://ruda-huta.pl/?action=print_pdf&id=12151",
-     "title": "Pobierz PDF",
-     "checked": "2026-12-25",
+     "url": "https://wolauhruska.pl/wp-content/uploads/2024/02/obwieszczenie_okregi_2024.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2021/07/2021_07_05_obwieszczenie.pdf",
-     "title": "2021_07_05_obwieszczenie.pdf",
-     "checked": "2026-12-25",
+     "url": "https://wolauhruska.pl/wp-content/uploads/2023/08/obwieszczenie_komisja_193.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2018/11/2018_11_02_obwieszczenie_polowania_86_szpak.pdf",
-     "title": "2018_11_02_obwieszczenie_polowania_86_szpak.pdf",
-     "checked": "2026-12-25",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://ruda-huta.pl/?action=print_pdf&id=1757",
-     "title": "Pobierz PDF",
-     "checked": "2026-12-25",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2018/08/obwieszczenie_o_okregach_wyborczych_060309_2018.pdf",
-     "title": "Obwieszczenie z dnia 24 sierpnia 2018 r.",
-     "checked": "2026-12-25",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://ruda-huta.pl/wp-content/uploads/2014/02/obwieszczenie_wojewody_nr_1_2014_A3.pdf",
-     "title": "Obwieszczenie Wojewody Lubelskiego",
-     "checked": "2026-12-25",
+     "url": "https://wolauhruska.pl/wp-content/uploads/2023/04/Obwieszczenie-2023.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-26",
      "mode": "tekst"
     }
    ],
-   "hunts": [
-    {
-     "data": "2018-11-18",
-     "godziny": "800",
-     "miejsce": "Dobryłów; zbiórka: Ludwinów, kapliczka",
-     "kolo": "Koło Łowieckie nr 53 Bażant w Świdniku",
-     "obwod": "166",
-     "pewnosc": "wysoka",
-     "uwaga": "Godzina 800 to godzina zbiórki (w dokumencie zapis 'godz. 800', prawdopodobnie 8:00); nie podano godziny rozpoczęcia polowania.",
-     "zrodlo": "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
-     "sezon": "2018/2019",
-     "odczyt": "tekst"
-    },
-    {
-     "data": "2018-12-01",
-     "godziny": "800",
-     "miejsce": "Karolinów; zbiórka: Ludwinów, kapliczka",
-     "kolo": "Koło Łowieckie nr 53 Bażant w Świdniku",
-     "obwod": "166",
-     "pewnosc": "wysoka",
-     "uwaga": "Godzina 800 to godzina zbiórki (w dokumencie zapis 'godz. 800', prawdopodobnie 8:00); nie podano godziny rozpoczęcia polowania.",
-     "zrodlo": "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
-     "sezon": "2018/2019",
-     "odczyt": "tekst"
-    }
-   ]
+   "hunts": []
   },
-  "chelm-gmina-wiejska": {
-   "name": "Chełm (gmina wiejska)",
+  "wierzbica": {
+   "name": "Wierzbica",
    "start": [
-    "https://gminachelm.pl/srodowisko/terminarz-polowan-pzl"
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025"
    ],
    "unread": [],
-   "added": "2026-12-25",
+   "added": "2026-12-26",
    "first_data": null,
    "status": "blad_pobierania",
    "docs": {
@@ -213,10 +119,20 @@
    },
    "pages": [],
    "blocked": [],
-   "fallback_for": "sawin",
+   "fallback_for": "bachus",
    "latest": "",
    "sources": [],
    "hunts": []
+  },
+  "hansk": {
+   "name": "Hańsk",
+   "start": [],
+   "status": "brak_zrodla",
+   "sources": [],
+   "hunts": [],
+   "fallback_for": "bachus",
+   "added": "2026-12-26",
+   "first_data": null
   },
   "minsk-mazowiecki": {
    "name": "Mińsk Mazowiecki (gmina)",
@@ -280,10 +196,10 @@
    "status": "ok",
    "docs": {
     "found": 660,
-    "read": 155,
-    "empty": 127,
+    "read": 167,
+    "empty": 139,
     "reasons": {
-     "kolejka": 486,
+     "kolejka": 474,
      "nie_pdf": 19
     }
    },
@@ -1230,6 +1146,78 @@
      "url": "https://www.minskmazowiecki.pl/plik,17987,obwieszczenie-o-wystapieniu-o-uzgodnienie-realizacji-inwestycji-w-postepowania-w-sprawie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazami-i-infrastruktura-techniczna-oraz.pdf",
      "title": "Obwieszczenie o wystąpieniu o uzgodnienie realizacji inwestycji w postępowania w sprawie decyzji o środowiskowych uwarunkowaniach dla zadania pn.  ,,Budowa budynków mieszkalnych jednorodzinnych z garażami i infrastrukturą techniczną oraz utwardzeniem terenu na terenie działek o nr 101/4, 103, 104/1, 104/2 i 107/3 usytuowanych we wsi Osiny, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\". (PDF)",
      "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17982,obwieszczenie-o-wszczeciu-postepowania-w-sprawie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-z-garazami-i-infrastruktura-techniczna-oraz-utwardzeniem-terenu-na-terenie-dzialek-o-nr.pdf",
+     "title": "Obwieszczenie o wszczęciu postępowania w sprawie decyzji o środowiskowych uwarunkowaniach dla zadania pn.  ,,Budowa budynków mieszkalnych jednorodzinnych z garażami i infrastrukturą techniczną oraz utwardzeniem terenu na terenie działek o nr 101/4, 103, 104/1, 104/2 i 107/3 usytuowanych we wsi Osiny, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\". (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17958,obwieszczenie-wojewody-mazowieckiego-o-wydaniu-decyzji-nr-89-spec-2025-utrzymujacej-w-mocy-zaskarzona-decyzje-starosty-minskiego-z-dnia-29-grudnia-2022-r.pdf",
+     "title": "OBWIESZCZENIE WOJEWODY MAZOWIECKIEGO o wydaniu decyzji Nr 89/SPEC/2025, utrzymującej w mocy zaskarżoną decyzję Starosty Mińskiego z dnia 29 grudnia 2022 r. (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17892,obwieszczenie-o-wystapienie-o-opinie-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosciach-maliszew-i-grebiszew-w-gminie-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wystąpienie o opinię w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. ,,Budowa sieci kanalizacji sanitarnej w miejscowościach Maliszew i Grębiszew w gminie Mińsk Mazowiecki\". (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17891,obwieszczenie-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosciach-maliszew-i-grebiszew-w-gminie-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wszczęciu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. ,,Budowa sieci kanalizacji sanitarnej w miejscowościach Maliszew i Grębiszew w gminie Mińsk Mazowiecki\". (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17864,obwieszczenie-o-przesunieciu-terminu-zalatwienia-sprawy-dot-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na.pdf",
+     "title": "Obwieszczenie o przesunięciu terminu załatwienia sprawy dot. wydania decyzji o środowiskowych uwarunkowaniach dla zadania „ Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków, zbiornikami nadziemnymi na gaz na terenie cz. działek o nr 180/3, 180/4 i 193/2 usytuowanych we wsi Anie/ew, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17854,informacja-oraz-obwieszczenie-o-wszczeciu-postepowania-znak-ww-zuz-4210-421-2025.pdf",
+     "title": "Informacja oraz obwieszczenie o wszczęciu postępowania znak WW.ZUZ.4210.421.2025 (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17848,obwieszczenie-o-koniecznosci-przeprowadzenia-oceny-oddzialywania-na-srodowisko-wraz-z-okresleniem-zakresu-raportu-o-odzialywaniu-na-srodowisko-dla-zadania-pn-podziale-dzialki-nr-11-18-w-miejscowosci-wiciejow-gm-ceglow-o-powierzchni-u-1796.pdf",
+     "title": "Obwieszczenie o konieczności przeprowadzenia oceny oddziaływania na środowisko wraz z określeniem zakresu raportu o odziaływaniu na środowisko dla zadania pn. „Podziale działki nr 11/18 w miejscowości Wiciejów, gm. Cegłów o powierzchni U, 1796 ha na 61 działek budowlanych oraz na komunikację wewnętrzną\". (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17842,obwieszczenie-o-udzieleniu-gminie-minsk-mazowiecki-pozwolenia-wodnoprawnego-znak-ww-zuz-4210-295-2025.pdf",
+     "title": "OBWIESZCZENIE o udzieleniu Gminie Mińsk Mazowiecki pozwolenia wodnoprawnego znak WW.ZUZ.4210.295.2025 (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17830,obwieszczenie-o-wystapienie-o-uzgodnienie-dla-planowanego-przedsiewziecia-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-brzoze-dluzka-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wystąpienie o uzgodnienie dla planowanego przedsięwzięcia.pn,,Budowa sieci kanalizacji sanitarnej w miejscowości Brzóze, Dłużka; gmina Mińsk Mazowiecki\" (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17829,obwieszczenie-o-wszczeciu-postepowania-o-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-brzoze-dluzka-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wszczęciu postępowania o wydanie decyzji o środowiskowych uwarunkowaniach dla zadania pn. ,,Budowa sieci kanalizacji sanitarnej w miejscowości Brzóze, Dłużka; gmina Mińsk Mazowiecki\" (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17828,obwieszczenie-o-wystapienie-o-uzgodnienie-dla-planowanego-przedsiewziecia-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-budy-barczackie-barczaca-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wystąpienie o uzgodnienie dla planowanego przedsięwzięcia.pn „Budowa sieci kanalizacji sanitarnej w miejscowości Budy Barcząckie, Barcząca; gmina Mińsk Mazowiecki (PDF)",
+     "checked": "2026-12-26",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,17827,obwieszczenie-o-wszczeciu-postepowania-o-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-budy-barczackie-barczaca-gmina-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wszczęciu postępowania o wydanie decyzji o środowiskowych uwarunkowaniach dla zadania pn.,, ,,Budowa sieci kanalizacji sanitarnej w miejscowości Budy Barcząckie, Barcząca; gmina Mińsk Mazowiecki\" (PDF)",
+     "checked": "2026-12-26",
      "mode": "tekst"
     }
    ],
@@ -3589,10 +3577,10 @@
    "status": "ok",
    "docs": {
     "found": 48,
-    "read": 30,
-    "empty": 24,
+    "read": 31,
+    "empty": 25,
     "reasons": {
-     "kolejka": 18
+     "kolejka": 17
     }
    },
    "pages": [
@@ -3608,7 +3596,7 @@
    ],
    "blocked": [],
    "fallback_for": null,
-   "latest": "2026-01-11",
+   "latest": "2027-01-09",
    "sources": [
     {
      "url": "https://jeziorany.com.pl/wp-content/uploads/2025/01/Harmonogram_2025_I_kw_Jeziorany.pdf",
@@ -3667,31 +3655,31 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21996,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/22966,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-quotWrzosquot-Olsztyn.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
@@ -3715,7 +3703,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
      "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
@@ -3733,7 +3721,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
      "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
@@ -3745,7 +3733,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17437,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowiecki-nr-54-Knieja-Olsztyn.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
@@ -3757,7 +3745,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17633,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-quotWrzosquot-Lidzbar.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
@@ -3775,7 +3763,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17695,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-lowieckie-nr-59-w-Olsztynie-im-.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
@@ -3787,8 +3775,14 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/18492,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-Wrzos-w-Olsztynie-obw.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "mode": "tekst"
+    },
+    {
+     "url": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "title": "Plan polowań zbiorowych KŁ Knieja 2026  \r\n        pdf, 660.77 KB, 31.07.2026",
+     "checked": "2026-12-26",
+     "mode": "skan"
     }
    ],
    "hunts": [
@@ -4201,16 +4195,148 @@
      "odczyt": "skan"
     },
     {
-     "data": null,
-     "godziny": null,
-     "miejsce": null,
-     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
-     "obwod": null,
-     "pewnosc": "niska",
-     "uwaga": "Dokument to tylko strona BIP z informacją o publikacji planu polowań zbiorowych na sezon 2026-2027 (data publikacji 10.08.2026). Właściwy plan znajduje się w załączniku PDF 'Plan polowań zbiorowych KŁ im. J. Ejsmonda_2026', którego treści nie podano. Dokument nie zawiera konkretnych terminów, godzin ani miejsc polowań.",
-     "zrodlo": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf",
+     "data": "2026-09-05",
+     "godziny": "7:00-15:00",
+     "miejsce": "Stawy na obu obwodach (gm. Jeziorany, Dobre Miasto, Lidzbark Warmiński, Lidzbark Warmiński m.)",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "109 i 141",
+     "pewnosc": "wysoka",
+     "uwaga": "Sobota. Lp. 1.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
      "sezon": "2026-2027",
-     "odczyt": "tekst"
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-09-19",
+     "godziny": "7:00-15:00",
+     "miejsce": "Stawy na obu obwodach (gm. Jeziorany, Dobre Miasto, Lidzbark Warmiński, Lidzbark Warmiński m.)",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "109 i 141",
+     "pewnosc": "wysoka",
+     "uwaga": "Sobota. Lp. 2.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-10-18",
+     "godziny": "7:00-15:00",
+     "miejsce": "Stawy na obu obwodach (gm. Jeziorany, Dobre Miasto, Lidzbark Warmiński, Lidzbark Warmiński m.)",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "109 i 141",
+     "pewnosc": "wysoka",
+     "uwaga": "Niedziela. Lp. 3.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-11-07",
+     "godziny": "7:00-15:00",
+     "miejsce": "Jarandowo, Miłogórze, Kraszewo, Kierz, Nowosady; Leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Kaźmierowo, Biały Krzyż, Sarny",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "109 i 141",
+     "pewnosc": "wysoka",
+     "uwaga": "Sobota. Lp. 4.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-11-22",
+     "godziny": "7:00-15:00",
+     "miejsce": "Jarandowo, Miłogórze, Kraszewo, Kierz, Nowosady; Leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Kaźmierowo, Biały Krzyż, Sarny",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "109 i 141",
+     "pewnosc": "wysoka",
+     "uwaga": "Niedziela. Lp. 5.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-11-28",
+     "godziny": "7:00-15:00",
+     "miejsce": "Jarandowo, Miłogórze, Kraszewo, Kierz, Nowosady; Leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Kaźmierowo, Biały Krzyż, Sarny",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "109 i 141",
+     "pewnosc": "wysoka",
+     "uwaga": "Sobota. Lp. 6.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-12-06",
+     "godziny": "7:00-15:00",
+     "miejsce": "Jarandowo, Kraszewo, Łabno, Kierz, Kochanówka, Stryjkowo, Radostowo, Orzechowo, Miłogórze, Nowosady",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "109 i 141",
+     "pewnosc": "wysoka",
+     "uwaga": "Niedziela. Lp. 7.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-12-09",
+     "godziny": "7:00-15:00",
+     "miejsce": "Leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Sarny, Biały Krzyż",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "141",
+     "pewnosc": "srednia",
+     "uwaga": "W dokumencie jest jeden wpis z datą „9-10.12.2026” (środa/czwartek), Lp. 8. Rozdzielono go na dwa dni: 9.12 (środa) i 10.12 (czwartek). Godziny podano raz dla całego wpisu.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-12-10",
+     "godziny": "7:00-15:00",
+     "miejsce": "Leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Sarny, Biały Krzyż",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "141",
+     "pewnosc": "srednia",
+     "uwaga": "Drugi dzień wpisu „9-10.12.2026” (środa/czwartek), Lp. 8. Godziny podano raz dla całego wpisu.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-12-19",
+     "godziny": "7:00-15:00",
+     "miejsce": "Jarandowo, Kraszewo, Łabno, Kierz, Kochanówka, Stryjkowo,",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "109",
+     "pewnosc": "wysoka",
+     "uwaga": "Sobota. Lp. 9. Lista miejscowości kończy się przecinkiem, więc może być niepełna.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2026-12-27",
+     "godziny": "7:00-15:00",
+     "miejsce": "Jarandowo, Miłogórze, Kraszewo; Leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Kaźmierowo, Biały Krzyż, Sarny",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "109 i 141",
+     "pewnosc": "wysoka",
+     "uwaga": "Niedziela. Numer porządkowy w dokumencie to 8, powtórzony po wcześniejszym Lp. 8 i 9.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2027-01-09",
+     "godziny": "7:00-15:00",
+     "miejsce": "Leśnictwa: Gajnica, Dwa Stawy, Kochanówka, Kaźmierowo, Biały Krzyż, Sarny",
+     "kolo": "Koło Łowieckie Knieja Olsztyn",
+     "obwod": "141",
+     "pewnosc": "wysoka",
+     "uwaga": "Sobota. Numer porządkowy w dokumencie to 9, powtórzony.",
+     "zrodlo": "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf",
+     "sezon": "2026-2027",
+     "odczyt": "skan"
     },
     {
      "data": null,
@@ -4287,11 +4413,10 @@
    "status": "ok",
    "docs": {
     "found": 22,
-    "read": 17,
-    "empty": 13,
+    "read": 21,
+    "empty": 17,
     "reasons": {
-     "nie_pdf": 1,
-     "kolejka": 4
+     "nie_pdf": 1
     }
    },
    "pages": [
@@ -4410,6 +4535,30 @@
      "title": "Obwieszczenie Burmistrza Barczewa dla społeczeństwa (PDF | 305,69KB)",
      "checked": "2026-12-25",
      "mode": "tekst"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/3321/obwieszczenie-o-wszczeciu-postepowania.pdf?v=1734959408",
+     "title": "Obwieszczenie Burmistrza Barczewa z dnia 23.12.2024 r. znak: GKTOŚ.6220.15.2024 informujące strony postępowania o wszczęciu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla przedsięwzięcia polegającego na budowie hali produkcyjnej z biurami i instalacją fotowoltaiczną na terenie działki nr 331/2 obręb Barczewko, gm. Barczewo. (PDF | 811,32KB)",
+     "checked": "2026-12-26",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/3268/obwieszczenie-dla-spoleczenstwa.pdf?v=1734529739",
+     "title": "Obwieszczenie Burmistrza Barczewa z dnia 18.12.2024 r. znak: GKTOŚ.6220.1.2024 informujące strony postępowania o wydaniu decyzji środowiskowej dla przedsięwzięcia polegającego na modernizacji instalacji energetycznego spalania paliw polegającej na rozbudowie o nowe źródło ciepła wraz z budową budynku na części działki nr 9/80 obręb Łęgajny, gm. Barczewo. (PDF | 706,89KB)",
+     "checked": "2026-12-26",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/2097/obwieszczenie-burmistrza-barczewa-z-dnia-25042024-r-znak-gktos622022024-dla-stron-postepowania-informujace-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zmian-warunkow-w-przedsiewzieciu-realizowanym-ktore-uzyskalo-decyzje.pdf?v=1714050162",
+     "title": "Obwieszczenie Burmistrza Barczewa z dnia 25.04.2024 r. znak: GKTOŚ.6220.2.2024 dla stron postępowania informujące o wydaniu decyzji o środowiskowych uwarunkowaniach dla zmian warunków w przedsięwzięciu realizowanym, które uzyskało decyzję o środowiskowych uwarunkowaniach znak: GKTOŚ.6220.4.2023 z dnia 10 lipca 2023 r. pod nazwą: „Wydobywanie i wstępna przeróbka kruszywa naturalnego piasku ze żwirem w granicach obszaru przedsięwzięcia LAMKOWO I/1 oraz dalsza przeróbka kruszywa w istniejącym Zakładzie przeróbczym, zlokalizowanym na działce o nr ewidencyjnym 11/1 obręb Kronowo, gm. Barczewo” (PDF | 447,16KB)",
+     "checked": "2026-12-26",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.barczewo.pl/download/attachment/2098/obwieszczenie-burmistrza-barczewa-z-dnia-25042024-r-znak-gktos622022024-dla-spoleczenstwa-informujace-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zmian-warunkow-w-przedsiewzieciu-realizowanym-ktore-uzyskalo-decyzje.pdf?v=1714050329",
+     "title": "Obwieszczenie Burmistrza Barczewa z dnia 25.04.2024 r. znak: GKTOŚ.6220.2.2024 dla społeczeństwa informujące o wydaniu decyzji o środowiskowych uwarunkowaniach\r\ndla zmian warunków w przedsięwzięciu realizowanym, które uzyskało decyzję o środowiskowych uwarunkowaniach znak: GKTOŚ.6220.4.2023 z dnia 10 lipca 2023 r. pod nazwą: „Wydobywanie i wstępna przeróbka kruszywa naturalnego piasku ze żwirem w granicach obszaru przedsięwzięcia LAMKOWO I/1 oraz dalsza przeróbka kruszywa w istniejącym Zakładzie przeróbczym, zlokalizowanym na działce o nr ewidencyjnym 11/1 obręb Kronowo, gm. Barczewo”. (PDF | 402,53KB)",
+     "checked": "2026-12-26",
+     "mode": "skan"
     }
    ],
    "hunts": [
@@ -5101,13 +5250,13 @@
     {
      "url": "https://www.celestynow.pl/strona-3321-ekologia.html",
      "title": "https://www.celestynow.pl/strona-3321-ekologia.html",
-     "checked": "2026-12-24",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
      "url": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
      "title": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
-     "checked": "2026-12-24",
+     "checked": "2026-12-26",
      "mode": "tekst"
     },
     {
@@ -6438,6 +6587,177 @@
     }
    ]
   },
+  "ruda-huta": {
+   "name": "Ruda-Huta",
+   "start": [
+    "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-23-szarak-w-chelmie-w-sezonie-2024-2025/",
+    "https://ruda-huta.pl/category/aktualnosci/page/13/",
+    "https://ruda-huta.pl/harmonogram-polowan-kola-lowieckiego-nr-53-bazant/"
+   ],
+   "unread": [
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/Koło Łowieckie Nr 23 Szarak w Chełmie ZO Chełm.pdf",
+     "title": "Plan polowań zbiorowych KŁ Nr 23 Szarak 2024/2025",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/Koło Łowieckie Nr 86 SZPAK w Woli Uhruskiej.pdf",
+     "title": "Plan polowań zbiorowych KŁ Nr 86 Szpak 2024/2025",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/Koło Łowieckie Nr 53 Bażant w Świdniku.pdf",
+     "title": "Plan polowań zbiorowych KŁ Nr 53 Bażant 2024/2025",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2024/10/plan zbiorowych polowań SOKÓŁ 2024.pdf",
+     "title": "plan zbiorowych polowań SOKÓŁ 2024.pdf",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2023/10/Plan polowań zbiorowych w sezonie 2023 2024 Szarak.pdf",
+     "title": "Plan polowań zbiorowych w sezonie 2023 2024 Szarak.pdf",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2023/10/Plan polowań zbiorowych w sezonie 2023 2024 Sokół.pdf",
+     "title": "Plan polowań zbiorowych w sezonie 2023 2024 Sokół.pdf",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2019/07/obwieszczenie_lista_kandydatów.pdf",
+     "title": "Obwieszczenie lista kandydatów",
+     "reason": "blad_pobierania"
+    }
+   ],
+   "added": "2026-12-25",
+   "first_data": "2026-12-25",
+   "status": "ok",
+   "docs": {
+    "found": 26,
+    "read": 12,
+    "empty": 11,
+    "reasons": {
+     "blad_pobierania": 7,
+     "kolejka": 7
+    }
+   },
+   "pages": [
+    {
+     "url": "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-23-szarak-w-chelmie-w-sezonie-2024-2025/"
+    },
+    {
+     "url": "https://ruda-huta.pl/harmonogram-polowan-kola-lowieckiego-nr-53-bazant/"
+    },
+    {
+     "url": "https://ruda-huta.pl/plan-polowan-zbiorowych-kola-lowieckiego-nr-86-szpak-w-woli-uhruskiej-w-sezonie-2024-2025/"
+    }
+   ],
+   "blocked": [],
+   "fallback_for": "sawin",
+   "latest": "2018-12-01",
+   "sources": [
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12443",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
+     "title": "2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=1747",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12448",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12446",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12441",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "skan"
+    },
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=12151",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2021/07/2021_07_05_obwieszczenie.pdf",
+     "title": "2021_07_05_obwieszczenie.pdf",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2018/11/2018_11_02_obwieszczenie_polowania_86_szpak.pdf",
+     "title": "2018_11_02_obwieszczenie_polowania_86_szpak.pdf",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://ruda-huta.pl/?action=print_pdf&id=1757",
+     "title": "Pobierz PDF",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2018/08/obwieszczenie_o_okregach_wyborczych_060309_2018.pdf",
+     "title": "Obwieszczenie z dnia 24 sierpnia 2018 r.",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://ruda-huta.pl/wp-content/uploads/2014/02/obwieszczenie_wojewody_nr_1_2014_A3.pdf",
+     "title": "Obwieszczenie Wojewody Lubelskiego",
+     "checked": "2026-12-25",
+     "mode": "tekst"
+    }
+   ],
+   "hunts": [
+    {
+     "data": "2018-11-18",
+     "godziny": "800",
+     "miejsce": "Dobryłów; zbiórka: Ludwinów, kapliczka",
+     "kolo": "Koło Łowieckie nr 53 Bażant w Świdniku",
+     "obwod": "166",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 800 to godzina zbiórki (w dokumencie zapis 'godz. 800', prawdopodobnie 8:00); nie podano godziny rozpoczęcia polowania.",
+     "zrodlo": "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
+     "sezon": "2018/2019",
+     "odczyt": "tekst"
+    },
+    {
+     "data": "2018-12-01",
+     "godziny": "800",
+     "miejsce": "Karolinów; zbiórka: Ludwinów, kapliczka",
+     "kolo": "Koło Łowieckie nr 53 Bażant w Świdniku",
+     "obwod": "166",
+     "pewnosc": "wysoka",
+     "uwaga": "Godzina 800 to godzina zbiórki (w dokumencie zapis 'godz. 800', prawdopodobnie 8:00); nie podano godziny rozpoczęcia polowania.",
+     "zrodlo": "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf",
+     "sezon": "2018/2019",
+     "odczyt": "tekst"
+    }
+   ]
+  },
   "sawin": {
    "name": "Sawin (w tym Bachus)",
    "start": [
@@ -6602,6 +6922,52 @@
    "fallback_for": "karczew",
    "added": "2026-12-24",
    "first_data": null
+  },
+  "chelm-gmina-wiejska": {
+   "name": "Chełm (gmina wiejska)",
+   "start": [
+    "https://gminachelm.pl/srodowisko/terminarz-polowan-pzl"
+   ],
+   "unread": [],
+   "added": "2026-12-25",
+   "first_data": null,
+   "status": "blad_pobierania",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [],
+   "fallback_for": "sawin",
+   "latest": "",
+   "sources": [],
+   "hunts": []
+  },
+  "wierzbica-powiat-chelmski": {
+   "name": "Wierzbica (powiat chełmski)",
+   "start": [
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025",
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-na-sezon-lowiecki-20222023"
+   ],
+   "unread": [],
+   "added": "2026-12-25",
+   "first_data": null,
+   "status": "blad_pobierania",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [],
+   "fallback_for": "sawin",
+   "latest": "",
+   "sources": [],
+   "hunts": []
   },
   "ceglow": {
    "name": "Cegłów",
