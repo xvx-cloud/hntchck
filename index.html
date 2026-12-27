@@ -19,7 +19,7 @@ input{width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;backg
 .top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.top b{font-size:1.05rem}
 .l{margin:2px 0;font-size:.95rem}.l span{color:var(--mu)}
 .tag{font-size:.75rem;padding:2px 8px;border-radius:99px;border:1px solid var(--wa);color:var(--wa)}
-.btn{display:inline-block;padding:9px 14px;border-radius:8px;background:var(--ac);color:var(--bg)!important;text-decoration:none;margin-top:8px}#map{height:340px;border-radius:10px;margin:8px 0;background:var(--soft)}.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--mu);margin:4px 0}.lg i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}.hero{position:relative;height:clamp(170px,32vw,250px);border-radius:12px;overflow:hidden;margin:0 0 12px;background:#7d8581}.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;display:block}.hero .ttl{position:absolute;left:14px;top:10px;right:14px}.hero .sub{display:block;font-size:.95rem;font-weight:500;margin-top:2px}.hero h1{margin:0;color:#f3f1ea;text-shadow:0 1px 8px rgba(0,0,0,.65);font-size:1.6rem}a{color:var(--ac)}.warn{border-left:4px solid var(--wa)}
+.btn{display:inline-block;padding:9px 14px;border-radius:8px;background:var(--ac);color:var(--bg)!important;text-decoration:none;margin-top:8px}#map{height:340px;border-radius:10px;margin:8px 0;background:var(--soft)}.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--mu);margin:4px 0}.lg i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}.hero{position:relative;height:clamp(170px,32vw,250px);border-radius:12px;overflow:hidden;margin:0 0 12px;background:#7d8581}.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;display:block}.hero .ttl{position:absolute;left:14px;top:10px;right:14px}.hero .sub{display:block;font-size:.95rem;font-weight:500;margin-top:2px}.hero h1{margin:0;color:#f3f1ea;text-shadow:0 1px 8px rgba(0,0,0,.65);font-size:1.6rem}.big{font-size:2rem;font-weight:700;color:var(--ac);line-height:1.2;margin:6px 0 2px}a{color:var(--ac)}.warn{border-left:4px solid var(--wa)}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -47,6 +47,14 @@ input{width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;backg
 <div class="chips" id="chips"></div>
 <div id="list"></div>
 <div class="card" id="places"><b>Sprawdzane miejscowości</b><div id="pl"></div><div id="add"></div></div>
+<div class="card" id="liczba">
+<b>Liczba dnia</b>
+<div id="lb" class="big"></div>
+<p id="lt" style="margin:2px 0 6px"></p>
+<p class="mu" id="ls" style="margin:0 0 8px"></p>
+<button class="o" id="lbtn" type="button">Pokaż inną liczbę</button>
+<p class="mu" style="margin:8px 0 0">To statystyki ogólnopolskie z publikacji GUS. Nie mówią nic o polowaniach w Twojej okolicy.</p>
+</div>
 <div class="card" id="pzl">
 <b>Na jakie zwierzęta polują myśliwi w tym miesiącu?</b>
 <p class="mu" style="margin:6px 0">Teraz jest <b id="pzlm"></b>. Okresy polowań zależą od gatunku, płci i wieku zwierzęcia, a czasem także od województwa. Aktualną listę znajdziesz w kalendarzu myśliwskim Polskiego Związku Łowieckiego (wybierz w nim bieżący miesiąc).</p>
@@ -142,6 +150,39 @@ function initMap(d){
 function mapAdd(){
   var a=document.getElementById("mapadd");a.textContent="";
   if(FORM_URL){var b=el("a","Dodaj miejscowość","btn");b.href=FORM_URL;b.target="_blank";b.rel="noopener";a.appendChild(b)}}
+var U26="https://stat.gov.pl/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html",
+    U25="https://stat.gov.pl/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2025,13,8.html",
+    S26="GUS, Rocznik Statystyczny Leśnictwa 2026 (dane za 2025 r.)",S25="GUS, Rocznik Statystyczny Leśnictwa 2025 (rok łowiecki 2024/25)";
+var LICZBY=[
+ {b:"39,8 mln m³",t:"drewna pozyskano w polskich lasach w 2025 r. To o 3,5% mniej niż rok wcześniej.",s:S26,u:U26},
+ {b:"38,0 mln m³",t:"grubizny, czyli drewna użytkowego, pozyskano w 2025 r. To o 3,7% mniej niż w 2024 r.",s:S26,u:U26},
+ {b:"408,9 m³",t:"grubizny pozyskano w 2025 r. na każde 100 ha lasu. W 2024 r. było to 424,7 m³.",s:S26,u:U26},
+ {b:"81%",t:"pozyskanej w 2025 r. grubizny stanowiło drewno iglaste (30,8 z 38,0 mln m³). Obliczenie na podstawie danych GUS.",s:S26,u:U26},
+ {b:"4,9 mln m³",t:"mniej drewna pozyskano w 2025 r. niż w 2022 r. (39,8 wobec 44,6 mln m³). Obliczenie na podstawie danych GUS.",s:S26,u:U26},
+ {b:"9 290,8 tys. ha",t:"wynosiła powierzchnia lasów w Polsce na koniec 2025 r. To 29,6% powierzchni kraju.",s:S26,u:U26},
+ {b:"60,3 tys. ha",t:"lasu odnowiono w 2025 r. Zalesienia objęły dodatkowo 0,8 tys. ha.",s:S26,u:U26},
+ {b:"301,1 tys. ha",t:"lasu objęto w 2025 r. pielęgnowaniem. W 2024 r. było to 321,3 tys. ha.",s:S26,u:U26},
+ {b:"92,6%",t:"wynosiło w 2025 r. wykonanie rocznego limitu pozyskania drewna (etatu cięć) w Lasach Państwowych. W 2024 r.: 95,7%.",s:S26,u:U26},
+ {b:"5 720",t:"pożarów lasów odnotowano w Polsce w 2025 r. W 2024 r. było ich 5 857.",s:S26,u:U26},
+ {b:"761 ha",t:"gruntów leśnych wyłączono w 2025 r. z produkcji leśnej na cele nieleśne. W 2024 r.: 478 ha.",s:S26,u:U26},
+ {b:"174 tys.",t:"dzików odstrzelono w roku łowieckim 2024/25 (od 1 kwietnia 2024 do 31 marca 2025).",s:S25,u:U25},
+ {b:"blisko 83 tys.",t:"dzików zginęło w roku łowieckim 2024/25 poza zwykłym odstrzałem: w odstrzale sanitarnym (ASF), w wyniku kłusownictwa i wypadków drogowych.",s:S25,u:U25},
+ {b:"blisko 14 tys.",t:"dzików odstrzelono w roku łowieckim 2024/25 w ośrodkach hodowli zwierzyny.",s:S25,u:U25},
+ {b:"59,8 tys.",t:"dzików szacowano w Polsce w 2025 r. (stan na 10 marca). W 2015 r. było ich 264,8 tys. To dane szacunkowe.",s:"GUS, Rocznik Statystyczny Leśnictwa (liczebność wybranych zwierząt łownych)",u:U25},
+ {b:"45,7 tys.",t:"łosi szacowano w Polsce według Rocznika 2025. To o 22% więcej niż rok wcześniej.",s:S25,u:U25}
+];
+var lcur=-1;
+function showLiczba(i){
+  lcur=i;var x=LICZBY[i];
+  document.getElementById("lb").textContent=x.b;document.getElementById("lt").textContent=x.t;
+  var s=document.getElementById("ls");s.textContent="Źródło: "+x.s+" · ";
+  var a=el("a","strona publikacji");a.href=x.u;a.target="_blank";a.rel="noopener";s.appendChild(a)}
+function liczba(){
+  function idx(dt){var k=dt.getFullYear()*10000+(dt.getMonth()+1)*100+dt.getDate(),x=Math.imul(k,2654435761)>>>0;x=(x^(x>>>15))>>>0;x=Math.imul(x,2246822519)>>>0;x=(x^(x>>>13))>>>0;return x%LICZBY.length}
+  var d=new Date(),y=new Date(d.getFullYear(),d.getMonth(),d.getDate()-1),i=idx(d);
+  if(i===idx(y))i=(i+1)%LICZBY.length;   // nigdy ta sama liczba dwa dni z rzędu
+  showLiczba(i);   // ta sama liczba przez cały dzień, a każdego dnia inna
+  document.getElementById("lbtn").onclick=function(){var i;do{i=Math.floor(Math.random()*LICZBY.length)}while(i===lcur&&LICZBY.length>1);showLiczba(i)}}
 function news(d){
   var box=document.getElementById("news");box.textContent="";
   var today=iso(new Date()),lim=plus(-14),items=[];
@@ -212,7 +253,7 @@ function places(d){
 function chips(){
   var c=document.getElementById("chips");c.textContent="";
   RANGES.forEach(function(r){var b=el("button",r[1],range===r[0]?"on":"");b.onclick=function(){range=r[0];chips();render()};c.appendChild(b)})}
-document.getElementById("q").oninput=render;chips();
+document.getElementById("q").oninput=render;chips();liczba();
 fetch("data/hunts.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
   all=merge(d);G=d.gminy;var dl=document.getElementById("dl");skeys(d.gminy).forEach(function(k){var o=document.createElement("option");o.value=d.gminy[k].name;dl.appendChild(o)});document.getElementById("upd").textContent="Dane z "+new Date(d.generated).toLocaleDateString("pl-PL")+" · miejscowości: "+skeys(d.gminy).filter(function(k){return !d.gminy[k].fallback_for}).map(function(k){return d.gminy[k].name}).join(", ")+".";news(d);initMap(d);render();loadCfg().then(function(){places(d);mapAdd()})
 }).catch(function(){document.getElementById("list").appendChild(el("div","Nie udało się wczytać danych (data/hunts.json).","card"))});
