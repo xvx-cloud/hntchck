@@ -545,7 +545,7 @@
    "checked": "2026-12-18"
   },
   "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html": {
-   "sha": "1f87c3d8435ad5c21481e3c3a478ed10f99b9dc03ac9bb8df5d49833fdbdb87b",
+   "sha": "88b6b9b979a2f307a48d5d75585a4de6517e5487fac7eb884c13814172ad3205",
    "title": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
    "mode": "tekst",
    "result": {
@@ -561,7 +561,7 @@
       "kolo": null,
       "obwod": "377",
       "pewnosc": "wysoka",
-      "uwaga": null
+      "uwaga": "Ogłoszenie UMiG Cegłów z 02-01-2025; polowanie zbiorowe."
      },
      {
       "data": "2025-01-19",
@@ -570,11 +570,11 @@
       "kolo": null,
       "obwod": "377",
       "pewnosc": "wysoka",
-      "uwaga": null
+      "uwaga": "Ogłoszenie UMiG Cegłów z 02-01-2025; polowanie zbiorowe."
      }
     ]
    },
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   }
  },
  "minsk-mazowiecki": {
@@ -4687,6 +4687,162 @@
     "polowania": []
    },
    "checked": "2026-12-26"
+  },
+  "https://www.minskmazowiecki.pl/plik,17406,obwieszczenie-o-wydaniu-opinii-w-toku-postepowania-w-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-obiektu-produkcyjno-magazynowego-z-czescia-biurowo-socjalna-na-dzialce-o-numerze-ewidencyjnym-nr-736-2-w-miejscowosci.pdf": {
+   "sha": "236260bfc8e9c467266d2d8d46c644f4d6e503422ff8b47854b5208f8c6352d8",
+   "title": "Obwieszczenie o wydaniu opinii w toku postepowania w wydanie decyzji o środowiskowych uwarunkowaniach dla zadania  ,Budowa obiektu produkcyjno-magazynowego z częścią biurowo-socjalną na działce o numerze ewidencyjnym nr 736/2 w miejscowości Brzóze, gmina Mińsk Mazowiecki (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17321,obwieszczenie-o-przystapieniu-do-przeprowadzenia-oceny-oddzialywania-na-srodowisko-dla-planowanego-przedsiewziecia-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na.pdf": {
+   "sha": "e501977bb64be0c590e9c27dd048c84c761e92224b344a1362704c5899b3f755",
+   "title": "OBWIESZCZENIE o przystąpieniu do przeprowadzenia oceny oddziaływania na środowisko dla planowanego przedsięwzięcia pn. ,, Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 214/1 i 214/2 usytuowanych we wsi Budy Barcząckie, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\". (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17317,obwieszczenie-o-wystapieniu-o-uzgodnienie-warunkow-realizacji-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu.pdf": {
+   "sha": "b051427e2d43edf7dcf5205573a260590ff5c0d8f25c6bc6d1e5013a88145135",
+   "title": "OBWIESZCZENIE o wystąpieniu o uzgodnienie warunków realizacji w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. ,, Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 214/1 i 214/2 usytuowanych we wsi Budy Barcząckie, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\". (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17316,obwieszczenie-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na-nieczystosci.pdf": {
+   "sha": "48ec8b374698fb56657efb2a98c2dfa6e68197daa5d52126ead28d2bc90852e2",
+   "title": "OBWIESZCZENIE o wszczęciu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania pn. ,, Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 214/1 i 214/2 usytuowanych we wsi Budy Barcząckie, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane oraz działki pod drogi wewnętrzne\". (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17270,obwieszczenie-starosty-minskiego-z-dnia-9-kwietnia-2025-r-dotyczace-wydania-decyzji-nr-309-2025-z-dnia-9-kwietnia-2025-r-zezwalajacej-na-realizacje-inwestycji-drogowej-obejmujacej-budowe-drogi-gminnej-ulicy-lesnej-w-miejscowosci-stojadla.pdf": {
+   "sha": "d87e7790f663738487754fdefa10b490f337cb593c2f787e62320e7c9aab07c1",
+   "title": "OBWIESZCZENIE STAROSTY MIŃSKIEGO z dnia 9 kwietnia 2025 r. dotyczące wydania decyzji Nr 309/2025 z dnia 9 kwietnia 2025 r. zezwalającej na realizację inwestycji drogowej, obejmującej: budowę drogi gminnej, ulicy Leśnej w miejscowości Stojadła (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17240,obwieszczenie-starosty-minskiego-w-sprawie-budowy-drogi-gminnej-ul-lesnej-w-miejscowosci-stojadla.pdf": {
+   "sha": "f6c7446548bf5ded9e467dc957835b989864087a6ca5cb35d6aed01195c288d8",
+   "title": "Obwieszczenie Starosty Mińskiego w Sprawie budowy drogi gminnej ul. Leśnej w miejscowości Stojadła (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17237,obwieszczenie-starosty-mlnskiego-z-dnia-1-kwietnia-2025r-dotyczace-wydana-decyzji-nr-232-25-z-dnia-20-marca-2025r-zmieniajacej-decyzje-numer-nr-290-24-z-dnia-15-kwietnia-2024-r-starosty-minskiego-znak-ab-6740-15-12-2024-obejmujaca-rozbudowe.pdf": {
+   "sha": "152364e588ffc2da5119d3ee7d8810db8a94ee2d32b2403a864398e08ef8cd12",
+   "title": "OBWIESZCZENIE STAROSTY MlŃSKIEGO z dnia 1 kwietnia 2025r. dotyczące wydana decyzji Nr 232/25 z dnia 20 marca 2025r. zmieniającej decyzję numer Nr 290/24 z dnia 15 kwietnia 2024 r. Starosty Mińskiego, znak: AB.6740.15.12.2024 obejmującą rozbudowę drogi gminnej ul. Willowej w Podrudziu oraz ul. Osiedlowej w Zamieniu wraz z infrastrukturą towarzyszącą (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17211,obwieszczenie-o-przystapieniu-do-przeprowadzenia-oceny-oddzialywania-na-srodowisko-dla-planowanego-przedsiewziecia-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na-nieczystosci.pdf": {
+   "sha": "f3a81e9a99c37778cac4d6f35bf2c1845a73f46e7176462f5003ff65a818633e",
+   "title": "OBWIESZCZENIE o przystąpieniu do przeprowadzenia oceny oddziaływania na środowisko dla planowanego przedsięwzięcia ,, Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 13 7/15 i 137/39 usytuowanych we wsi Gamratka, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" w  postępowaniu w sprawie wydania decyzji o środowiskowych uwarunkowaniach. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17209,obwieszczenie-o-wystapieniu-o-opinie-uzgodnienie-w-postepowaniu-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu.pdf": {
+   "sha": "8b4a8967df5e20788d3780238883da0b7b1bd068653eb57f8c2c29b926803a9c",
+   "title": "OBWIESZCZENIE o wystąpieniu o opinię/uzgodnienie w  postępowaniu w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania ,, Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 13 7/15 i 137/39 usytuowanych we wsi Gamratka, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\". (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17208,obwieszczenie-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na-nieczystosci.pdf": {
+   "sha": "0d062ddc5836fbb39dc5101bd9f0accc61996394c0750bece392b3b0f17f454b",
+   "title": "OBWIESZCZENIE o wszczęciu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania ,, Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe lub przydomowymi oczyszczalniami ścieków na terenie działek o nr 13 7/15 i 137/39 usytuowanych we wsi Gamratka, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\". (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17207,obwieszczenie-nr-ab-6740-11-230-2024-starosty-minskiego-z-dn-26-03-2025.pdf": {
+   "sha": "0f7a6dddda7a18a8de19384ce156a5cdfd24b8bc89851da96079e89049f11a13",
+   "title": "Obwieszczenie Nr AB.6740.11.230.2024 Starosty Mińskiego z dn. 26.03.2025 (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://www.minskmazowiecki.pl/plik,17108,obwieszczenie-starosty-minskiego-decyzja-zezwalajaca-na-realizacje-inwestycji-drogowej-budowa-drogi-gminnej-ul-dluglej-w-miejscowosci-dluzka.pdf": {
+   "sha": "dc7db075f172ff1e1919ca71bea14d98e79dbcd50f2446068e582b85f6dc3d60",
+   "title": "OBWIESZCZENIE Starosty Mińskiego. Decyzja zezwalająca na realizację inwestycji drogowej - budowa drogi gminnej ul. Dluglej w miejscowości Dłużka (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
   }
  },
  "bachus": {
@@ -9120,7 +9276,7 @@
    "checked": "2026-12-20"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf": {
-   "sha": "bccfba7854ce245d6ecebb2d0a44c72104d4a59af60a16d168b830bc5777a45e",
+   "sha": "232f6f315d970be8764cc773136f20732469f84570e637303bb59ee6400cafe1",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9130,10 +9286,10 @@
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf": {
-   "sha": "6d2f537aaefcfc5447b91277ae69e8d96313c58169036a1191c8d4a2209e12bb",
+   "sha": "71b487fa95e0afb038b0e9dd648ed389bd4623ba9997977acce1fcbdedf29d60",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9141,12 +9297,13 @@
     "kolo": "Koło Łowieckie BÓR w Wipsowie",
     "obwod": "175",
     "sezon": "2026-2027",
-    "polowania": []
+    "polowania": [],
+    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Bór (obwód 175)”). Treść tego pliku nie została w nim zawarta, więc nie ma w nim żadnych terminów, godzin ani miejsc polowań. Lista polowań jest pusta."
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21996,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf": {
-   "sha": "63b37993b77fc3683a559c9d9f924f19a39f71085fa378a3ebbfe92e024a1178",
+   "sha": "4bb72b2484f5683748551def70717262cf55eb3100ed2b53097b552a62ee921e",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9154,12 +9311,13 @@
     "kolo": "Koło Łowieckie BÓR w Wipsowie",
     "obwod": "107",
     "sezon": "2026-2027",
-    "polowania": []
+    "polowania": [],
+    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Bór (obwód 107)”). Sama treść planu, czyli daty, godziny i miejsca polowań, nie została w nim podana, więc lista polowań jest pusta."
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.pdf": {
-   "sha": "2e2b88d72d412d5acfce19d021eaed5eb45afacbdfb08659ac58357749852bc2",
+   "sha": "347bfd9a186002a56e10a630a80bd6d737e4fe589639a15cdd6b1cdb031478ed",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9169,10 +9327,10 @@
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/22966,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-quotWrzosquot-Olsztyn.pdf": {
-   "sha": "2d08519b5b4ea7b2234f3c562f5d7454b9019ac9477b9a953d51ab921882cc02",
+   "sha": "e5f7eaf9d37367b33731f5b7e1aec4ff9306f0ccbe68455864c176fda7feae01",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9182,7 +9340,7 @@
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.html": {
    "sha": "9b47798bae210c24400ff4ddaa145a892d38365a856a3329695b3768f84bfc7c",
@@ -9224,7 +9382,7 @@
    "checked": "2026-12-22"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print": {
-   "sha": "539dcbd5f373bb133b9142cc39456688acda9d006b34432f247621cc3cc309f7",
+   "sha": "92cccb2dcc0b4a1afb3f5b0beaaf1d7277fe4f64e3ba79fbc19af041c18b9e25",
    "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
    "mode": "tekst",
    "result": {
@@ -9232,9 +9390,10 @@
     "kolo": "Koło Łowieckie BÓR w Wipsowie",
     "obwod": "175",
     "sezon": "2026-2027",
-    "polowania": []
+    "polowania": [],
+    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Bór (obwód 175)”). Sama treść planu, czyli daty, godziny i miejsca polowań, nie jest w nim zawarta, więc lista polowań jest pusta."
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.html": {
    "sha": "2563a0a8e3495339425f40f3123fd5dfb18f343ec9f688e637e61641d23ba5eb",
@@ -9264,17 +9423,17 @@
    "checked": "2026-12-22"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print": {
-   "sha": "5e4a0a9411862e0530828a8a4b1c85ffa39fbd3ecb577dd47a3db6959cac9db3",
+   "sha": "cec241d0b5eee8d0a0d9581820c18544927fefc6a81fdea4ef2e2806a929a5be",
    "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
    "mode": "tekst",
    "result": {
-    "typ_dokumentu": "inne",
+    "typ_dokumentu": "plan polowan",
     "kolo": "Koło Łowieckie Wrzos Lidzbark Warmiński",
     "obwod": null,
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/download/388/47800/Planpolowan.pdf": {
    "sha": "7fcf9502258a257eae56cb482bd40bb4b32f185469da62bf9528d4bb1958a4e8",
@@ -9417,17 +9576,18 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17437,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowiecki-nr-54-Knieja-Olsztyn.pdf": {
-   "sha": "50ca17888456b195e6906fbbb264440f4d29027116c497b0ff575a5adb85a398",
+   "sha": "f674738e652725de7e138e7282129a4914c0c9ed9404b3e9d441526b437db8af",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
-    "typ_dokumentu": "plan polowan",
+    "typ_dokumentu": "inne",
     "kolo": "Koło Łowieckie nr 54 Knieja Olsztyn",
     "obwod": null,
     "sezon": "2025-2026",
-    "polowania": []
+    "polowania": [],
+    "uwagi": "Dokument to tylko strona BIP z informacją o publikacji pliku PDF „Plan polowań” (504.89 KB, 25.07.2025). Treść samego planu, czyli terminy, godziny i miejsca polowań, nie została w nim podana. Lista polowań jest więc pusta, a pola, których nie ma w dokumencie, mają wartość null. Nazwa koła pochodzi z tytułu strony: „Koło Łowiecki nr 54 Knieja Olsztyn”. Zapisano ją z poprawioną pisownią („Łowieckie”)."
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/download/388/48200/SKMC364e25081413460.pdf": {
    "sha": "cd4c61a5db047adcee4a41988e6502775d803350e3d4bb96dab89bf5075f8a61",
@@ -9534,7 +9694,7 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17633,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-quotWrzosquot-Lidzbar.pdf": {
-   "sha": "0a8fd4f5d74aee1f932ec111324dba784e5dcca0cc4a67dd29eb8497b4890a80",
+   "sha": "25a2c6d2fa607126d77ed00ea920c658ed92edbea3b15109b3688c3f9a26d7d0",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9544,7 +9704,7 @@
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/download/388/48377/Kololowieckienr59.pdf": {
    "sha": "e2f7c3dd317c23de717e41af28bb70817eb009912d8c70fe415d30b979054066",
@@ -9656,7 +9816,7 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17695,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-lowieckie-nr-59-w-Olsztynie-im-.pdf": {
-   "sha": "f6fc917f95b3869525a319aefbec7ddb07f25b79b1f6f063599991d64d739e6c",
+   "sha": "800541449df5e9a9299da557c1760bfbc17f763d9a847a458f7fd9d8e0797032",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9664,9 +9824,10 @@
     "kolo": "Koło łowieckie nr 59 w Olsztynie im. J. Ejsmonda",
     "obwod": null,
     "sezon": "2025-2026",
-    "polowania": []
+    "polowania": [],
+    "uwagi": "Dokument to tylko strona BIP z listą załączników (pliki PDF: „Koło lowieckie nr 59” i „Przeszukiwanie obwodów Łowieckich”). Nie zawiera konkretnych terminów polowań, godzin ani miejsc, więc lista polowań jest pusta. Te informacje mogą być w załączonych plikach PDF, ale ich treści nie podano."
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf": {
    "sha": "bbf0b487ca988a0c803c33a59b75b3661aae7952abde3e8d71563ec310d6d42c",
@@ -9728,7 +9889,7 @@
    "checked": "2026-12-25"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/18492,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-Wrzos-w-Olsztynie-obw.pdf": {
-   "sha": "7373596b385340a1eb3c6f094295f48cdf5941ef6453dfd5465f8099718f58da",
+   "sha": "cd5a3db77305ce444f9a8204f4462e6c9992bd1df8fff57dad76462993709338",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9738,7 +9899,7 @@
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf": {
    "sha": "aa28042ee62b4b8b95eab36a8496719c027d4b89e090f36a02eb4aa4af061636",
@@ -9863,7 +10024,7 @@
    "checked": "2026-12-26"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21837,Plan-polowan-zbiorowych-KOLA-LOWIECKIEGO-KNIEJA-OLSZTYN-w-sezonie-lowieckim-2026.pdf": {
-   "sha": "d6a9bc1eea00f2a9e2ec3a3167de356abbe8e992f1305a26b05a6ca76815f027",
+   "sha": "eb041c19b43829c8d81e86ddbb1cd54d321d4088928a534952e9ee9783557ec0",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9873,7 +10034,7 @@
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  "halinow": {
@@ -12583,7 +12744,7 @@
    "checked": "2026-12-24"
   },
   "https://www.celestynow.pl/strona-3321-ekologia.html": {
-   "sha": "45da07b144c137ba280439a8fde3ffc79fb2371bc4ac0c833ab6c712a5ebf5df",
+   "sha": "66f1d320282a5df8c4b1d1d9d2a446ec3e0ed27ed918557d2a2791c61f019761",
    "title": "https://www.celestynow.pl/strona-3321-ekologia.html",
    "mode": "tekst",
    "result": {
@@ -12593,10 +12754,10 @@
     "sezon": null,
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html": {
-   "sha": "c3247d643a0410a92d772d83fb923aa53843f718123758e1f70ca40e55ad35b6",
+   "sha": "64b6a64278996f9f2378a4edb2b1aa696c7896029f2f9d5f6cec2d3743b25ef4",
    "title": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
    "mode": "tekst",
    "result": {
@@ -12604,13 +12765,12 @@
     "kolo": null,
     "obwod": null,
     "sezon": "2026/2027",
-    "polowania": [],
-    "uwagi": "Dokument jest stroną z listą aktualności serwisu UG Celestynów (przefiltrowaną do kategorii „Bezpieczeństwo”), a nie planem polowań. Dwa wpisy, „Plan polowań” i „POLOWANIA ZBIOROWE”, mówią tylko, że w najbliższy weekend na obwodach łowieckich na terenie gminy będą się odbywały polowania, zgodnie z „Planami Polowań Zbiorowych w sezonie 2026/2027”. Nie podano w nich żadnych konkretnych dat, godzin, miejsc, kół ani obwodów. Pełna treść jest pod linkiem „kliknij, aby przejść do dalszej części informacji”, którego nie ma w dokumencie. Wyrażenie „w najbliższy weekend” bez daty publikacji wpisu nie pozwala jednoznacznie wskazać terminu. Dlatego lista polowań jest pusta."
+    "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html": {
-   "sha": "d7ea2a9ca996d76fe63a7d23a1063ceb0b6300eb5ac38ecd14a9c10f2a396762",
+   "sha": "2ea1267da597137e530b934b46a4331db235cb480d1820c87c59b5128e2ab787",
    "title": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
    "mode": "tekst",
    "result": {
@@ -12618,19 +12778,9 @@
     "kolo": null,
     "obwod": null,
     "sezon": "2026/2027",
-    "polowania": [
-     {
-      "data": null,
-      "godziny": null,
-      "miejsce": "obwody łowieckie obejmujące teren Gminy Celestynów",
-      "kolo": null,
-      "obwod": null,
-      "pewnosc": "niska",
-      "uwaga": "Dokument to ogłoszenie gminy, a nie plan polowań. Nie podaje konkretnych dat, godzin, kół ani numerów obwodów. Mówi tylko, że polowania zbiorowe odbędą się „w najbliższy weekend” względem daty publikacji (22 Paź 2026, czwartek). Dokładnej daty nie podano, więc jej nie wyliczam. Szczegóły mają być na stronie gminy: https://www.celestynow.pl/strona-3344-lowiectwo.html (zakładka Ekologia – Łowiectwo)."
-     }
-    ]
+    "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://www.celestynow.pl/aktualnosci-31-zdrowie.html": {
    "sha": "ba2f87de2b9af53a0d70c066b7578f281dcda2b7f925e718d3351880419beb16",
@@ -12689,7 +12839,7 @@
  "wierzbica-powiat-chelmski": {},
  "ruda-huta": {
   "https://ruda-huta.pl/?action=print_pdf&id=12443": {
-   "sha": "e81ba02f6f096b7386eeefbce3c6814abaad917077d44ee09bec5c2bf20a8082",
+   "sha": "4f35c10e2ed43d7a43dcab974c3608c25a7a6fd3dfe09fc58b1a2ee0d4ac61e0",
    "title": "Pobierz PDF",
    "mode": "skan",
    "result": {
@@ -12699,7 +12849,7 @@
     "sezon": "2024/2025",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf": {
    "sha": "9eec173f25f57db9d6b2c6538a9947adf93441a53f5fc32b8ee50e4cfd068fd0",
@@ -12734,20 +12884,20 @@
    "checked": "2026-12-25"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=1747": {
-   "sha": "71be69b590104ae6a5e336659b04f3e26965a6c2ad2dc3b90950e671e5d1881f",
+   "sha": "3e7b716972cb95c5e4ff4f349f7bd8e983602347aade490a9451e8cc70702eb5",
    "title": "Pobierz PDF",
    "mode": "tekst",
    "result": {
-    "typ_dokumentu": "plan polowań",
+    "typ_dokumentu": "plan polowan",
     "kolo": "Koło Łowieckie nr 53 Bażant w Świdniku",
     "obwod": null,
     "sezon": "2018/2019",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=12448": {
-   "sha": "f23230defc1de58049ff391dab5917aac5448c30c5a70860af4fa491089afc63",
+   "sha": "697aab892b33d378e095defdf0aca4fec4ec0c91f11a08b46c8fda3620f4729c",
    "title": "Pobierz PDF",
    "mode": "skan",
    "result": {
@@ -12757,10 +12907,10 @@
     "sezon": "2024/2025",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=12446": {
-   "sha": "128bd57424cef4933aec8eeb847e7c2bb5df80509caaae56037c702fe4d9549a",
+   "sha": "a1a396cf3b5d1fd024f45626803c36dc8a41f27dcd96e64584264ebfd540dd50",
    "title": "Pobierz PDF",
    "mode": "skan",
    "result": {
@@ -12770,23 +12920,23 @@
     "sezon": "2024/2025",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=12441": {
-   "sha": "ba91948ab4a7ba509f6cab94f30635860e4d396e7c5984ea628f38094aca1d4d",
+   "sha": "baa5d99cf558427121d9e1f841ad06a185f33073db3deba75bfb6a54bb1e628c",
    "title": "Pobierz PDF",
    "mode": "skan",
    "result": {
-    "typ_dokumentu": "inne",
+    "typ_dokumentu": "plan polowan",
     "kolo": "Koło Łowieckie Nr 85 Sokół w Chełmie",
     "obwod": null,
     "sezon": "2024/2025",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=12151": {
-   "sha": "9c6adb4a26a59e147be71a7e07b1864df0d82db2725fbd12722b76d78a430d5a",
+   "sha": "c43be89b4c2b7ae7b4280780812bc90276775af180819beb921971432a9f5663",
    "title": "Pobierz PDF",
    "mode": "tekst",
    "result": {
@@ -12796,7 +12946,7 @@
     "sezon": "2023/2024",
     "polowania": []
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "https://ruda-huta.pl/wp-content/uploads/2021/07/2021_07_05_obwieszczenie.pdf": {
    "sha": "5bb380152faae03bb5e1560b3de8fc32fe58d726365031e8bf7e46368ee79c79",
@@ -12825,7 +12975,7 @@
    "checked": "2026-12-25"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=1757": {
-   "sha": "fa2afb68bba61c1e7955fc4f2bf875a3be26ad6f1642bdd5369bd6552b14bcbc",
+   "sha": "07f31180e86d4dc4801418b2dab9e3f6da5e154c6ebb4cf0732e35a6ba550d79",
    "title": "Pobierz PDF",
    "mode": "tekst",
    "result": {
@@ -12833,10 +12983,9 @@
     "kolo": "Koło Łowieckie nr 86 Szpak w Woli Uhruskiej",
     "obwod": null,
     "sezon": "2018/2019",
-    "polowania": [],
-    "uwaga": "W dostarczonym tekście jest tylko nagłówek obwieszczenia (Wójt Gminy Ruda-Huta, 2 listopada 2018 r.). Nie ma w nim konkretnych terminów polowań, godzin ani miejsc. Harmonogram pewnie był w załączniku lub na stronie źródłowej, której treści nie dostałem. Dlatego lista polowań jest pusta i niczego nie zgaduję."
+    "polowania": []
    },
-   "checked": "2026-12-25"
+   "checked": "2026-12-27"
   },
   "https://ruda-huta.pl/wp-content/uploads/2018/08/obwieszczenie_o_okregach_wyborczych_060309_2018.pdf": {
    "sha": "9cb32dd14bde0830183e411b7e7ddb1418ae342b6fd4b8cfa2ed341edf6929c5",
@@ -12863,6 +13012,71 @@
     "polowania": []
    },
    "checked": "2026-12-25"
+  },
+  "https://ruda-huta.pl/wp-content/uploads/2012/10/2012_10_18_obwieszczenie.pdf": {
+   "sha": "a88e0af0bd67116644d5679a344469a55aeff9f2a0e00fbe9b8b4bea345cd1ac",
+   "title": "2012_10_18_obwieszczenie.pdf",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://ruda-huta.pl/wp-content/uploads/2012/10/2012_10_12_obwieszczenie.pdf": {
+   "sha": "9e4c02710878659251418f5eb84e13e39a5fa56b173b683e855afd450a8232da",
+   "title": "2012_10_12_obwieszczenie.pdf",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://ruda-huta.pl/wp-content/uploads/2012/10/2012_10_03_obwieszczenie.pdf": {
+   "sha": "e5a96442dcc201a29dcfc504dd4421bcf574f5d8eb67f1eee8582f01667e5031",
+   "title": "2012_10_03_obwieszczenie.pdf",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://ruda-huta.pl/wp-content/uploads/2012/09/2012_09_12_obwieszczenie.pdf": {
+   "sha": "602d8ef4329d1416415a56b07f1068c35fe2a4f97f296fc072557b7f49c05ff6",
+   "title": "Obwieszczenie z dnia 12.09.2012 r.",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
+  },
+  "https://ruda-huta.pl/wp-content/uploads/2012/09/2012_09_06_obwieszczenie.pdf": {
+   "sha": "eb7b67182e0900ccd7833e0ff94814714ce7a1b8dbf4d1d9add969c022e1840e",
+   "title": "Obwieszczenie z dnia 06.09.2012 r.",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-27"
   }
  },
  "chelm-gmina-wiejska": {},
