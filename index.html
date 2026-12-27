@@ -30,7 +30,7 @@ input{width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;backg
 <img src="baner.svg" alt="Ilustracja: listopadowy las we mgle, pickup z upolowanym jeleniem w pace i czterech myśliwych z bronią przełamaną na przedramieniu, pies i żółta tablica „Uwaga polowanie!”" width="1200" height="280">
 <div class="ttl"><h1>Kiedy polowanie? <span class="sub">Spaceruj bezpiecznie w lesie.</span></h1></div>
 </header>
-<p class="mu">Terminy polowań zbiorowych odczytane z ogłoszeń urzędów gmin. <span id="upd"></span></p>
+<p class="mu">Strona powstała, bo w Polsce nie ma jednolitego systemu informacji o polowaniach. Zbieramy ogłoszenia z urzędów w jednym miejscu, żeby ułatwić Ci bezpieczny spacer w lesie. <a href="#o-projekcie">Więcej o projekcie</a>. <span id="upd"></span></p>
 <div id="news"></div>
 <div class="card" id="mapcard">
 <b style="font-size:1.1rem">Te miejsca już monitorujemy</b>
@@ -47,10 +47,23 @@ input{width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;backg
 <div class="chips" id="chips"></div>
 <div id="list"></div>
 <div class="card" id="places"><b>Sprawdzane miejscowości</b><div id="pl"></div><div id="add"></div></div>
+<div class="card" id="pzl">
+<b>Na jakie zwierzęta polują myśliwi w tym miesiącu?</b>
+<p class="mu" style="margin:6px 0">Teraz jest <b id="pzlm"></b>. Okresy polowań zależą od gatunku, płci i wieku zwierzęcia, a czasem także od województwa. Aktualną listę znajdziesz w kalendarzu myśliwskim Polskiego Związku Łowieckiego (wybierz w nim bieżący miesiąc).</p>
+<a class="btn" href="https://www.pzlow.pl/gatunki-zwierzat/" target="_blank" rel="noopener">Otwórz kalendarz myśliwski PZŁ</a>
+<p class="mu" style="margin:8px 0 0">Źródło: Polski Związek Łowiecki, pzlow.pl. Nie jesteśmy powiązani z PZŁ.</p>
+</div>
+<div class="card" id="o-projekcie">
+<b>O projekcie</b>
+<p style="margin:6px 0"><b>Dlaczego ta strona powstała.</b> W Polsce nie ma jednolitego systemu informacji o polowaniach. Terminy polowań zbiorowych ogłaszają urzędy gmin, ale każdy robi to po swojemu: w BIP-ie, na portalu gov.pl albo na własnej stronie, najczęściej w plikach PDF i skanach ukrytych kilka kliknięć w głąb serwisu. Znalezienie ich bywa trudne, a chodzi przecież o bezpieczeństwo ludzi w lesie.</p>
+<p style="margin:6px 0"><b>Co robimy.</b> Przeszukujemy strony instytucji publicznych, odczytujemy ogłoszenia o polowaniach i pokazujemy je w jednym miejscu, w czytelnej formie, zawsze z linkiem do oryginału. Chcemy promować bezpieczne spacery w lesie i ułatwiać dostęp do informacji, które są jawne, ale trudne do znalezienia.</p>
+<p style="margin:6px 0"><b>Czego nie robimy.</b> To nie jest źródło oficjalne. Nie jesteśmy powiązani z urzędami, kołami łowieckimi ani Polskim Związkiem Łowieckim. Dane odczytuje automat, więc mogą być niepełne lub błędne. Zawsze sprawdź ogłoszenie, a gdy w lesie zobaczysz tablicę ostrzegawczą, zastosuj się do niej.</p>
+</div>
 <div class="card warn"><b>Ważne.</b> Dane odczytuje automatycznie model AI z ogłoszeń i skanów, więc mogą zawierać błędy lub braki. Zawsze sprawdź oryginalne ogłoszenie (link przy każdym polowaniu). Brak polowania na liście nie oznacza, że go nie będzie. Właściciel gruntu może zgłosić sprzeciw wobec polowania do Wójta, najpóźniej 3 dni przed jego początkiem.</div>
 </main>
 <script>
 var FORM_URL="",PREFILL="",G={};
+document.getElementById("pzlm").textContent=["styczeń","luty","marzec","kwiecień","maj","czerwiec","lipiec","sierpień","wrzesień","październik","listopad","grudzień"][new Date().getMonth()];
 var RANGES=[["up","Nadchodzące"],["7","Najbliższe 7 dni"],["30","Najbliższe 30 dni"],["past","Minione"]],range="up",all=[];
 function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
 function norm(s){return String(s||"").toLowerCase().replace(/ł/g,"l").normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
