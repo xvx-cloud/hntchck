@@ -545,7 +545,7 @@
    "checked": "2026-12-18"
   },
   "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html": {
-   "sha": "88b6b9b979a2f307a48d5d75585a4de6517e5487fac7eb884c13814172ad3205",
+   "sha": "2258787d894d58e1b573c3909645b62d90d83938305efab770e7cbbad167ba06",
    "title": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
    "mode": "tekst",
    "result": {
@@ -561,7 +561,7 @@
       "kolo": null,
       "obwod": "377",
       "pewnosc": "wysoka",
-      "uwaga": "Ogłoszenie UMiG Cegłów z 02-01-2025; polowanie zbiorowe."
+      "uwaga": null
      },
      {
       "data": "2025-01-19",
@@ -570,11 +570,11 @@
       "kolo": null,
       "obwod": "377",
       "pewnosc": "wysoka",
-      "uwaga": "Ogłoszenie UMiG Cegłów z 02-01-2025; polowanie zbiorowe."
+      "uwaga": null
      }
     ]
    },
-   "checked": "2026-12-27"
+   "checked": "2026-12-29"
   }
  },
  "minsk-mazowiecki": {
@@ -4999,6 +4999,162 @@
     "polowania": []
    },
    "checked": "2026-12-28"
+  },
+  "https://www.minskmazowiecki.pl/plik,21247,obwieszczenie-starosty-minskiego-z-dnia-14-grudnia-2o26-r-w-sprawie-budowy-drogi-gminnej-ul-slonecznej-w-obrebie-ew-kolonia-janow-w-jednostce-ew-minsk-mazowiecki.pdf": {
+   "sha": "0500eb6d525b124c1d3e0ae0ceb3d329c27d8323b699618898c1896720a55133",
+   "title": "OBWIESZCZENIE STAROSTY MIŃSKIEGO z dnia 14 grudnia 2O26 r. w sprawie budowy drogi gminnej ul. Słonecznej w obrębie ew. Kolonia Janów w jednostce ew. Mińsk Mazowiecki (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16643,obwieszczenie-o-wydaniu-decyzji-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na-nieczystosci-ciekle-zbiornikami-nadziemnymi-lub-podziemnymi-na-gaz-na-terenie.pdf": {
+   "sha": "62c92ae871911f89001fd7a4140529e716e94b44b927c274f20200709d813045",
+   "title": "Obwieszczenie o wydaniu decyzji dla zadania pn. „Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe, zbiornikami nadziemnymi lub podziemnymi na gaz na terenie działek o nr 125/5, 125/6, 125/7, 125/8, 125/9, 127/2, 127/3, 127/4 i 127/5 usytuowanych we wsi Anielew, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16642,obwieszczenie-o-zgromadzeniu-materialu-dowodowego-w-postepowaniu-pn-zmiana-sposobu-uzytkowania-terenu-z-uwzglednieniem-wylesienia-oraz-podzialem-dzialki-nr-ew-142-obreb-0041-zakole-wiktorowo-gm-minsk-mazowiecki-jak-rowniez-budowa-dwoch.pdf": {
+   "sha": "09d9147ee640a681317ed81fed130a6cbcbf968b48b949ff463c76b3d74a7f5b",
+   "title": "Obwieszczenie o zgromadzeniu materiału dowodowego w postepowaniu pn.,,Zmiana sposobu użytkowania terenu z uwzględnieniem wylesienia oraz podziałem działki nr ew. 142 obręb 0041 Zakole Wiktorowo gm. Mińsk Mazowiecki jak również budowa dwóch domów jednorodzinnych wraz z infrastrukturą\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16551,obwieszczenie-starosty-minskiego-nr-ab-6740-15-224-2024.pdf": {
+   "sha": "b3e1b3664f88a6d37d4b940332d597632d27ba77d3c12298a6e1c24e361bf9ef",
+   "title": "Obwieszczenie Starosty Mińskiego Nr AB. 6740.15.224.2024 (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16532,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-na-realizacje-przedsiewziecia-polegajacego-na-przebudowie-nadbudowie-oraz-zmianie-sposobu-uzytkowania-zespolu-budynkow-produkcyjno-magazynowych-z-czescia-biurowo-socjalna-wraz.pdf": {
+   "sha": "a908dec91cebe929afe1b3bf12ad2715f7a79f97463dae2a2809ddc78fb2527a",
+   "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach na realizację przedsięwzięcia polegającego na przebudowie, nadbudowie oraz zmianie sposobu użytkowania zespołu budynków produkcyjno-magazynowych z częścią biurowo-socjalną wraz z rozbudową o budynek produkcyjno magazynowy z częścią biurowo-socjalną. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16527,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-na-realizacje-przedsiewziecia-pn-punkt-zbierania-odpadow-metali-zelaznych-i-niezelaznych-na-wydzielonej-czesci-dzialki-ewidencyjnej-numer-656-51-obreb-stojadla.pdf": {
+   "sha": "df37b27a3238ff0ca8644ca10ba223f227e4b323a242dbbba3269c55e36cf0d0",
+   "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach na realizację przedsięwzięcia pn. „Punkt zbierania odpadów metali żelaznych i nieżelaznych na wydzielonej części działki ewidencyjnej numer 656/51 obręb Stojadła\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16504,obwieszczenie-wojewody-mazowieckiego-z-dnia-23-grudnia-2024-r-o-przeprowadzeniu-kwalifikacji-wojskowej-w-2025-r.pdf": {
+   "sha": "1e061981ade62b1fa5983b1939d0ae2ed35fc67e9e8cff0b5a92195b8e0b8a0f",
+   "title": "OBWIESZCZENIE WOJEWODY MAZOWIECKIEGO z dnia 23 grudnia 2024 r. o przeprowadzeniu kwalifikacji wojskowej w 2025 r. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16485,obwieszczenie-wojewody-mazowieckiego-z-dnia-28-grudnia-2023-r-o-przeprowadzeniu-kwalifikacji-wojskowej-w-2024-r.pdf": {
+   "sha": "c5af1f7eb2812260ce0423e86f08b14eecd39f566e8aa81ae9c555bd7ff250d4",
+   "title": "OBWIESZCZENIE WOJEWODY MAZOWIECKIEGO z dnia 28 grudnia 2023 r. o przeprowadzeniu kwalifikacji wojskowej w 2024 r. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16468,obwieszczenie-o-zebraniu-materialu-dowodowego-w-sprawie-wydania-decyzji-dla-inwestycji-polegajacej-na-przebudowie-nadbudowie-oraz-zmianie-sposobu-uzytkowania-zespolu-budynkow-produkcyjno-magazynowych-z-czescia-biurowo-socjalna-wraz-z.pdf": {
+   "sha": "884337fb55622399f137d605c6b8302a526877e962878306df4e2e9a9ab7eb23",
+   "title": "Obwieszczenie o zebraniu materiału dowodowego w sprawie wydania decyzji dla inwestycji polegającej na przebudowie, nadbudowie oraz zmianie sposobu użytkowania zespołu budynków produkcyjno-magazynowych z częścią biurowo-socjalną wraz z rozbudową o budynek produkcyjno magazynowy z częścią biurowo-socjalną (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16433,obwieszczenie-o-przesunieciu-zalatwienia-sprawy-dot-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-budowie-obiektu-produkcyjno-magazynowego-z-czescia-biurowo-socjalna-na-dzialce-o-numerze-ewidencyjnym-nr-736-2.pdf": {
+   "sha": "2e6c830cdfe891b70596f0bc5a29f4795624420512f076a2a9277325d2ecff40",
+   "title": "Obwieszczenie o przesunięciu załatwienia sprawy dot. wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na budowie obiektu produkcyjno - magazynowego z częścią biurowo - socjalną na działce o numerze ewidencyjnym nr 736/2 w miejscowości Brzóze (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16432,obwieszczenie-o-przesunieciu-zalatwienia-sprawy-dot-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-budowie-na-produkcji-wyrobow-do-systemow-ocieplen-budynkow-na-dzialkach-o-nr-ewid-7-11-7-14-8-4-obreb.pdf": {
+   "sha": "18d51c5654731a1ee2599187d71fde46f6d298e65c93d5843419590ae79e83d4",
+   "title": "Obwieszczenie o przesunięciu załatwienia sprawy dot. wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na budowie na produkcji wyrobów do systemów ociepleń budynków, na działkach o nr ewid. 7/11, 7/14, 8/4 obręb Dziękowizna przy ul. Warszawskiej 14 w Dziękowiźnie (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.minskmazowiecki.pl/plik,16431,obwieszczenie-o-przesunieciu-zalatwienia-sprawy-dot-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-przebudowie-nadbudowie-oraz-zmianie-sposobu-uzytkowania-zespolu-budynkow-produkcyjno-magazynowych-z-czescia.pdf": {
+   "sha": "9c497645b1afc965519038341a5aa3402981e79f92ed8d076ee150be46405286",
+   "title": "Obwieszczenie o przesunięciu załatwienia sprawy dot. wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego przebudowie, nadbudowie oraz zmianie sposobu użytkowania zespołu budynków produkcyjno-magazynowych z częścią biurowo-socjalną wraz z rozbudową o budynek produkcyjno magazynowy z częścią biurowo-socjalną (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
   }
  },
  "bachus": {
@@ -9432,7 +9588,7 @@
    "checked": "2026-12-20"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf": {
-   "sha": "8915991c59772b81f00f8908e508060a6c6bfb390df441af8b7d73af577bd334",
+   "sha": "fb5fa41491d33ea8e665bb21668403bfedaef46ca4c9becdbffa091f81eb1711",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9441,63 +9597,61 @@
     "obwod": null,
     "sezon": "2026-2027",
     "polowania": [],
-    "uwaga": "Dokument to tylko strona BIP z informacją o publikacji planu polowań zbiorowych. Właściwy plan znajduje się w załączniku PDF (Plan polowań zbiorowych KŁ im. J. Ejsmonda_2026, 334.2 KB), którego treści nie podano. Nie ma w nim terminów, godzin ani miejsc polowań, więc lista polowań jest pusta."
+    "uwaga": "Dokument to tylko strona BIP z informacją o opublikowaniu pliku PDF (Plan polowań zbiorowych KŁ im. J. Ejsmonda_2026, 334.2 KB, data publikacji 10.08.2026). Treść samego planu (terminy, godziny, miejsca polowań) nie jest w dokumencie podana, więc nie wyciągnięto żadnych terminów polowań."
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf": {
-   "sha": "b80fd15584c2c405f3abb731bd81ee45e652f920ec93eb52e80d89b0b25e2e75",
-   "title": "Generuj PDF z tej stronie",
-   "mode": "tekst",
-   "result": {
-    "typ_dokumentu": "plan polowan",
-    "kolo": "Koło Łowieckie BÓR w Wipsowie",
-    "obwod": "175",
-    "sezon": "2026-2027",
-    "polowania": [],
-    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Bór (obwód 175)”). Treść tego pliku nie została podana, więc nie ma w niej żadnych terminów polowań, a lista „polowania” jest pusta. Data 28.12.2026 to data wydruku strony. Data 18.08.2026 to data publikacji, a nie termin polowania."
-   },
-   "checked": "2026-12-28"
-  },
-  "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21996,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf": {
-   "sha": "5a302a7e9f84d94451b45585a87508f1874efb5832f1a323e440965872742d96",
-   "title": "Generuj PDF z tej stronie",
-   "mode": "tekst",
-   "result": {
-    "typ_dokumentu": "plan polowan",
-    "kolo": "Koło Łowieckie BÓR w Wipsowie",
-    "obwod": "107",
-    "sezon": "2026-2027",
-    "polowania": [],
-    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Bór (obwód 107)”). Treść planu, czyli konkretne terminy, godziny i miejsca polowań, nie została w nim podana, więc lista polowań jest pusta."
-   },
-   "checked": "2026-12-28"
-  },
-  "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.pdf": {
-   "sha": "01fb2c8cd48d6438403b2e355ea1be27f22a5c13a814e22a76df53ef6b2a7457",
+   "sha": "1eb018f419493f9cbb8d0a5dd65790ad6d6ce81b760226362df594e340573f7a",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
     "typ_dokumentu": "inne",
+    "kolo": "Koło Łowieckie BÓR w Wipsowie",
+    "obwod": "175",
+    "sezon": "2026-2027",
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21996,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf": {
+   "sha": "3a96e8b3cee95a3cf34e9067d8c816a48ed425fa7a8f52ddf7c1aa44e5e8defd",
+   "title": "Generuj PDF z tej stronie",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": "Koło Łowieckie BÓR w Wipsowie",
+    "obwod": "107",
+    "sezon": "2026-2027",
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.pdf": {
+   "sha": "95e668991076a993aa28780d9ee1474ff6c5e52e5f29f1c98b87897dee96c23e",
+   "title": "Generuj PDF z tej stronie",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
     "kolo": "Koło Łowieckie Wrzos Lidzbark Warmiński",
     "obwod": null,
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/22966,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-quotWrzosquot-Olsztyn.pdf": {
-   "sha": "de8ad10cf7d1b989f394b3928b01a7a4e78edf10ebc3020b890659f984f9d873",
+   "sha": "c4b134fb5a4f8ba4620998fbc30c92645cf345ad3da01f6bdc4c34a2ef07ed18",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
-    "typ_dokumentu": "plan polowan",
-    "kolo": "Koło Łowieckie \"Wrzos\" Olsztyn",
+    "typ_dokumentu": "plan polowań",
+    "kolo": "Koło Łowieckie „Wrzos” Olsztyn",
     "obwod": "139",
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.html": {
    "sha": "9b47798bae210c24400ff4ddaa145a892d38365a856a3329695b3768f84bfc7c",
@@ -9539,7 +9693,7 @@
    "checked": "2026-12-22"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print": {
-   "sha": "cffa8cbe7adaecca4b152f5f4d82691a56870923aafb53a9b38f81ffdc736297",
+   "sha": "47ed9bb3fdf42aa73f02fe5b58af46a8e2e2eb13c6f61b183ade968c21147ec4",
    "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
    "mode": "tekst",
    "result": {
@@ -9547,10 +9701,9 @@
     "kolo": "Koło Łowieckie BÓR w Wipsowie",
     "obwod": "175",
     "sezon": "2026-2027",
-    "polowania": [],
-    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do załącznika (pdf „Plan polowań zbiorowych KŁ Bór (obwód 175)”, 27,24 KB). Treść planu, czyli daty, godziny i miejsca polowań, nie jest w nim zawarta. Z tego powodu lista polowań jest pusta."
+    "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.html": {
    "sha": "2563a0a8e3495339425f40f3123fd5dfb18f343ec9f688e637e61641d23ba5eb",
@@ -9580,7 +9733,7 @@
    "checked": "2026-12-22"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print": {
-   "sha": "8a99ed21739ca64a37485e611d19d745a4022d3a53bf98b0c31ee1b64290640e",
+   "sha": "4275cf353b8cb1e1ebb2608545cc801a49ea22c295fc4ddd13f685a2e7aaf279",
    "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
    "mode": "tekst",
    "result": {
@@ -9588,10 +9741,9 @@
     "kolo": "Koło Łowieckie Wrzos Lidzbark Warmiński",
     "obwod": null,
     "sezon": "2026-2027",
-    "polowania": [],
-    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Wrzos Lidzbark Warmiński”, 53.57 KB). Nie zawiera treści planu, więc nie ma w nim żadnych terminów, godzin ani miejsc polowań. Lista polowań jest pusta. Typ dokumentu ustawiłem na „inne”, bo właściwego planu nie ma w przekazanym tekście, tylko jego zapowiedź."
+    "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "https://bip.jeziorany.com.pl/download/388/47800/Planpolowan.pdf": {
    "sha": "7fcf9502258a257eae56cb482bd40bb4b32f185469da62bf9528d4bb1958a4e8",
@@ -9734,7 +9886,7 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17437,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowiecki-nr-54-Knieja-Olsztyn.pdf": {
-   "sha": "f318dece7d62cfdc3e935eddf4f8027fbd0f721ec4c7c76bef9e4f150e31241e",
+   "sha": "410bab95e09c663ae687dd410b0089694feea9417c495b9e8fb871904cb558bf",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9744,7 +9896,7 @@
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "https://bip.jeziorany.com.pl/download/388/48200/SKMC364e25081413460.pdf": {
    "sha": "cd4c61a5db047adcee4a41988e6502775d803350e3d4bb96dab89bf5075f8a61",
@@ -9851,17 +10003,17 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17633,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-quotWrzosquot-Lidzbar.pdf": {
-   "sha": "ac48e7ceb751bb8839428db01894c6bc5138f491a326b327becaefd5dac6536b",
+   "sha": "943602e066e253618c28ed0284f867ad50ba3e22f5a65d3b0273a2a0b767775c",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
-    "typ_dokumentu": "inne",
+    "typ_dokumentu": "plan polowan",
     "kolo": "Koło Łowieckie „Wrzos” Lidzbark Warmiński",
     "obwod": null,
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "https://bip.jeziorany.com.pl/download/388/48377/Kololowieckienr59.pdf": {
    "sha": "e2f7c3dd317c23de717e41af28bb70817eb009912d8c70fe415d30b979054066",
@@ -9973,7 +10125,7 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17695,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-lowieckie-nr-59-w-Olsztynie-im-.pdf": {
-   "sha": "d26a6e38ab46ac3c5519d9fb4d11752a7ca483e6d8f9c979c407ee1923317904",
+   "sha": "8769102889145250bc5acdf59eb5feb21e6295831ef03c5825bdae38a4cc57a6",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9981,10 +10133,9 @@
     "kolo": "Koło łowieckie nr 59 w Olsztynie im. J. Ejsmonda",
     "obwod": null,
     "sezon": "2025-2026",
-    "polowania": [],
-    "uwagi": "Dokument to tylko strona BIP z odnośnikami do dwóch załączników PDF: „Koło lowieckie nr 59” i „Przeszukiwanie obwodów Łowieckich”. Treść tych plików nie jest w nim zawarta, więc nie ma w nim żadnych terminów, godzin ani miejsc polowań. Dlatego lista polowań jest pusta. Daty widoczne na stronie to tylko daty publikacji (26.08.2025) i wydruku (28.12.2026), a nie terminy polowań."
+    "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf": {
    "sha": "bbf0b487ca988a0c803c33a59b75b3661aae7952abde3e8d71563ec310d6d42c",
@@ -10046,7 +10197,7 @@
    "checked": "2026-12-25"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/18492,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-Wrzos-w-Olsztynie-obw.pdf": {
-   "sha": "445675885893daadae1cbdb5a9d63bf7e26e9694c83366bee4af80d851151fb2",
+   "sha": "6a97d95b75fed4388b3114b16fcd697a93a0f593db38106623cc7a889d68babd",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10056,7 +10207,7 @@
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf": {
    "sha": "aa28042ee62b4b8b95eab36a8496719c027d4b89e090f36a02eb4aa4af061636",
@@ -10181,7 +10332,7 @@
    "checked": "2026-12-26"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21837,Plan-polowan-zbiorowych-KOLA-LOWIECKIEGO-KNIEJA-OLSZTYN-w-sezonie-lowieckim-2026.pdf": {
-   "sha": "be1d72cadd75f30ec037966fff7d429fec653bc99062dd023106f87fd4c22c8e",
+   "sha": "0b83bd12e0c0caf3ef16c86aceda9a2417fcd7158481b4226f3a63dc4a23600c",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10189,10 +10340,9 @@
     "kolo": "Koło Łowieckie Knieja Olsztyn",
     "obwod": null,
     "sezon": "2026-2027",
-    "polowania": [],
-    "uwagi": "Strona BIP zawiera tylko tytuł ogłoszenia, informację o załączniku PDF („Plan polowań zbiorowych KŁ Knieja 2026”) i metadane. Treść samego planu, czyli daty, godziny i miejsca polowań, nie jest w niej podana, więc lista polowań jest pusta. Numer obwodu łowieckiego też nie występuje w tekście."
+    "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   }
  },
  "halinow": {
@@ -11527,6 +11677,32 @@
     "polowania": []
    },
    "checked": "2026-12-26"
+  },
+  "https://bip.barczewo.pl/download/attachment/7212/obwieszczenie-z-dnia-28122026-r-znak-gktos6220112026-informujace-o-wszczeciu-postepowaniapdf.pdf?v=1798454845": {
+   "sha": "7013135518d661e663695b4485b22166da44edaeeea407ceb47ca61d87d47379",
+   "title": "Obwieszczenie z dnia  28.12.2026 r. znak GKTOŚ.6220.11.2026 informujące o wszczęciu postępowania.pdf (PDF | 262,33KB)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://bip.barczewo.pl/download/attachment/7211/obwieszczenie-z-dnia-28122026-r-znak-gktos622092026-informujace-o-wyznaczeniu-przez-rdos-w-olsztynie-nowego-terminu-rozpatrzenia-sprawypdf.pdf?v=1798452438": {
+   "sha": "c74e0d4ae76951b02faef4a974a36cc924a5d5a21b7df489145e310e96c018c7",
+   "title": "Obwieszczenie z dnia  28.12.2026 r. znak: GKTOŚ.6220.9.2026 informujące o wyznaczeniu przez RDOŚ w Olsztynie nowego terminu rozpatrzenia sprawy (PDF | 243,62KB)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
   }
  },
  "biskupiec": {},
@@ -13586,6 +13762,32 @@
     "polowania": []
    },
    "checked": "2026-12-28"
+  },
+  "https://samorzad.gov.pl/attachment/d0f9c763-f53b-4aac-86e8-49df62895f21": {
+   "sha": "842dc74955848775ceb5da5a39207279a21a64240b3c3b44cd779568f9cc9180",
+   "title": "Obwieszczenie Państwowego Gospodarstwa Wodnego Wody Polskie z dnia 17 grudnia 2026r o wydaniu postanowienia\n5182026​_OBWIESZCZENIE​_Postanowienia.pdf\n0.06MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://samorzad.gov.pl/attachment/65a9dafb-a355-4bed-9402-3d2a87604199": {
+   "sha": "8821116c2e8a07ebfe7ea5e45ef5f24c5205d344ba50b6e95a391454f75bfd82",
+   "title": "Obwieszczenie Dyrektora Zarządu Zlewni w Zamościu PGW Wody Polskie\nobwieszczenie​_o​_wszczęciu​_postępowania​_-wody​_polskie.pdf\n0.91MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
   }
  },
  "ruda-huta": {
@@ -13990,7 +14192,626 @@
    "checked": "2026-12-26"
   }
  },
- "wierzbica": {},
+ "wierzbica": {
+  "https://samorzad.gov.pl/attachment/475ec75d-7678-4f2e-bfa0-4260767eb27c": {
+   "sha": "87b42b9ce75d722afc31b05c752b948c11b82256e97e94a78768aaad0df84794",
+   "title": "Plan polowań zbiorowych w sezonie 2025/2026 dla koła Przepiórka w Cycowie ZO Lublin\nplan-polowan-zbiorowych-przepiorka-25-26.pdf\n0.64MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+    "obwod": "124, 136",
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-08",
+      "godziny": "08:00-15:00",
+      "miejsce": "u kol. Jerzego Wójcika (Zosin)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": "136",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie Hubertowskie. Organizator: Derecki Czesław."
+     },
+     {
+      "data": null,
+      "godziny": null,
+      "miejsce": "u kol. Tomasza Nowaczka (Bekiesza)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": "124",
+      "pewnosc": "niska",
+      "uwaga": "Data nieczytelna w skanie (widoczny tylko fragment „2025 -11”). Godziny też nieczytelne (widoczne tylko „g. 08:”). Polowanie zbiorowe. Organizator: Nowaczek Tomasz."
+     },
+     {
+      "data": "2025-11-23",
+      "godziny": "08:00-15:00",
+      "miejsce": "u kol. Radosława Pazia (Nowy Stręczyn)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": "136",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Organizator: Paź Radosław."
+     },
+     {
+      "data": "2025-11-30",
+      "godziny": "08:00-15:00",
+      "miejsce": "Stanca (Las Świerszczów)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Polowanie zbiorowe typu szwedzkiego. Numer obwodu nieczytelny. Organizator: Socha Robert."
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "08:00-15:00",
+      "miejsce": "Syczyn (gajówka)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Polowanie zbiorowe typu szwedzkiego. Numer obwodu nieczytelny. Organizator: Kolano Tadeusz."
+     },
+     {
+      "data": "2025-12-14",
+      "godziny": "08:00-15:00",
+      "miejsce": "Las Kulik (od strony Zalewu)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": "136",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Organizator: Niewiadomski Damian."
+     },
+     {
+      "data": "2025-12-20",
+      "godziny": "08:00-15:00",
+      "miejsce": "Świerszczów (zakręt koło Drelicha)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": "124",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe. Organizator: Doszko Marcin."
+     },
+     {
+      "data": "2025-12-21",
+      "godziny": "08:00-15:00",
+      "miejsce": "u kol. Waldemara Niewiadomskiego (Cyców)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Polowanie Wigilijne. Numer obwodu nieczytelny."
+     },
+     {
+      "data": "2026-01-04",
+      "godziny": "08:00-15:00",
+      "miejsce": "Stanca (Las Świerszczów)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": "124",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe typu szwedzkiego. Organizator: Paź Radosław."
+     },
+     {
+      "data": "2026-01-31",
+      "godziny": "08:00-15:00",
+      "miejsce": "u kol. Jerzego Wójcika (Zosin)",
+      "kolo": "Koło Łowieckie Nr 36 „Przepiórka” w Cycowie",
+      "obwod": "136",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe kończące sezon. Organizator: Derecki Czesław."
+     }
+    ]
+   },
+   "checked": "2026-12-29"
+  },
+  "https://samorzad.gov.pl/attachment/93e605fc-45c9-469e-bf84-f4558455b591": {
+   "sha": "b19ac526508290c32a105c292922141febbb04b1457a430af93978c2318e3aea",
+   "title": "Plan polowań zbiorowych Koło Łowieckie Nr 85 Sokół\nScan2024-10-03​_214726​_85​_Sokół.pdf\n0.90MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+    "obwod": "134",
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-10-26",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Sobota. Teren obwodu 134. Zwierzyna: gruba, drobna, drapieżniki, IGO. Uwagi: poszukiwanie padłych dzików. Pismo przewodnie podaje sezon 2023/2024, ale tabela planu podaje 2024/2025 i daty z tego sezonu."
+     },
+     {
+      "data": "2024-10-27",
+      "godziny": "07:30-15:30",
+      "miejsce": "przy strzelnicy sportowej",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Niedziela. Teren obwodu 134. Zwierzyna: gruba, drobna, drapieżniki, IGO. Uwagi: poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-11-30",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Sobota. Teren obwodu 134. Zwierzyna: gruba, drobna, drapieżniki, IGO. Uwagi: poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-01-11",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Sobota. Teren obwodu 134. Zwierzyna: gruba, drobna, drapieżniki, IGO. Uwagi: poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-01-12",
+      "godziny": "7:30-15:30",
+      "miejsce": "przy strzelnicy sportowej",
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Niedziela. Teren obwodu 134. Zwierzyna: gruba, drobna, drapieżniki, IGO. Uwagi: poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-02-15",
+      "godziny": "7:30-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Sobota. Miejsca zbiórki nie podano, jest tylko teren polowania: cały obwód. Zwierzyna: drapieżniki, IGO. Uwagi: poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-02-16",
+      "godziny": "7:30-15:30",
+      "miejsce": null,
+      "kolo": "Koło Łowieckie Nr 85 „Sokół” w Chełmie",
+      "obwod": "134",
+      "pewnosc": "wysoka",
+      "uwaga": "Niedziela. Miejsca zbiórki nie podano, jest tylko teren polowania: cały obwód. Zwierzyna: drapieżniki, IGO. Uwagi: poszukiwanie padłych dzików."
+     }
+    ]
+   },
+   "checked": "2026-12-29"
+  },
+  "https://samorzad.gov.pl/attachment/e0b66012-cf2d-4269-bf48-7606bedf54c8": {
+   "sha": "b75ef3be5a531f848b95893fe30b389d8d0e91dd43d5becd952d0b19a234ce4b",
+   "title": "Plan polowań zbiorowych Koło Łowieckie Nr 12 Szóstak\nPlan​_polowań​_obw​_​_135​_​_2024​_2025r-KŁ12Szóstak.pdf\n0.46MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": null,
+    "obwod": "135",
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-11-17",
+      "godziny": "7:30-15.00",
+      "miejsce": "U Bieńka",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Bezek, Kamionka. Gatunki: dzik, koza, koźlę, lis, kuna, jenot, bażant. Prowadzący: Bieniek Marian. Gospodarz: Drzazga Michał. Miejsce podane jako miejsce zbiórki."
+     },
+     {
+      "data": "2024-11-24",
+      "godziny": "7:30-15.00",
+      "miejsce": "Dobromyśl koło krzyża",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Janowica, Dobromyśl. Gatunki: dzik, koza, koźlę, lis, kuna, bażant. Prowadzący: Nowiński Piotr. Gospodarz: Grabowski Marcin. Miejsce podane jako miejsce zbiórki."
+     },
+     {
+      "data": "2024-12-01",
+      "godziny": "7:30-15.00",
+      "miejsce": "Olchowiec OSP",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Terenin, Olchowiec, Busówno. Gatunki: dzik, koza, koźlę, lis, kuna, bażant. Prowadzący: Szacoń Feliks. Gospodarz: Spadło Kacper. Miejsce podane jako miejsce zbiórki. Dodatkowa adnotacja: poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2024-12-08",
+      "godziny": "7:30-15.00",
+      "miejsce": "Dobromyśl przy krzyżu",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Janowica, Dobromyśl, Kulik. Gatunki: dzik, koza, koźlę, lis, kuna, bażant. Prowadzący: Krysa Waldemar. Gospodarz: Krysa Michał. Miejsce podane jako miejsce zbiórki."
+     },
+     {
+      "data": "2024-12-22",
+      "godziny": "7:30-15.00",
+      "miejsce": "Jumby",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Pniówno, Święcica, Wierzbica. Gatunki: dzik, koza, koźlę, lis, kuna, bażant. Prowadzący: Grabowski Marcin. Gospodarz: Artur Bieniek. Miejsce podane jako miejsce zbiórki."
+     },
+     {
+      "data": "2025-01-05",
+      "godziny": "7:30-15.00",
+      "miejsce": "U Bieńka",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska zapisane w dokumencie jako: Kamionka, Bezek Dębiński, Bezek (układ tekstu niejednoznaczny). Gatunki: dzik, koza, koźlę, lis, kuna, bażant. Prowadzący: Bieniek Marian. Gospodarz: Drzazga Michał. Miejsce podane jako miejsce zbiórki. Dodatkowa adnotacja: poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-01-19",
+      "godziny": "7:30-15.00",
+      "miejsce": "Dobromyśl koło krzyża",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Janowica, Dobromyśl, Zabitek. Gatunki: dzik, lis, koza, koźle, kuna, bażant. Prowadzący: Nowiński Piotr. Gospodarz: Nowiński Paweł. Miejsce podane jako miejsce zbiórki."
+     },
+     {
+      "data": "2025-01-26",
+      "godziny": "7:30-15.00",
+      "miejsce": "Koło dębu",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Kulik, Ludwinów, Buza. Gatunki: dzik, lis, kuna, bażant. Prowadzący: Piech Bogdan. Gospodarz: Spadło Kacper. Miejsce podane jako miejsce zbiórki."
+     },
+     {
+      "data": "2025-02-02",
+      "godziny": "7:30-15.00",
+      "miejsce": "Jumby",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Pniówno, Święcica, Wierzbica. Gatunki: dzik, lis, kuna, bażant. Prowadzący: Drzazga Michał. Gospodarz: Bartłomiej Drzazga. Miejsce podane jako miejsce zbiórki."
+     },
+     {
+      "data": "2025-02-09",
+      "godziny": "7:30-15.00",
+      "miejsce": "Jumby",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Pniówno, Święcica, Wierzbica. Gatunki: lis, kuna, bażant. Prowadzący: Artur Bieniek. Gospodarz: B. Drzazga. Miejsce podane jako miejsce zbiórki. Dodatkowa adnotacja: poszukiwanie padłych dzików."
+     },
+     {
+      "data": "2025-02-16",
+      "godziny": "7:30-15.00",
+      "miejsce": "Jumby",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Olchowiec, Terenin, Święcica, Pniówno. Gatunki: lis, kuna, bażant. Prowadzący: Szacoń Feliks. Gospodarz: Spadło Kacper. Miejsce podane jako miejsce zbiórki."
+     },
+     {
+      "data": "2025-02-23",
+      "godziny": "7:30-15.00",
+      "miejsce": "Koło Adacha",
+      "kolo": null,
+      "obwod": "135",
+      "pewnosc": "wysoka",
+      "uwaga": "Łowiska: Mogielnica, Brzeziny, Janowica, Bezek. Gatunki: lis, kuna, bażant. Prowadzący: Nowiński Piotr. Gospodarz: Dziedzicki Jeremiusz. Miejsce podane jako miejsce zbiórki."
+     }
+    ]
+   },
+   "checked": "2026-12-29"
+  },
+  "https://samorzad.gov.pl/attachment/9b615663-c7dd-487e-a377-20f5214191fe": {
+   "sha": "7e69530695fd9547a0196df332c09e04d8b703af5c78e2161f4e2edb45b22911",
+   "title": "Plan polowań zbiorowych Koło Łowieckie Nr 4 Sokół\nPlan​_polowań​_2024​_-25​_KŁ4Sokół.pdf\n0.50MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowań",
+    "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+    "obwod": null,
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-08-31",
+      "godziny": null,
+      "miejsce": "Zbiórka: Rybie siedlisko; miejsce polowania: Rybie stawy",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "164",
+      "pewnosc": "wysoka",
+      "uwaga": "Otwarcie sezonu, szkolenie. Zwierzyna: kaczka, grzywacz. Prowadzący: Rafał Różycki. Gospodarz: Arkadiusz Sroczyński."
+     },
+     {
+      "data": "2024-10-20",
+      "godziny": null,
+      "miejsce": "Zbiórka: przy leśniczówce; miejsce polowania: Las Żulin",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "164",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: dzik, lis, bażant, kaczka, sarna, jeleń. Prowadzący: Bronisław Falenta. Gospodarz: Paweł Falenta."
+     },
+     {
+      "data": "2024-10-26",
+      "godziny": null,
+      "miejsce": "Zbiórka: Kadzin las; miejsce polowania: Kadzin",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "151",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: dzik, lis, bażant, kaczka, sarna, jeleń. Prowadzący: Mirosław Jaruga. Gospodarz: Krzysztof Pukas."
+     },
+     {
+      "data": "2024-11-09",
+      "godziny": null,
+      "miejsce": "Zbiórka: Rybie przy domku; miejsce polowania: Rybie, Bańkowszczyzna, śmietnik",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "164",
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie hubertowskie. Zwierzyna: dzik, lis, bażant, kaczka, sarna, jeleń, zając. Prowadzący: Zbigniew Maciejewski. Gospodarz: Tomasz Kość."
+     },
+     {
+      "data": "2024-11-24",
+      "godziny": null,
+      "miejsce": "Zbiórka: przy szkole w Bezku; miejsce polowania: obwód 151",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "151",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: dzik, lis, bażant, kaczka, sarna, jeleń, zając. Prowadzący: Mirosław Kość. Gospodarz: Artur Wawryszczuk."
+     },
+     {
+      "data": "2024-12-07",
+      "godziny": null,
+      "miejsce": "Zbiórka: przy szlabanie; miejsce polowania: Żulin",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "164",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: dzik, lis, bażant, kaczka, sarna, zając, jeleń. Prowadzący: Piotr Sidor. Gospodarz: Tadeusz Dobosz."
+     },
+     {
+      "data": "2024-12-08",
+      "godziny": null,
+      "miejsce": "Zbiórka: Tomaszowice; miejsce polowania: Tomaszowice, Motycz",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "171",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: dzik, lis, bażant, kaczka, sarna, zając. Prowadzący: Kacper Różycki. Gospodarz: Andrzej Grochowski."
+     },
+     {
+      "data": "2023-12-21",
+      "godziny": null,
+      "miejsce": "Zbiórka: szlaban Kadzin; miejsce polowania: Kadzin, Zabawka, Wereszcze",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "151",
+      "pewnosc": "niska",
+      "uwaga": "Polowanie wigilijne. W dokumencie data brzmi 21.12.2023, co nie pasuje do sezonu 2024/2025 (możliwa literówka). Podano datę zgodnie z dokumentem, bez poprawiania. Zwierzyna: dzik, lis, bażant, kaczka, sarna, zając, jeleń. Prowadzący: Arkadiusz Sroczyński. Gospodarz: Konrad Piróg."
+     },
+     {
+      "data": "2024-12-29",
+      "godziny": null,
+      "miejsce": "Zbiórka: Tomaszowice; miejsce polowania: Tomaszowice, Motycz",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "171",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: dzik, lis, bażant, kaczka, sarna, zając. Prowadzący: Andrzej Grochowski. Gospodarz: Piotr Rejmak."
+     },
+     {
+      "data": "2025-01-11",
+      "godziny": null,
+      "miejsce": "Zbiórka: szkoła Bezek; miejsce polowania: Las Bezek, Las Nowosiółki, Bagno",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "151",
+      "pewnosc": "wysoka",
+      "uwaga": "Zwierzyna: dzik, lis, bażant, kaczka, sarna, jeleń. Prowadzący: Zbigniew Maciejewski. Gospodarz: Zenon Krzysiak."
+     },
+     {
+      "data": "2025-01-26",
+      "godziny": null,
+      "miejsce": "Zbiórka: przy domku; miejsce polowania: Stawy, Bańkowszczyzna, Osowica",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "164",
+      "pewnosc": "wysoka",
+      "uwaga": "Zakończenie sezonu polowań. Zwierzyna: dzik, lis, bażant, kaczka, sarna, jeleń. Prowadzący: Bronisław Falenta. Gospodarz: Paweł Falenta."
+     },
+     {
+      "data": null,
+      "godziny": null,
+      "miejsce": "Zbiórka: przy domku",
+      "kolo": "Koło Łowieckie Nr 4 „Sokół” w Rejowcu",
+      "obwod": "151/164",
+      "pewnosc": "niska",
+      "uwaga": "Okręgowe łowy na drapieżniki. W dokumencie nie podano daty. Prowadzący i gospodarz: zarząd."
+     }
+    ]
+   },
+   "checked": "2026-12-29"
+  },
+  "https://samorzad.gov.pl/attachment/2c836939-b074-43f1-9bfb-c5532a743b20": {
+   "sha": "ca9f1e63242351c80b90077aaddce5e2b3201e11fee83328d8d784cb485451e5",
+   "title": "Plan polowań zbiorowych Koło Łowieckie Nr 80 Budowlani\nlista​_123​_24​_Budowlani80.pdf\n2.50KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+    "obwod": "123",
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-11-30",
+      "godziny": "07:30-15:00",
+      "miejsce": "wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "Nazwa obwodu nie jest podana w dokumencie, jest tylko numer 123."
+     },
+     {
+      "data": "2024-12-21",
+      "godziny": "07:30-15:00",
+      "miejsce": "wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "Nazwa obwodu nie jest podana w dokumencie, jest tylko numer 123."
+     },
+     {
+      "data": "2025-01-11",
+      "godziny": "07:30-15:00",
+      "miejsce": "wybrane oddziały lasu",
+      "kolo": "Koło Łowieckie Nr 80 \"Budowlani\" ZO Lublin",
+      "obwod": "123",
+      "pewnosc": "wysoka",
+      "uwaga": "Nazwa obwodu nie jest podana w dokumencie, jest tylko numer 123."
+     }
+    ]
+   },
+   "checked": "2026-12-29"
+  },
+  "https://samorzad.gov.pl/attachment/23a18aa5-41a1-4179-82ec-9cd03876ca93": {
+   "sha": "a655c66b4b3e5e6708e9d50c49aa4c6cf9988d1107f07e428a8df18ab6383db7",
+   "title": "Plan polowań zbiorowych Koło Łowieckie Nr 36 Przepiórka\n36-Przepiórka.pdf\n0.70MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „Przepiórka” w Cycowie (numer koła w skanie nieczytelny: „J6”)",
+    "obwod": null,
+    "sezon": "2024/2025",
+    "polowania": [
+     {
+      "data": "2024-11-03",
+      "godziny": "08:00-15:00",
+      "miejsce": "u kol. Waldemara Niewiadomskiego (odczyt niepewny; w tym wierszu są też nazwy: Wola, Tartak Borowo, Chojemiec)",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Polowanie hubertowskie. Zwierzyna: dzik, bażant, krzyżówka, lis (odczyt niepewny). Prowadzący: prawdopodobnie Derecki Czesław, Kewin Paź, Mateusz Lis. Skan jest zniekształcony."
+     },
+     {
+      "data": null,
+      "godziny": null,
+      "miejsce": "u kol. Radosława Paź (odczyt niepewny; w tym wierszu jest też Biestadk, Zosin)",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "niska",
+      "uwaga": "Data nieczytelna (fragment „202”). Polowanie zbiorowe. Zwierzyna: zając szarak, bażant, krzyżówka, dzik, lis. Prowadzący: Paź Radosław, Robert Koztak (odczyt niepewny)."
+     },
+     {
+      "data": "2024-12-01",
+      "godziny": "08:00-15:00",
+      "miejsce": "Las Kulik (od strony Majdanu)",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe typu szwedzkiego. Zwierzyna: jeleń, sarna, dzik. Prowadzący: prawdopodobnie Damian, Sebastian i Jakub Niewiadomscy oraz Waldemar i Józef Niewiadomscy, Tomasz Nowaczek, Paweł Leszczyński (odczyt niepewny)."
+     },
+     {
+      "data": "2024-12-08",
+      "godziny": "08:00-15:00",
+      "miejsce": "Las Syczyn; zbiórka: Syczyn gajówka (w wierszu także: Świerszczów, Zagórze, Przymiarki)",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe typu szwedzkiego. Prowadzący: Derecki Czesław, Paź Radosław."
+     },
+     {
+      "data": "2024-12-15",
+      "godziny": "08:00-15:00",
+      "miejsce": "Stanica Świerszczów",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe typu szwedzkiego. Prowadzący: Derecki Czesław, Niewiadomski Waldemar i Józef, Bartłomiej Szeliga, Robert Janowski (odczyt częściowo niepewny)."
+     },
+     {
+      "data": "2024-12-22",
+      "godziny": "08:00-15:00",
+      "miejsce": "zakręt koło Drelicha (odczyt niepewny)",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "niska",
+      "uwaga": "Polowanie wigilijne. Data zapisana jako „22.122024”, godziny zniekształcone („08-00-15.”). Skan jest nieczytelny."
+     },
+     {
+      "data": "2024-12-29",
+      "godziny": "08:00-15:00",
+      "miejsce": "u kol. Waldemara Niewiadomskiego",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Polowanie zbiorowe. Wiersz jest częściowo nieczytelny."
+     },
+     {
+      "data": "2025-01-05",
+      "godziny": null,
+      "miejsce": "u kol. Waldemara (nazwisko nieczytelne)",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Godzin w tym wierszu nie widać. Polowanie zbiorowe."
+     },
+     {
+      "data": "2025-01-12",
+      "godziny": null,
+      "miejsce": "u kol. Tomasza",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Godzin w tym wierszu nie widać. Nazwisko gospodarza nieczytelne."
+     },
+     {
+      "data": "2025-01-19",
+      "godziny": null,
+      "miejsce": "u kol. Radosława",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "srednia",
+      "uwaga": "Godzin w tym wierszu nie widać. Nazwisko gospodarza nieczytelne."
+     },
+     {
+      "data": "2025-01-26",
+      "godziny": "08:00-15:00",
+      "miejsce": "Stanica Świerszczów",
+      "kolo": "Przepiórka",
+      "obwod": null,
+      "pewnosc": "wysoka",
+      "uwaga": "Polowanie zbiorowe kończące sezon. Wcześniej, o 8:00 w stanicy, odbędzie się podsumowanie zawodów „lisiarzy” (zawody indywidualne 24 i 25.01.2025)."
+     }
+    ]
+   },
+   "checked": "2026-12-29"
+  },
+  "https://samorzad.gov.pl/attachment/475d263c-af16-49b4-9c2b-204259401879": {
+   "sha": "2fc4ee5446b5e989bed06e6cc6785be34d2beaf0f2c1050bd6e28557a848ff48",
+   "title": "Obwieszczenie Państwowego Gospodarstwa Wodnego Wody Polskie z dnia 7 grudnia 2026r o wydaniu decyzji\n518​_2026​_OBWIESZCZENIE​_Decyzji.pdf\n0.06MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://samorzad.gov.pl/attachment/d0f9c763-f53b-4aac-86e8-49df62895f21": {
+   "sha": "842dc74955848775ceb5da5a39207279a21a64240b3c3b44cd779568f9cc9180",
+   "title": "Obwieszczenie Państwowego Gospodarstwa Wodnego Wody Polskie z dnia 17 grudnia 2026r o wydaniu postanowienia\n5182026​_OBWIESZCZENIE​_Postanowienia.pdf\n0.06MB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  },
+  "https://samorzad.gov.pl/attachment/65a9dafb-a355-4bed-9402-3d2a87604199": {
+   "sha": "8821116c2e8a07ebfe7ea5e45ef5f24c5205d344ba50b6e95a391454f75bfd82",
+   "title": "Obwieszczenie Dyrektora Zarządu Zlewni w Zamościu PGW Wody Polskie\nobwieszczenie​_o​_wszczęciu​_postępowania​_-wody​_polskie.pdf\n0.91MB",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
+  }
+ },
  "otrebusy": {
   "https://brwinow.pl/files/193/PlikiPojedyncze/884/Plan-polowa-zbiorowych.pdf": {
    "sha": "42c66516cf034c712779fcc8a22747dbf4d779f6e171effb18e72d97420da389",
@@ -14058,6 +14879,99 @@
     "polowania": []
    },
    "checked": "2026-12-26"
+  }
+ },
+ "bircza": {},
+ "hajnowka": {
+  "https://gmina-hajnowka.pl/images/obrazy_na_2025/pazdziernik/planpolowan/Plan_polowan__zbiorowych_w_sezonie_lowieckim_2025-26v2.pdf": {
+   "sha": "2d7a6828ea7d41cf6181cf6af2e7e6900ddbda421f55ceb128b7af7cbc401f22",
+   "title": "Plan polowań zbiorowych Koła Łowieckie Żubr w Hajnówce w sezonie 2025-26 (pdf)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "plan polowan",
+    "kolo": "Koło Łowieckie „ŻUBR” w Hajnówce",
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": [
+     {
+      "data": "2025-11-02",
+      "godziny": "07:00-12:00",
+      "miejsce": "Parking urzędu miasta Hajnówka",
+      "kolo": "Koło Łowieckie „ŻUBR” w Hajnówce",
+      "obwod": "262, 261, 260",
+      "pewnosc": "wysoka",
+      "uwaga": "Niedziela. Polowanie Hubertowskie. Rejon: od m. Krzywa w kierunku m. Hajnówka, nieużytki i tereny leśne. Prowadzący: Kol. Anatol Kalinowski, Kol. Adam Kuś. Zwierzyna: J. byk, łania, sarna, sarniak, dzik, lis, jenot, kuna wg planu."
+     },
+     {
+      "data": "2025-11-16",
+      "godziny": "07:00-14:00",
+      "miejsce": "Parking urzędu miasta Hajnówka",
+      "kolo": "Koło Łowieckie „ŻUBR” w Hajnówce",
+      "obwod": "295",
+      "pewnosc": "wysoka",
+      "uwaga": "Niedziela. Cały obwód (tereny leśne i nieużytki). Prowadzący: Kol. Marek Martynowicz, Kol. Jerzy Sawczuk. Zwierzyna: J. byk, łania, sarna, sarniak, dzik, lis, jenot, kuna wg planu."
+     },
+     {
+      "data": "2025-12-07",
+      "godziny": "07:00-14:00",
+      "miejsce": "Parking urzędu miasta Hajnówka",
+      "kolo": "Koło Łowieckie „ŻUBR” w Hajnówce",
+      "obwod": "295",
+      "pewnosc": "wysoka",
+      "uwaga": "Niedziela. Cały obwód (tereny leśne i nieużytki). Prowadzący: Kol. Marek Martynowicz, Kol. Jan Bowtruczuk. Zwierzyna: J. byk, łania, sarna, sarniak, dzik, lis, jenot, kuna wg planu."
+     },
+     {
+      "data": "2025-12-21",
+      "godziny": "07:00-12:00",
+      "miejsce": "Parking urzędu miasta Hajnówka",
+      "kolo": "Koło Łowieckie „ŻUBR” w Hajnówce",
+      "obwod": "262, 261, 260",
+      "pewnosc": "wysoka",
+      "uwaga": "Niedziela. Polowanie Wigilijne. Rejon: od m. Krzywa w kierunku m. Hajnówka, tereny leśne i nieużytki. Prowadzący: Kol. Anatol Kalinowski, Kol. Adam Kus. Zwierzyna: J. byk, łania, sarna, sarniak, dzik, lis, jenot, kuna wg planu."
+     },
+     {
+      "data": "2026-01-04",
+      "godziny": "07:00-14:00",
+      "miejsce": "Parking urzędu miasta Hajnówka",
+      "kolo": "Koło Łowieckie „ŻUBR” w Hajnówce",
+      "obwod": "262, 261, 260",
+      "pewnosc": "wysoka",
+      "uwaga": "Niedziela. Rejon: od m. Krzywa w kierunku m. Hajnówka, tereny leśne i nieużytki. Prowadzący: Kol. Wojciech Hornostaj, Kol. Jerzy Sawczuk. Zwierzyna: J. byk, łania, sarna, sarniak, dzik, lis, jenot, kuna wg planu."
+     },
+     {
+      "data": "2026-01-18",
+      "godziny": "07:00-14:00",
+      "miejsce": "Parking urzędu miasta Hajnówka",
+      "kolo": "Koło Łowieckie „ŻUBR” w Hajnówce",
+      "obwod": "295",
+      "pewnosc": "wysoka",
+      "uwaga": "Niedziela. Cały obwód (tereny leśne i nieużytki). Prowadzący: Kol. Marek Martynowicz, Kol. Adam Panasiuk. Zwierzyna: J. byk, dzik, lis, jenot, kuna wg planu."
+     },
+     {
+      "data": "2026-01-31",
+      "godziny": "07:00-14:00",
+      "miejsce": "Parking urzędu miasta Hajnówka",
+      "kolo": "Koło Łowieckie „ŻUBR” w Hajnówce",
+      "obwod": "295",
+      "pewnosc": "wysoka",
+      "uwaga": "Sobota. Cały obwód (tereny leśne i nieużytki). Prowadzący: Kol. Marek Martynowicz, Kol. Mikołaj Zin. Zwierzyna: J. byk, dzik, lis, jenot, kuna wg planu."
+     }
+    ]
+   },
+   "checked": "2026-12-29"
+  },
+  "https://www.gmina-hajnowka.pl/images/obrazy_na_2026/czerwiec/obwieszczenie/3.3_obwieszczenie-z-dnia-09.06.2026r._o-zmianie-uchwaly-w-sprawie-sprzadzenia-planu-ogolnego-gminy.pdf": {
+   "sha": "43d80232e98ab4b94b7947bd4e277357f0012dee6e39c72e4a988a5b621e0179",
+   "title": "IP.6720.1.2024 OBWIESZCZENIE Wójta Gminy Hajnówka o zmianie uchwały w sprawie przystąpienia do sporządzenia Planu Ogólnego Gminy Hajnówka oraz o sposobie i miejscu składania wniosków do projektu planu ogólnego",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2026-12-29"
   }
  }
 }

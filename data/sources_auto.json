@@ -167,5 +167,60 @@
    "https://bip.brwinow.pl/m,3146,obwieszczenia.html?sort=13_&sort_dir=desc"
   ],
   "proby": 1
+ },
+ {
+  "id": "hajnowka",
+  "name": "Hajnówka",
+  "region": "",
+  "start": [
+   "https://www.gmina-hajnowka.pl/?id=96",
+   "https://zkfnwvf.gmina-hajnowka.pl/dla-mieszkancow/zycie-codzienne/bezpieczenstwo",
+   "https://gmina-hajnowka.pl/dla-mieszkancow/zycie-codzienne/bezpieczenstwo/3624-plan-polowan-zbiorowych-kola-lowieckie-zubr-w-hajnowce",
+   "https://www.gmina-hajnowka.pl/",
+   "https://bip-ughajnowka.podlaskie.eu/tab-oglosze"
+  ],
+  "proby": 1
+ },
+ {
+  "id": "bircza",
+  "name": "Bircza",
+  "region": "",
+  "start": [
+   "https://bircza.biuletyn.net/?bip=1&cid=335",
+   "https://www.bircza.pl/asp/plany-polowan-zbiorowych-na-terenie-miasta-i-gminy-bircza,187,archiwum,1",
+   "https://www.bircza.pl/asp/plan-polowan-zbiorowych-kolo-lowieckie-zbik,187,artykul,1,3007",
+   "https://www.bircza.pl/",
+   "https://bircza.biuletyn.net/?bip=1&cid=336"
+  ],
+  "proby": 1
+ },
+ {
+  "id": "fredropol",
+  "name": "Fredropol",
+  "start": [
+   "https://bip.fredropol.pl/?c=mdPrzetargi-cmPokazTresc-11-1110",
+   "https://bip.fredropol.pl/articles/28/aktualnosci?m=28"
+  ],
+  "proby": 1,
+  "fallback_for": "bircza"
+ },
+ {
+  "id": "krasiczyn",
+  "name": "Krasiczyn",
+  "start": [
+   "https://www.krasiczyn.pl/"
+  ],
+  "proby": 1,
+  "fallback_for": "bircza"
+ },
+ {
+  "id": "krzywcza",
+  "name": "Krzywcza",
+  "start": [
+   "https://krzywcza.pl/",
+   "https://bip.krzywcza.pl/"
+  ],
+  "proby": 1,
+  "fallback_for": "bircza"
  }
 ]

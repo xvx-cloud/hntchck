@@ -43,5 +43,15 @@
   "lat": 52.1272,
   "lon": 20.7614,
   "label": "Otrębusy, gmina Brwinów, powiat pruszkowski, województwo mazowieckie, 05-805, Polska"
+ },
+ "Bircza, Polska": {
+  "lat": 49.6912,
+  "lon": 22.4804,
+  "label": "Bircza, gmina Bircza, powiat przemyski, województwo podkarpackie, Polska"
+ },
+ "Hajnówka, Polska": {
+  "lat": 52.7366,
+  "lon": 23.5879,
+  "label": "Hajnówka, powiat hajnowski, województwo podlaskie, 17-200, Polska"
  }
 }

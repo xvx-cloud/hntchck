@@ -30,5 +30,13 @@
    "wierzbica",
    "wola-uhruska"
   ]
+ },
+ "bircza": {
+  "powiat": "przemyski",
+  "ids": [
+   "fredropol",
+   "krasiczyn",
+   "krzywcza"
+  ]
  }
 }
