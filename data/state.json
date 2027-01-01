@@ -545,7 +545,7 @@
    "checked": "2026-12-18"
   },
   "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html": {
-   "sha": "2258787d894d58e1b573c3909645b62d90d83938305efab770e7cbbad167ba06",
+   "sha": "35e68524da447152d0791f7b77d3678d9cc298483a0d11c4ed029042b5ab5d82",
    "title": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
    "mode": "tekst",
    "result": {
@@ -574,7 +574,7 @@
      }
     ]
    },
-   "checked": "2026-12-29"
+   "checked": "2027-01-01"
   }
  },
  "minsk-mazowiecki": {
@@ -5467,6 +5467,162 @@
     "polowania": []
    },
    "checked": "2026-12-31"
+  },
+  "https://www.minskmazowiecki.pl/plik,21254,obwieszczenie-o-wszczeciu-postepowania-znak-wir-i-747-3-12-2026-ik1-wojewody-mazowieckiego-dot-budowa-gazociagu-dn700-mop-8-4-mpa-relacji-stanislawow-wola-karczewska.pdf": {
+   "sha": "8cc564a2b50f1cbe3a5725492e9cd7ba6d09b079f86863d703976e5fbd2d1dbc",
+   "title": "OBWIESZCZENIE o wszczęciu postępowania znak WIR-I.747.3.12.2026.IK1 Wojewody Mazowieckiego dot. Budowa gazociągu DN700 MOP 8,4 MPa relacji Stanisławów – Wola Karczewska” (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15930,obwieszczenie-o-wydaniu-decyzji-zatwierdzajacej-projekt-zagospodarowania-terenu-oraz-udzielajacej-gzgk-pozwolenia-na-budowe-sieci-kanalizacji-sanitarnej-w-miejscowosci-budy-barczackie-gm-minsk-mazowiecki.pdf": {
+   "sha": "310a88edf7cd25d95c23862cb79c66022f898dc0c3fe0e1cf93da263f802e3b6",
+   "title": "Obwieszczenie o wydaniu decyzji zatwierdzającej projekt zagospodarowania terenu oraz udzielającej GZGK pozwolenia na budowę sieci kanalizacji sanitarnej w miejscowości Budy Barcząckie, gm. Mińsk Mazowiecki (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15929,obwieszczenie-dyrektora-zarzadu-zlewni-w-warszawie-panstwowego-gospodarstwa-wodnego-wody-polskie-o-wydaniu-decyzji-udzielajacej-pozwolen-wodnoprawnych-na-przebudowe-i-likwidacje-urzadzenia-wodnego-tj-rowu-przydroznego-na-dzialkach-o-nr-ew.pdf": {
+   "sha": "59483bdc04711d72e3f81f4dab5186b2cb2199ba488e4d6abf130944952d6347",
+   "title": "OBWIESZCZENIE Dyrektora Zarządu Zlewni w Warszawie Państwowego Gospodarstwa Wodnego Wody Polskie o wydaniu decyzji udzielającej pozwoleń wodnoprawnych na przebudowę i likwidacje urządzenia wodnego, tj. rowu przydrożnego na działkach o nr ew. 65, 60/3, 61, 62/1, 62/2, 63, 64, 100, 101, 102 i 103 obręb 0040 Wólka Mińska oraz na działce o nr ew. 353/1 obręb 0022 Karolina, gmina Mińsk Mazowiecki, wykonanie urządzeń wodnych, tj. wylotów do rowu przydrożnego na działkach o nr ew. 62/1, 103 obręb 0040 Wólka Mińska, gmina Mińsk Mazowiecki oraz na usługę wodną, tj. odprowadzanie wód opadowych lub roztopowych do urządzenia wodnego pochodzących z drogi gminnej ul. Koszykowej w Wólce Mińskiej (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15921,obwieszczenie-dyrektora-regionalnego-zarzadu-gospodarki-wodnej-w-warszawie-panstwowego-gospodarstwa-wodnego-wody-polskie-z-dnia-13-wrzesnia-2024-r-w-sprawie-udzielenia-pozwolenia-wodnoprawnego-na-wprowadzanie-wod-opadowych-i-roztopowych-do.pdf": {
+   "sha": "f588eba015cf5df311be5cf0687db9c6b167fec39d4ab6a78d7c69ee72d14a87",
+   "title": "OBWIESZCZENIE Dyrektora Regionalnego Zarządu Gospodarki Wodnej w Warszawie Państwowego Gospodarstwa Wodnego Wody Polskie z dnia 13 września 2024 r. w sprawie udzielenia pozwolenia wodnoprawnego na wprowadzanie wód opadowych i roztopowych do wód rzeki Mieni, za pomocą wylotu trapezowego otwartego systemu kanalizacji deszczowej na dz. o nr ewid. 411/9, obręb 0003 Barcząca, gm. Mińsk Mazowiecki (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15909,obwieszczenie-dyrektora-regionalnego-zarzadu-gospodarki-wodnej-w-warszawie-panstwowego-gospodarstwa-wodnego-wody-polskie-z-dnia-10-wrzesnia-2024-r.pdf": {
+   "sha": "7d9e4331dc732928f5f9023642205b755b000d4b4c768f7a6e526108ddc3e189",
+   "title": "OBWIESZCZENIE Dyrektora Regionalnego Zarządu Gospodarki Wodnej w Warszawie Państwowego Gospodarstwa Wodnego Wody Polskie z dnia 10 września 2024 r. (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15904,obwieszczenie-o-wystapienie-o-opinie-w-toku-postepowania-dot-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-budowie-obiektu-produkcyjno-magazynowego-z-czescia-biurowo-socjalna-na-dzialce-o-numerze-ewidencyjnym.pdf": {
+   "sha": "2521b73b0f8012ff3c009bdc53b94a186669520040da8c7af4ee6c8466efaaa7",
+   "title": "Obwieszczenie o wystąpienie o opinię w toku postępowania dot. wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na budowie: obiektu produkcyjno-magazynowego z częścią biurowo-socjalną na działce o numerze ewidencyjnym nr 736/2 w miejscowości Brzóze, gmina Mińsk Mazowiecki, powiat miński (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15903,obwieszczenie-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-budowie-obiektu-produkcyjno-magazynowego-z-czescia-biurowo-socjalna-na-dzialce-o-numerze-ewidencyjnym-nr-736-2-w.pdf": {
+   "sha": "695d15efbf87969d38e2728b76a12c0647ce1d5118173d6c7c62e233da221ab0",
+   "title": "Obwieszczenie o wszczęciu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na budowie: obiektu produkcyjno-magazynowego z częścią biurowo-socjalną na działce o numerze ewidencyjnym nr 736/2 w miejscowości Brzóze, gmina Mińsk Mazowiecki, powiat miński (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15883,obwieszczenie-o-wystapienie-o-uzgodnienie-realizacji-inwestycji-w-ramach-postepowania-o-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura.pdf": {
+   "sha": "2f8c7e149fb1dff2dc043d83eb881edb96db687981fdf2b9484b93a169112bb4",
+   "title": "Obwieszczenie o  wystąpienie o uzgodnienie realizacji inwestycji w ramach postępowania o wydanie decyzji o środowiskowych uwarunkowaniach dla zadania pn. Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe, zbiornikami nadziemnymi lub podziemnymi na gaz na terenie działek o nr 125/5, 125/6, 125/7, 125/8, 125/9, 127/2, 127/3, 127/4 i 127/5 usytuowanych we wsi Anielew, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15882,obwieszczenie-o-przystapieniu-do-przeprowadzenia-oceny-oddzialywania-przedsiewziecia-na-srodowisko-w-ramach-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura.pdf": {
+   "sha": "77b14d0a626fc93d4618f6931cfffd0497369b14b888c3bc8caf46a5756f8ba3",
+   "title": "Obwieszczenie o przystąpieniu do przeprowadzenia oceny oddziaływania przedsięwzięcia na środowisko w ramach decyzji o środowiskowych uwarunkowaniach dla zadania pn. Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe, zbiornikami nadziemnymi lub podziemnymi na gaz na terenie działek o nr 125/5, 125/6, 125/7, 125/8, 125/9, 127/2, 127/3, 127/4 i 127/5 usytuowanych we wsi Anielew, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15881,obwieszczenie-o-podjeciu-postepowania-w-wydanie-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-pn-budowa-budynkow-mieszkalnych-jednorodzinnych-wraz-z-niezbedna-infrastruktura-utwardzeniem-terenu-zbiornikami-na-nieczystosci-ciekle.pdf": {
+   "sha": "6ba1f8fb2ccb744e292fd3e79b81824856c15ff602ef56a0a31f539c7527c3fd",
+   "title": "Obwieszczenie o podjęciu postępowania w wydanie decyzji o środowiskowych uwarunkowaniach dla zadania pn. Budowa budynków mieszkalnych jednorodzinnych wraz z niezbędną infrastrukturą, utwardzeniem terenu, zbiornikami na nieczystości ciekłe, zbiornikami nadziemnymi lub podziemnymi na gaz na terenie działek o nr 125/5, 125/6, 125/7, 125/8, 125/9, 127/2, 127/3, 127/4 i 127/5 usytuowanych we wsi Anielew, gmina Mińsk Mazowiecki wraz z podziałem ww. działek rolnych na działki budowlane\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15862,obwieszczenie-o-wydaniu-w-dniu-06-wrzesnia-2024-r-wojtowi-gminy-minsk-mazowiecki-decyzji-udzielajacej-pozwolen-wodnoprawnych-na-wykonanie-urzadzen-wodnych.pdf": {
+   "sha": "64988061cb308c40d0a10a7759592e4a05181b5aa7b18a9b4696ba771601f078",
+   "title": "Obwieszczenie o wydaniu w dniu 06 września 2024 r. Wójtowi Gminy Mińsk Mazowiecki, decyzji udzielającej pozwoleń wodnoprawnych na wykonanie urządzeń wodnych (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15858,obwieszczenie-o-licytacji-nieruchomosci.pdf": {
+   "sha": "32be5ab64f218a37e5b4be7cb2868599e7d3bdf3cce0c1e224dd0129b407395b",
+   "title": "OBWIESZCZENIE O LICYTACJI NIERUCHOMOŚCI (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
   }
  },
  "bachus": {
@@ -9926,7 +10082,7 @@
    "checked": "2026-12-20"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf": {
-   "sha": "96ed597826a6d5a897988b965cdae83b112bfed7d9430b820e65055bf4c70f85",
+   "sha": "deb3b9ecddce1efed6936b79ad87b310a08234555b224d258dd10bd0a08bb496",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9934,22 +10090,12 @@
     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
     "obwod": null,
     "sezon": "2026-2027",
-    "polowania": [
-     {
-      "data": null,
-      "godziny": null,
-      "miejsce": null,
-      "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
-      "obwod": null,
-      "pewnosc": "niska",
-      "uwaga": "Dokument to tylko strona BIP z odnośnikiem do załącznika PDF (Plan polowań zbiorowych KŁ im. J. Ejsmonda_2026, 334.2 KB, opublikowany 10.08.2026). Sama treść planu z konkretnymi terminami, godzinami i miejscami polowań nie jest w dokumencie zawarta, więc nie można wyciągnąć żadnych terminów."
-     }
-    ]
+    "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf": {
-   "sha": "e88acb2cd8e536da3d2a0182570cc6717f66b5fd1d6f84ab919228465733e880",
+   "sha": "f11e1f56d76ad462a9b9bde9659ae024c32c61046b345a3ff1cb05e08a07e286",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9959,10 +10105,10 @@
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21996,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf": {
-   "sha": "699b1f6b27bc2e58c6e66238ce30243befcb0dd9b3a11d124880c27bd01d576a",
+   "sha": "7ecf034ce82d8469a23a7a1e45cf3a13ef5839ed57af19764b3b0832ba5e4156",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9970,12 +10116,13 @@
     "kolo": "Koło Łowieckie BÓR w Wipsowie",
     "obwod": "107",
     "sezon": "2026-2027",
-    "polowania": []
+    "polowania": [],
+    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Bór (obwód 107)”). Treść samego planu nie została w nim podana, więc nie ma w nim żadnych terminów, godzin ani miejsc polowań. Lista polowań jest dlatego pusta."
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.pdf": {
-   "sha": "eda8bbeec1bc0e525e9823240a2dbae78ea97e3639aa56d0fbd4d95417c7bb90",
+   "sha": "e3e003402b6baa3f81ebc1ac678e1f3beb46522a6662ef4300af13378eed607b",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -9983,22 +10130,23 @@
     "kolo": "Koło Łowieckie Wrzos Lidzbark Warmiński",
     "obwod": null,
     "sezon": "2026-2027",
-    "polowania": []
+    "polowania": [],
+    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Wrzos Lidzbark Warmiński”). Treść samego planu, czyli daty, godziny i miejsca polowań, nie została w nim podana, więc lista polowań jest pusta."
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/22966,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-quotWrzosquot-Olsztyn.pdf": {
-   "sha": "35b4c66ac559b86afa08beed3c61b05612ddb68938b1c01bbb4ba20604a562ba",
+   "sha": "ed045d344871bedbc40145b86693bab01bd50d52135787ffdc2f9973653a7eae",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
-    "typ_dokumentu": "plan polowan",
+    "typ_dokumentu": "plan polowań",
     "kolo": "Koło Łowieckie „Wrzos” Olsztyn",
     "obwod": "139",
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.html": {
    "sha": "9b47798bae210c24400ff4ddaa145a892d38365a856a3329695b3768f84bfc7c",
@@ -10040,7 +10188,7 @@
    "checked": "2026-12-22"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print": {
-   "sha": "e6452a0b6d01d95d671d6f6d32ba1acda01910573b89cd2f0e1733d1726d7347",
+   "sha": "ae048e7efdf7cd769c265c22a90eb3289e9b39f70f0b90fb3b5222fc07892e51",
    "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
    "mode": "tekst",
    "result": {
@@ -10048,9 +10196,10 @@
     "kolo": "Koło Łowieckie BÓR w Wipsowie",
     "obwod": "175",
     "sezon": "2026-2027",
-    "polowania": []
+    "polowania": [],
+    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do załącznika PDF („Plan polowań zbiorowych KŁ Bór (obwód 175)”, 27,24 KB). Treść samego planu nie została w nim zamieszczona, więc nie ma w nim żadnych dat, godzin ani miejsc polowań. Dlatego lista polowań jest pusta."
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.html": {
    "sha": "2563a0a8e3495339425f40f3123fd5dfb18f343ec9f688e637e61641d23ba5eb",
@@ -10080,7 +10229,7 @@
    "checked": "2026-12-22"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print": {
-   "sha": "2c4a362cbde74bc0d6f1a3271714b8d02af46c05fc4bf056b9f20e918c8a0714",
+   "sha": "10e550cb142762c58a6986dbb7610d6903e76a9e0234eddb6280cbfe21eaae8c",
    "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
    "mode": "tekst",
    "result": {
@@ -10090,7 +10239,7 @@
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/download/388/47800/Planpolowan.pdf": {
    "sha": "7fcf9502258a257eae56cb482bd40bb4b32f185469da62bf9528d4bb1958a4e8",
@@ -10233,7 +10382,7 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17437,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowiecki-nr-54-Knieja-Olsztyn.pdf": {
-   "sha": "670be81fd2c59549fc3d3989f8bb2bd4ec56b5272f55d87b9f01335e2e164b1c",
+   "sha": "6af50da1a1c8be42a3b0d249bdb8ee06bcee6edbc35329a951299cbacf2bf614",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10241,10 +10390,9 @@
     "kolo": "Koło Łowieckie nr 54 Knieja Olsztyn",
     "obwod": null,
     "sezon": "2025-2026",
-    "polowania": [],
-    "uwaga": "Dokument zawiera tylko stronę BIP z tytułem i metadanymi. Sam plan polowań znajduje się w załączniku PDF (504.89 KB), którego treści nie ma w podanym tekście. Dlatego nie mogę wyciągnąć żadnych terminów, godzin ani miejsc polowań, a lista polowań jest pusta. Nazwa koła pochodzi z tytułu strony, w którym występuje zapis „Koło Łowiecki”. Nazwę w polu „kolo” podałem w formie „Koło Łowieckie”, więc nie jest to dosłowny cytat. Numer obwodu łowieckiego nie jest podany."
+    "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/download/388/48200/SKMC364e25081413460.pdf": {
    "sha": "cd4c61a5db047adcee4a41988e6502775d803350e3d4bb96dab89bf5075f8a61",
@@ -10351,17 +10499,17 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17633,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-quotWrzosquot-Lidzbar.pdf": {
-   "sha": "0557d3b858ef195499ba1f349ed1b353f73b87215dc7df1311ade518553fda8a",
+   "sha": "b8ca1616ae5825450aa48e6db7a15827ed330ebbf1cc1baf5d5fe1e693baba64",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
     "typ_dokumentu": "plan polowan",
-    "kolo": "Koło Łowieckie „Wrzos” Lidzbark Warmiński",
+    "kolo": "Koło Łowieckie \"Wrzos\" Lidzbark Warmiński",
     "obwod": null,
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/download/388/48377/Kololowieckienr59.pdf": {
    "sha": "e2f7c3dd317c23de717e41af28bb70817eb009912d8c70fe415d30b979054066",
@@ -10473,7 +10621,7 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17695,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-lowieckie-nr-59-w-Olsztynie-im-.pdf": {
-   "sha": "09072607e63fc82375b90e4bd9a25a8f4ccb23911e710ba76db3d96b5c09757d",
+   "sha": "5f22de782786ce086a6315d5e870ab1948e31707153bff3d865fef7f09f9059f",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10483,7 +10631,7 @@
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf": {
    "sha": "bbf0b487ca988a0c803c33a59b75b3661aae7952abde3e8d71563ec310d6d42c",
@@ -10545,7 +10693,7 @@
    "checked": "2026-12-25"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/18492,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-Wrzos-w-Olsztynie-obw.pdf": {
-   "sha": "b2a63057ef4fc114b3e8d790d563a5c38b0dcaa9236dfcd27d3b886de815ee1c",
+   "sha": "c72a032f8fb01413335df673012bccae9f9e621bdd4daa3f5adad9eda135a223",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10555,7 +10703,7 @@
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf": {
    "sha": "aa28042ee62b4b8b95eab36a8496719c027d4b89e090f36a02eb4aa4af061636",
@@ -10680,7 +10828,7 @@
    "checked": "2026-12-26"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21837,Plan-polowan-zbiorowych-KOLA-LOWIECKIEGO-KNIEJA-OLSZTYN-w-sezonie-lowieckim-2026.pdf": {
-   "sha": "d229d35cace115850d77686d24eb1d918bd0bca464df794d75c0ebcb7a69f440",
+   "sha": "c78947df76b7b9b870a83116982aa3a191da147aca0997d45c6b3bdbe4b5ccf9",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10689,9 +10837,9 @@
     "obwod": null,
     "sezon": "2026-2027",
     "polowania": [],
-    "uwagi": "Strona BIP zawiera tylko tytuł, metadane i odnośnik do załącznika (plik PDF „Plan polowań zbiorowych KŁ Knieja 2026”). Treść planu, czyli daty, godziny i miejsca polowań, nie jest widoczna w przekazanym tekście. Dlatego lista polowań jest pusta, a numeru obwodu nie podano."
+    "uwaga": "Dokument to tylko strona BIP z informacją o publikacji planu polowań zbiorowych KŁ Knieja Olsztyn w sezonie 2026-2027. Właściwy plan znajduje się w załączniku PDF (Plan polowań zbiorowych KŁ Knieja 2026, 660.77 KB), którego treści nie ma w podanym dokumencie, więc nie można wyciągnąć żadnych terminów, godzin ani miejsc polowań. Lista polowań jest pusta."
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   }
  },
  "halinow": {
@@ -11323,6 +11471,19 @@
     "polowania": []
    },
    "checked": "2026-12-23"
+  },
+  "https://bip.halinow.pl/dokumenty/download/dok_id/7265/zal/9822/type/zal/dir/pub.html": {
+   "sha": "c224e77b3951e7d75e2ae325f55403c203503f60d1c88ec141b8ccee7c4ae80e",
+   "title": "Obwieszczenie Burmistrza Halinowa z dnia 30 grudnia 2026 roku o przyjęciu dokumentu wymagającego udziału społeczeństwa i o możliwości zapoznania się z jego treścią Link do informacji Obwieszczenie Burmistrza Halinowa z dnia 30 grudnia 2026 roku o przyjęciu dokumentu wymagającego udziału społeczeństwa i o możliwości zapoznania się z jego treścią",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
   }
  },
  "kolno": {},
@@ -13440,7 +13601,7 @@
    "checked": "2026-12-24"
   },
   "https://www.celestynow.pl/strona-3321-ekologia.html": {
-   "sha": "350d0e8c6c1605cb5dff036aff14702b73582c8d730f557fb456354b202d48ae",
+   "sha": "70051b810942d6662010bab0deec38e36f53d5c6d9b2c1b763d497cbef37d5bd",
    "title": "https://www.celestynow.pl/strona-3321-ekologia.html",
    "mode": "tekst",
    "result": {
@@ -13450,10 +13611,10 @@
     "sezon": null,
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html": {
-   "sha": "be52e0b8ba4d8f2a7fce0e50aeb7d7b28b63028e007a06baf8533cd2be397f0f",
+   "sha": "10b14911458c857444fabff199085b98b2ea13873fb38221e11ea75e99c99ef8",
    "title": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
    "mode": "tekst",
    "result": {
@@ -13463,7 +13624,7 @@
     "sezon": "2026/2027",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html": {
    "sha": "20d7f376801507a44439ee724716942631f218dd40654158d7c968de5d40e01f",
@@ -15569,6 +15730,162 @@
     "polowania": []
    },
    "checked": "2026-12-31"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.01-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "d1f22d380f569d4b66cfc0aae9cbc5ceedf9dd66c345862fa877e0e2c0962cc8",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Babice            .pdf                        \n          \n          188,79 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.02-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "859d54d014089d099a38e1d11b1f8fbad742ee4f3f53ba02319f95d863c1d853",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Bachów            .pdf                        \n          \n          189,57 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.03-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "eabb7082ba85e8bde113656a67350747c98b30ad5ffdc3048b58602c74e5c073",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Chyrzyna            .pdf                        \n          \n          189,26 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.04-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "13627a3deae355cce57867304bac6e2c58b03ffee3e7d69b0bec04e3542816fc",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Krzywcza            .pdf                        \n          \n          189,48 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.05-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "5d9ebd30ed3677e8e98a87c209d12ae0296ef7d3180c34a1854c792b2dd179f0",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Kupna            .pdf                        \n          \n          189,31 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.06-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "cb638ec23895b61413db27a27a87348d0019a8e3373f4061c16e61acbbd457c8",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Reczpol            .pdf                        \n          \n          188,95 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.07-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "257fccd949bb22d9bc20c5665f9f7bef8999b90e9c56b80ab2d50e9733d759e0",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Ruszelczyce            .pdf                        \n          \n          190,77 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.08-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "3e4bbbcfabca499405437782d3cb9505adee731979bd46fe348e8afed04b1fe9",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Skopów            .pdf                        \n          \n          189,89 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.09-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "3ed5981c48e1bfc6213c43f8aa7d7ac6a9f66d2cf11647bbde7a7f6cf128ec37",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Średnia            .pdf                        \n          \n          189,72 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.10-Obwieszczenie-o-wyborze.pdf": {
+   "sha": "b1dc7a632e6620e613dfeec6c32c2eb385c07181ccbf94adbbd5e6811385bdeb",
+   "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Wola Krzywiecka            .pdf                        \n          \n          189,64 KB",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://krzywcza.pl/wp-content/uploads/2023/08/Obwieszczenie-Wojewody-z-dn.-18.08.2023.pdf": {
+   "sha": "320cf366e48be24b13a31c54bc916eb93772d57a55277831e4755bea905353e4",
+   "title": "Pobierz",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
+  },
+  "https://krzywcza.pl/wp-content/uploads/2022/03/OBW-220331-01-ObwieszczenieWG.pdf": {
+   "sha": "dc27f12a2724d00b59f9648ac9cd5c36f6eb08b24321503b1f1f6b26008e32d2",
+   "title": "Pobierz",
+   "mode": "skan",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-01"
   }
  },
  "krasiczyn": {},
