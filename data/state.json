@@ -545,7 +545,7 @@
    "checked": "2026-12-18"
   },
   "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html": {
-   "sha": "35e68524da447152d0791f7b77d3678d9cc298483a0d11c4ed029042b5ab5d82",
+   "sha": "f4d4373a78aae2a31321e823f756418c6c1ad7752a0645da827a2052da5f0274",
    "title": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
    "mode": "tekst",
    "result": {
@@ -557,7 +557,7 @@
      {
       "data": "2025-01-12",
       "godziny": "7.00-15.30",
-      "miejsce": "obwód 377",
+      "miejsce": null,
       "kolo": null,
       "obwod": "377",
       "pewnosc": "wysoka",
@@ -566,7 +566,7 @@
      {
       "data": "2025-01-19",
       "godziny": "7.00-15.30",
-      "miejsce": "obwód 377",
+      "miejsce": null,
       "kolo": null,
       "obwod": "377",
       "pewnosc": "wysoka",
@@ -574,7 +574,7 @@
      }
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   }
  },
  "minsk-mazowiecki": {
@@ -5623,6 +5623,163 @@
     "polowania": []
    },
    "checked": "2027-01-01"
+  },
+  "https://www.minskmazowiecki.pl/plik,15798,obwieszczenie-o-przesunieciu-terminu-zalatwienia-sprawy-dotyczacej-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-przedsiewziecia-pn-punkt-zbierania-odpadow-metali-zelaznych-i-niezelaznych-na-wydzielonej-czesci-dzialki-ewidencyjnej.pdf": {
+   "sha": "0c40f4b3b527d8b02c1965b52bf4868834bba0e3cb29c27b5c39199afa247156",
+   "title": "Obwieszczenie o  przesunięciu terminu załatwienia sprawy dotyczącej wydania decyzji o środowiskowych uwarunkowaniach dla przedsięwzięcia pn. ,,Punkt zbierania odpadów metali żelaznych i nieżelaznych na wydzielonej części działki ewidencyjnej numer 656/51 obręb Stojadła\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15797,obwieszczenie-o-wydaniu-decyzji-wraz-z-trescia-decyzji-na-realizacje-przedsiewziecia-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-brzoze-w-gminie-minsk-mazowiecki.pdf": {
+   "sha": "4151dc2166504923d09a3bfdcfacaee66377237b38686c8a134bba87e5e35aa7",
+   "title": "Obwieszczenie o wydaniu decyzji wraz z treścią decyzji na realizację przedsięwzięcia pn. ,,Budowa sieci kanalizacji sanitarnej w miejscowości Brzóze w Gminie Mińsk Mazowiecki\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": [],
+    "uwagi": "Dokument nie dotyczy polowań zbiorowych. To obwieszczenie Wójta Gminy Mińsk Mazowiecki z 30 sierpnia 2024 r. wraz z decyzją o środowiskowych uwarunkowaniach (nr RI.6220.2.5.2024.EK) dla przedsięwzięcia „Budowa sieci kanalizacji sanitarnej w miejscowości Brzóze”. Nie ma w nim terminów polowań, kół łowieckich ani obwodów łowieckich. Daty i godziny, które się w nim pojawiają, dotyczą postępowania administracyjnego, godzin urzędowania i prac budowlanych."
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15787,obwieszczenie-z-dnia-20-sierpnia-2024r-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-budowe-ulicy-spacerowej-w-targowce.pdf": {
+   "sha": "f5b7a79ea8f5dcecbe24199c8b4871f906693a33fa191a19cc038ff333d86ee1",
+   "title": "OBWIESZCZENIE z dnia 20 sierpnia 2024r. o wszczęciu postępowania w sprawie wydania decyzji o zezwoleniu na realizację inwestycji drogowej „budowę ulicy Spacerowej w Targówce” (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15765,obwieszczenie-marszalka-wojewodztwa-mazoowieckiego.pdf": {
+   "sha": "81c484756360487f41b54e13ffd7f8fdb0416608687595d12989f2cc168d2a9e",
+   "title": "Obwieszczenie Marszałka Województwa Mazoowieckiego (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15749,obwieszczenie-o-zebraniu-materialu-dowodowego-przed-wydaniem-decyzji-dla-zadania-wylesienie-majace-na-celu-zmiane-sposobu-uzytkowania-terenu-polegajace-na-wycieciu-drzew-na-czesci-dzialki-38-1-w-miejscowosci-anielew-gm-minsk-mazowiecki-dla.pdf": {
+   "sha": "55032b8a24c5e70e94a575073808b87334de07c0ef9a92897568c9fb0c57eddb",
+   "title": "Obwieszczenie o zebraniu materiału dowodowego przed wydaniem decyzji  dla zadania „ Wylesienie mające na celu zmianę sposobu użytkowania terenu polegające na wycięciu drzew na części działki 38/1 w miejscowości Anielew, gm. Mińsk Mazowiecki dla potrzeb budowy 2 domów jednorodzinnych z poddaszem użytkowym, z dwustanowiskowym garażem w bryle budynku, szczelnym szambem lub przydomową oczyszczalnią ścieków\" (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15730,obwieszczenie-w-spr-pozwolen-wodnoprawnych-na-wykonanie-przebudowe-i-likwidacje-urzadzenia-wodnego-tj-rowu-przydroznego-na-dzialkach-o-nr-ew-65-60-3-61-62-1-62-2-63-64-100-101-102-i-103-obreb-wolka-minska-oraz-na-dzialce-o-nr-353-1-obreb.pdf": {
+   "sha": "1e5c94a2512d3042fb32d455fd51dc11bd86c560cd589b608fcb372ae5f76b98",
+   "title": "Obwieszczenie w spr. pozwoleń wodnoprawnych na wykonanie, przebudowę i likwidacje urządzenia wodnego, tj. rowu przydrożnego na działkach o nr ew. 65, 60/3,61, 62/1, 62/2, 63, 64,100, 101, 102 i 103 obręb Wólka Mińska oraz na działce o nr 353/1 obręb Karolina, gmina Mińsk Mazowiecki (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15622,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-montaz-zbiornika-na-adblue-wraz-z-dystrybutorem-na-istniejacej-stacji-paliw-circle-kw-grebiszewie-na-dzialkach-ewid-nr-144-2-143-obreb-grebiszew-ul-kolbielska.pdf": {
+   "sha": "4b11a090d70e70758cdfa321a097d399b47f24d8d02bead4236542d8f38038b5",
+   "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach dla zadania  ,,Montaż zbiornika na AdBlue wraz z dystrybutorem na istniejącej stacji paliw Circle Kw Grębiszewie, na działkach ewid. nr 144/2, 143, obręb Grębiszew, ul. Kołbielska\". (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15489,obwieszczenie-o-wystapieniu-o-opinie-w-postepowaniu-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-przebudowie-nadbudowie-oraz-zmianie-sposobu-uzytkowania-zespolu-budynkow-produkcyjno-magazynowych-z.pdf": {
+   "sha": "b9cef92c3036e9daa0fa9c8d3be836d3cd43abcda846ebb4a37aaea00d37b74b",
+   "title": "Obwieszczenie o wystąpieniu o opinię w postępowaniu w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na przebudowie, nadbudowie oraz zmianie sposobu użytkowania zespołu budynków produkcyjno-magazynowych z częścią biurowo-socjalną wraz z rozbudową o budynek produkcyjno-magazynowy z częścią biurowo-socjalną (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15488,obwieszczenie-o-wszczeciu-postepowania-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-przebudowie-nadbudowie-oraz-zmianie-sposobu-uzytkowania-zespolu-budynkow-produkcyjno-magazynowych-z-czescia-biurowo.pdf": {
+   "sha": "4588ddd4022c9feb17da39ef2053d91d4950b672dcc5696a298f29a87929c01c",
+   "title": "Obwieszczenie o wszczęciu postępowania sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na przebudowie, nadbudowie oraz zmianie sposobu użytkowania zespołu budynków produkcyjno-magazynowych z częścią biurowo-socjalną wraz z rozbudową o budynek produkcyjno-magazynowy z częścią biurowo-socjalną (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15482,obwieszczenie-o-zawieszeniu-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-wymianie-na-dwa-podziemne-zbiorniki-paliw-plynnych-i-zbiornika-na-gaz-lpg-na-terenie-istniejacej-stacji-paliw-na.pdf": {
+   "sha": "3a8d6e71e63d7b922caf2f7ae9fd85726e7ee6ff5433367ed6f56223c0125183",
+   "title": "Obwieszczenie o zawieszeniu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na wymianie na dwa podziemne zbiorniki paliw płynnych i zbiornika na gaz LPG na terenie istniejącej Stacji Paliw na działkach o numerach ewidencyjnych 2/1, 2/3, 3/5 w miejscowości Maliszew (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15481,obwieszczenie-o-wystapieniu-o-uzgodnienie-warunkow-realizacji-przedsiewziecia-pn-wylesienie-majace-na-celu-zmiane-sposobu-uzytkowania-terenu-polegajace-na-wycieciu-drzew-na-czesci-dzialki-38-1-w-miejscowosci-anielew-gm-minsk-mazowiecki-dla.pdf": {
+   "sha": "5e7809a2784d02d7c82b9ffab4638efc619585bbe65ec008f627dbc4fe226548",
+   "title": "Obwieszczenie o wystąpieniu o uzgodnienie warunków realizacji przedsięwzięcia pn.  ,,Wylesienie mające na celu zmianę sposobu użytkowania terenu polegające na wycięciu drzew na części działki 38/1 w miejscowości Anielew, gm. Mińsk mazowiecki dla potrzeb budowy 2 domów jednorodzinnych z poddaszem użytkowym, z dwustanowiskowym garażem w bryle\", (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.minskmazowiecki.pl/plik,15480,obwieszczenie-o-przeprowadzeniu-oceny-oddzialywania-na-srodowisko-dla-zadania-wylesienie-majace-na-celu-zmiane-sposobu-uzytkowania-terenu-polegajace-na-wycieciu-drzew-na-czesci-dzialki-38-1-w-miejscowosci-anielew-gm-minsk-mazowiecki-dla.pdf": {
+   "sha": "39c26306343f47330cc53b1ff200aedba34492e06d7e09e17884e60eb610f306",
+   "title": "Obwieszczenie o przeprowadzeniu oceny oddziaływania na środowisko dla  zadania ,,Wylesienie mające na celu zmianę sposobu użytkowania terenu polegające na wycięciu drzew na części działki 38/1 w miejscowości Anielew, gm. Mińsk mazowiecki dla potrzeb budowy 2 domów jednorodzinnych z poddaszem użytkowym, z dwustanowiskowym garażem w bryle\", (PDF)",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": null,
+    "polowania": []
+   },
+   "checked": "2027-01-02"
   }
  },
  "bachus": {
@@ -10082,7 +10239,7 @@
    "checked": "2026-12-20"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf": {
-   "sha": "deb3b9ecddce1efed6936b79ad87b310a08234555b224d258dd10bd0a08bb496",
+   "sha": "2c12cbe472bb3e29fa331b1558e8e57f8ec6bfba677d7120284487f70b50f725",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10090,12 +10247,13 @@
     "kolo": "Koło Łowieckie im. J. Ejsmonda w Olsztynie",
     "obwod": null,
     "sezon": "2026-2027",
-    "polowania": []
+    "polowania": [],
+    "uwaga": "Dokument to tylko strona BIP z odnośnikiem do załącznika PDF (Plan polowań zbiorowych KŁ im. J. Ejsmonda_2026, 334.2 KB, opublikowany 10.08.2026). Treść samego planu nie została podana, więc nie ma w niej terminów, godzin ani miejsc polowań. Nie podaję żadnych dat, aby ich nie zgadywać."
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf": {
-   "sha": "f11e1f56d76ad462a9b9bde9659ae024c32c61046b345a3ff1cb05e08a07e286",
+   "sha": "5636120f5fd687e06b24c6977433a43d923f39b1b685cf5025c041378ee8d209",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10105,10 +10263,10 @@
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21996,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf": {
-   "sha": "7ecf034ce82d8469a23a7a1e45cf3a13ef5839ed57af19764b3b0832ba5e4156",
+   "sha": "4a487f4de234901a616b437fa1c695214e60f768daecc036d923aef02811393c",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10117,36 +10275,35 @@
     "obwod": "107",
     "sezon": "2026-2027",
     "polowania": [],
-    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Bór (obwód 107)”). Treść samego planu nie została w nim podana, więc nie ma w nim żadnych terminów, godzin ani miejsc polowań. Lista polowań jest dlatego pusta."
+    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Bór (obwód 107)”). Sam plik PDF z terminami nie został podany, więc nie ma w nim żadnych dat, godzin ani miejsc polowań. Dlatego lista polowań jest pusta."
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.pdf": {
-   "sha": "e3e003402b6baa3f81ebc1ac678e1f3beb46522a6662ef4300af13378eed607b",
+   "sha": "06ae9f8448dfd6c5133fef4339552970abb7c42c49a0693e884d2a3c48efe064",
+   "title": "Generuj PDF z tej stronie",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": "Koło Łowieckie Wrzos Lidzbark Warmiński",
+    "obwod": null,
+    "sezon": "2026-2027",
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/22966,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-quotWrzosquot-Olsztyn.pdf": {
+   "sha": "e4326f26d4a3440d34e9f15b820aa193063b3fc2b4c59e012cd4e58a344b6777",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
     "typ_dokumentu": "plan polowan",
-    "kolo": "Koło Łowieckie Wrzos Lidzbark Warmiński",
-    "obwod": null,
-    "sezon": "2026-2027",
-    "polowania": [],
-    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do pliku PDF („Plan polowań zbiorowych KŁ Wrzos Lidzbark Warmiński”). Treść samego planu, czyli daty, godziny i miejsca polowań, nie została w nim podana, więc lista polowań jest pusta."
-   },
-   "checked": "2027-01-01"
-  },
-  "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/22966,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-quotWrzosquot-Olsztyn.pdf": {
-   "sha": "ed045d344871bedbc40145b86693bab01bd50d52135787ffdc2f9973653a7eae",
-   "title": "Generuj PDF z tej stronie",
-   "mode": "tekst",
-   "result": {
-    "typ_dokumentu": "plan polowań",
     "kolo": "Koło Łowieckie „Wrzos” Olsztyn",
     "obwod": "139",
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.html": {
    "sha": "9b47798bae210c24400ff4ddaa145a892d38365a856a3329695b3768f84bfc7c",
@@ -10188,7 +10345,7 @@
    "checked": "2026-12-22"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print": {
-   "sha": "ae048e7efdf7cd769c265c22a90eb3289e9b39f70f0b90fb3b5222fc07892e51",
+   "sha": "04d8c29b2ab93475d9915c3340b8df338c64a90ba8db7ed139f13d53e5995259",
    "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
    "mode": "tekst",
    "result": {
@@ -10197,9 +10354,9 @@
     "obwod": "175",
     "sezon": "2026-2027",
     "polowania": [],
-    "uwagi": "Dokument to tylko strona BIP z odnośnikiem do załącznika PDF („Plan polowań zbiorowych KŁ Bór (obwód 175)”, 27,24 KB). Treść samego planu nie została w nim zamieszczona, więc nie ma w nim żadnych dat, godzin ani miejsc polowań. Dlatego lista polowań jest pusta."
+    "uwaga": "Dokument to tylko strona BIP z odnośnikiem do załącznika PDF („Plan polowań zbiorowych KŁ Bór (obwód 175)”). Treść samego planu nie została podana, więc nie ma w niej żadnych terminów, godzin ani miejsc polowań. Dlatego lista „polowania” jest pusta."
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.html": {
    "sha": "2563a0a8e3495339425f40f3123fd5dfb18f343ec9f688e637e61641d23ba5eb",
@@ -10229,7 +10386,7 @@
    "checked": "2026-12-22"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print": {
-   "sha": "10e550cb142762c58a6986dbb7610d6903e76a9e0234eddb6280cbfe21eaae8c",
+   "sha": "3bc490e6ec3ebd2249ddd8855c922892242b096c6dc676ba84dd212dbe088fa8",
    "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
    "mode": "tekst",
    "result": {
@@ -10239,7 +10396,7 @@
     "sezon": "2026-2027",
     "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/download/388/47800/Planpolowan.pdf": {
    "sha": "7fcf9502258a257eae56cb482bd40bb4b32f185469da62bf9528d4bb1958a4e8",
@@ -10382,17 +10539,17 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17437,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowiecki-nr-54-Knieja-Olsztyn.pdf": {
-   "sha": "6af50da1a1c8be42a3b0d249bdb8ee06bcee6edbc35329a951299cbacf2bf614",
+   "sha": "61bd3b3fc2f3eff8e5c178c88d475c367088011b6d44437d6843d4aa867a029e",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
-    "typ_dokumentu": "plan polowan",
+    "typ_dokumentu": "inne",
     "kolo": "Koło Łowieckie nr 54 Knieja Olsztyn",
     "obwod": null,
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/download/388/48200/SKMC364e25081413460.pdf": {
    "sha": "cd4c61a5db047adcee4a41988e6502775d803350e3d4bb96dab89bf5075f8a61",
@@ -10499,17 +10656,17 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17633,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-quotWrzosquot-Lidzbar.pdf": {
-   "sha": "b8ca1616ae5825450aa48e6db7a15827ed330ebbf1cc1baf5d5fe1e693baba64",
+   "sha": "c31deac5b1bba549aa7fa59dc785535894ea60b02ce927336e0af1da4412c7ff",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
-    "typ_dokumentu": "plan polowan",
+    "typ_dokumentu": "inne",
     "kolo": "Koło Łowieckie \"Wrzos\" Lidzbark Warmiński",
     "obwod": null,
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/download/388/48377/Kololowieckienr59.pdf": {
    "sha": "e2f7c3dd317c23de717e41af28bb70817eb009912d8c70fe415d30b979054066",
@@ -10621,7 +10778,7 @@
    "checked": "2026-12-23"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17695,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-lowieckie-nr-59-w-Olsztynie-im-.pdf": {
-   "sha": "5f22de782786ce086a6315d5e870ab1948e31707153bff3d865fef7f09f9059f",
+   "sha": "4534011e2abcf2f82d3f949a2b801efc0b7ab1c62862d5a01eb986be3bba0c9d",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10631,7 +10788,7 @@
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/download/388/49779/SKMC364e25102714021.pdf": {
    "sha": "bbf0b487ca988a0c803c33a59b75b3661aae7952abde3e8d71563ec310d6d42c",
@@ -10693,7 +10850,7 @@
    "checked": "2026-12-25"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/18492,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-Wrzos-w-Olsztynie-obw.pdf": {
-   "sha": "c72a032f8fb01413335df673012bccae9f9e621bdd4daa3f5adad9eda135a223",
+   "sha": "c3eb81daccf0ba3bd7c81682520ba6f022a42c5b52c1b4158706fed2e44c05a8",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
@@ -10703,7 +10860,7 @@
     "sezon": "2025-2026",
     "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://bip.jeziorany.com.pl/download/388/57849/PlanpolowanzbiorowychKLKnieja2026.pdf": {
    "sha": "aa28042ee62b4b8b95eab36a8496719c027d4b89e090f36a02eb4aa4af061636",
@@ -10828,18 +10985,17 @@
    "checked": "2026-12-26"
   },
   "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21837,Plan-polowan-zbiorowych-KOLA-LOWIECKIEGO-KNIEJA-OLSZTYN-w-sezonie-lowieckim-2026.pdf": {
-   "sha": "c78947df76b7b9b870a83116982aa3a191da147aca0997d45c6b3bdbe4b5ccf9",
+   "sha": "7f39b7c798ff9df3c79af3c783fa9a9ecb87c71cd438a8a58ee3076b45e88938",
    "title": "Generuj PDF z tej stronie",
    "mode": "tekst",
    "result": {
     "typ_dokumentu": "plan polowan",
-    "kolo": "Koło Łowieckie Knieja Olsztyn",
+    "kolo": "KOŁO ŁOWIECKIE KNIEJA OLSZTYN",
     "obwod": null,
     "sezon": "2026-2027",
-    "polowania": [],
-    "uwaga": "Dokument to tylko strona BIP z informacją o publikacji planu polowań zbiorowych KŁ Knieja Olsztyn w sezonie 2026-2027. Właściwy plan znajduje się w załączniku PDF (Plan polowań zbiorowych KŁ Knieja 2026, 660.77 KB), którego treści nie ma w podanym dokumencie, więc nie można wyciągnąć żadnych terminów, godzin ani miejsc polowań. Lista polowań jest pusta."
+    "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   }
  },
  "halinow": {
@@ -13601,7 +13757,7 @@
    "checked": "2026-12-24"
   },
   "https://www.celestynow.pl/strona-3321-ekologia.html": {
-   "sha": "70051b810942d6662010bab0deec38e36f53d5c6d9b2c1b763d497cbef37d5bd",
+   "sha": "9a399c775ce5015e15478ec78d3c49949a8cfabc7096aa067c2159c788a78207",
    "title": "https://www.celestynow.pl/strona-3321-ekologia.html",
    "mode": "tekst",
    "result": {
@@ -13611,10 +13767,10 @@
     "sezon": null,
     "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html": {
-   "sha": "10b14911458c857444fabff199085b98b2ea13873fb38221e11ea75e99c99ef8",
+   "sha": "d6143b9913912fa2244a13488748f6024fde553c1def7455b36fd6ef24c160ea",
    "title": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
    "mode": "tekst",
    "result": {
@@ -13624,10 +13780,10 @@
     "sezon": "2026/2027",
     "polowania": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html": {
-   "sha": "20d7f376801507a44439ee724716942631f218dd40654158d7c968de5d40e01f",
+   "sha": "86cab17bccee415c8a138edf8c68168232fed236544e285c7900aa8de92b770c",
    "title": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
    "mode": "tekst",
    "result": {
@@ -13637,10 +13793,10 @@
     "sezon": "2026/2027",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-02"
   },
   "https://www.celestynow.pl/aktualnosci-31-zdrowie.html": {
-   "sha": "08a84d69aa61c57980246b1c9f4b9b34c9861bd75ec9b52299ad03b6a33d2f92",
+   "sha": "73361593b8caeef6a2bffe2f22c07b32199d1e57eedcf3690f6774b3facf8b8d",
    "title": "https://www.celestynow.pl/aktualnosci-31-zdrowie.html",
    "mode": "tekst",
    "result": {
@@ -13650,10 +13806,10 @@
     "sezon": "2025/2026",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-02"
   },
   "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html": {
-   "sha": "b40f32504065586e68873dc9ac8eef19347b52674288aa6b607d2276fc48417e",
+   "sha": "348370d6d3552bb035c357967e52c555cee961f75401992ae9e2749ab8399569",
    "title": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html",
    "mode": "tekst",
    "result": {
@@ -13663,7 +13819,7 @@
     "sezon": "2025/2026",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-02"
   },
   "https://www.celestynow.pl/aktualnosci-lista-strona-2.html": {
    "sha": "62a619b79af515a48faf26ed90058a62926e77d60b7cca67b050c72dc8494022",
@@ -13679,7 +13835,7 @@
    "checked": "2026-12-31"
   },
   "https://www.celestynow.pl/aktualnosci-lista-strona-4.html": {
-   "sha": "8508bf81ce0fafca81d27805b14010fb4f38cf59cf7e7df805ff2556d79378ce",
+   "sha": "b9301d3a33421b65754daa9d3879b607ff245c26693d6169892a14a3a6baac8d",
    "title": "https://www.celestynow.pl/aktualnosci-lista-strona-4.html",
    "mode": "tekst",
    "result": {
@@ -13689,7 +13845,7 @@
     "sezon": "2026/2027",
     "polowania": []
    },
-   "checked": "2026-12-31"
+   "checked": "2027-01-02"
   },
   "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1289/text/Skan_2025_05_22_12_22_15_180.pdf": {
    "sha": "1da1e6ea412f33de27e6148162bba036598eaca9557af314cd5d56598b791b23",
@@ -13703,6 +13859,45 @@
     "polowania": []
    },
    "checked": "2026-12-31"
+  },
+  "https://www.celestynow.pl/aktualnosci-lista-strona-3.html": {
+   "sha": "6f133e41db4f93af382f56c492549ac3ecb98dff74fd566cafe3dc977e3c5e05",
+   "title": "https://www.celestynow.pl/aktualnosci-lista-strona-3.html",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": "2026/2027",
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.celestynow.pl/aktualnosci-lista-strona-27.html": {
+   "sha": "a24c7ddc17bb9ab2aa8f8feadb287035a46c7a26cf5d77a9a581ecff2a96af5d",
+   "title": "https://www.celestynow.pl/aktualnosci-lista-strona-27.html",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": []
+   },
+   "checked": "2027-01-02"
+  },
+  "https://www.celestynow.pl/aktualnosc-1441-polowania_zbiorowe.html": {
+   "sha": "0126066b4160d755e2354d91a37812a02f337d97c7f79e3970a908d6b5e38eb9",
+   "title": "https://www.celestynow.pl/aktualnosc-1441-polowania_zbiorowe.html",
+   "mode": "tekst",
+   "result": {
+    "typ_dokumentu": "inne",
+    "kolo": null,
+    "obwod": null,
+    "sezon": "2025/2026",
+    "polowania": []
+   },
+   "checked": "2027-01-02"
   }
  },
  "wierzbica-powiat-chelmski": {
@@ -14327,7 +14522,7 @@
  },
  "ruda-huta": {
   "https://ruda-huta.pl/?action=print_pdf&id=12443": {
-   "sha": "ef19dd2167bb869a70c567921e6d0ffc6c9175a9a4d44ade84a9e197bd8f7d29",
+   "sha": "5a9c91b0ad148e2c268b1f153243e94ccdc17751c1952817ef6de95b6554c285",
    "title": "Pobierz PDF",
    "mode": "skan",
    "result": {
@@ -14335,9 +14530,10 @@
     "kolo": "Koło Łowieckie Nr 23 Szarak w Chełmie",
     "obwod": null,
     "sezon": "2024/2025",
-    "polowania": []
+    "polowania": [],
+    "uwaga": "Dokument zawiera tylko tytuł i informację, że plan polowań jest w załączniku. Załącznik nie jest widoczny, więc w dokumencie nie ma żadnych terminów polowań."
    },
-   "checked": "2026-12-28"
+   "checked": "2027-01-02"
   },
   "https://ruda-huta.pl/wp-content/uploads/2018/10/2018_10_12_obwieszczenie_polowania_53_bazant.pdf": {
    "sha": "9eec173f25f57db9d6b2c6538a9947adf93441a53f5fc32b8ee50e4cfd068fd0",
@@ -14372,7 +14568,7 @@
    "checked": "2026-12-25"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=1747": {
-   "sha": "b5c74552a1112fa85e08a7e0a96d6c2e197fcf7449f5b40d00101dd46bef7fe8",
+   "sha": "8a8fcd13565ff70ee9433bba3bbbd7197b1993b12609ed9af1db32f872bba476",
    "title": "Pobierz PDF",
    "mode": "tekst",
    "result": {
@@ -14382,10 +14578,10 @@
     "sezon": "2018/2019",
     "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2027-01-02"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=12448": {
-   "sha": "da1bf1721b30581b04fc6ceef71ccfe890a32baed93c9e0e6c7317a0e264e36b",
+   "sha": "46079773fd25c91ff3774376d2bbd6be99349f7640a44852f52c33e44ecb3162",
    "title": "Pobierz PDF",
    "mode": "skan",
    "result": {
@@ -14395,10 +14591,10 @@
     "sezon": "2024/2025",
     "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2027-01-02"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=12446": {
-   "sha": "56e619de6cfcf8da1f02c3d494ea5898df770ff10e61dbd0cb48b3064e577cf1",
+   "sha": "c18ae391b60b7bbc741bbefcac07a45e9cf6d3426926d5b1849ce3aa9e8004d6",
    "title": "Pobierz PDF",
    "mode": "skan",
    "result": {
@@ -14408,10 +14604,10 @@
     "sezon": "2024/2025",
     "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2027-01-02"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=12441": {
-   "sha": "c3d4e1404a53015c72bd2fd96d00cc178e25c1dc8f56615955bd0f97237835a4",
+   "sha": "b368649cdab1139cdf1eb7f69815b288c7c97eb7982749a07e214a46474e7237",
    "title": "Pobierz PDF",
    "mode": "skan",
    "result": {
@@ -14421,10 +14617,10 @@
     "sezon": "2024/2025",
     "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2027-01-02"
   },
   "https://ruda-huta.pl/?action=print_pdf&id=12151": {
-   "sha": "3838d0e04c700a30e6e2ecc435026c1e4504e997137514b21d1f09c64e09dbc5",
+   "sha": "6ac2326b6a7e1d1ad343e998c6132512ec322440ebe689939893169137d12243",
    "title": "Pobierz PDF",
    "mode": "tekst",
    "result": {
@@ -14432,10 +14628,9 @@
     "kolo": null,
     "obwod": null,
     "sezon": "2023/2024",
-    "polowania": [],
-    "uwaga": "Dokument zawiera jedynie tytuły dwóch planów polowań zbiorowych na sezon 2023/2024 (Koło Łowieckie Nr 85 SOKÓŁ w Chełmie oraz Koło Łowieckie Nr 23 Szarak w Chełmie). Właściwe plany (daty, godziny, miejsca) nie znajdują się w treści, prawdopodobnie są w załącznikach, więc nie podano żadnych terminów polowań. Pole \"kolo\" najwyższego poziomu ustawiono na null, bo w dokumencie są dwa koła."
+    "polowania": []
    },
-   "checked": "2026-12-28"
+   "checked": "2027-01-02"
   },
   "https://ruda-huta.pl/wp-content/uploads/2021/07/2021_07_05_obwieszczenie.pdf": {
    "sha": "5bb380152faae03bb5e1560b3de8fc32fe58d726365031e8bf7e46368ee79c79",

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:50:19Z",
+ "generated": "2027-01-02T05:34:40Z",
  "gminy": {
   "minsk-mazowiecki": {
    "name": "Mińsk Mazowiecki (gmina)",
@@ -63,10 +63,10 @@
    "status": "ok",
    "docs": {
     "found": 664,
-    "read": 251,
-    "empty": 223,
+    "read": 263,
+    "empty": 235,
     "reasons": {
-     "kolejka": 394,
+     "kolejka": 382,
      "nie_pdf": 19
     }
    },
@@ -1589,6 +1589,78 @@
      "url": "https://www.minskmazowiecki.pl/plik,15858,obwieszczenie-o-licytacji-nieruchomosci.pdf",
      "title": "OBWIESZCZENIE O LICYTACJI NIERUCHOMOŚCI (PDF)",
      "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15798,obwieszczenie-o-przesunieciu-terminu-zalatwienia-sprawy-dotyczacej-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-przedsiewziecia-pn-punkt-zbierania-odpadow-metali-zelaznych-i-niezelaznych-na-wydzielonej-czesci-dzialki-ewidencyjnej.pdf",
+     "title": "Obwieszczenie o  przesunięciu terminu załatwienia sprawy dotyczącej wydania decyzji o środowiskowych uwarunkowaniach dla przedsięwzięcia pn. ,,Punkt zbierania odpadów metali żelaznych i nieżelaznych na wydzielonej części działki ewidencyjnej numer 656/51 obręb Stojadła\" (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15797,obwieszczenie-o-wydaniu-decyzji-wraz-z-trescia-decyzji-na-realizacje-przedsiewziecia-pn-budowa-sieci-kanalizacji-sanitarnej-w-miejscowosci-brzoze-w-gminie-minsk-mazowiecki.pdf",
+     "title": "Obwieszczenie o wydaniu decyzji wraz z treścią decyzji na realizację przedsięwzięcia pn. ,,Budowa sieci kanalizacji sanitarnej w miejscowości Brzóze w Gminie Mińsk Mazowiecki\" (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15787,obwieszczenie-z-dnia-20-sierpnia-2024r-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-budowe-ulicy-spacerowej-w-targowce.pdf",
+     "title": "OBWIESZCZENIE z dnia 20 sierpnia 2024r. o wszczęciu postępowania w sprawie wydania decyzji o zezwoleniu na realizację inwestycji drogowej „budowę ulicy Spacerowej w Targówce” (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15765,obwieszczenie-marszalka-wojewodztwa-mazoowieckiego.pdf",
+     "title": "Obwieszczenie Marszałka Województwa Mazoowieckiego (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15749,obwieszczenie-o-zebraniu-materialu-dowodowego-przed-wydaniem-decyzji-dla-zadania-wylesienie-majace-na-celu-zmiane-sposobu-uzytkowania-terenu-polegajace-na-wycieciu-drzew-na-czesci-dzialki-38-1-w-miejscowosci-anielew-gm-minsk-mazowiecki-dla.pdf",
+     "title": "Obwieszczenie o zebraniu materiału dowodowego przed wydaniem decyzji  dla zadania „ Wylesienie mające na celu zmianę sposobu użytkowania terenu polegające na wycięciu drzew na części działki 38/1 w miejscowości Anielew, gm. Mińsk Mazowiecki dla potrzeb budowy 2 domów jednorodzinnych z poddaszem użytkowym, z dwustanowiskowym garażem w bryle budynku, szczelnym szambem lub przydomową oczyszczalnią ścieków\" (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15730,obwieszczenie-w-spr-pozwolen-wodnoprawnych-na-wykonanie-przebudowe-i-likwidacje-urzadzenia-wodnego-tj-rowu-przydroznego-na-dzialkach-o-nr-ew-65-60-3-61-62-1-62-2-63-64-100-101-102-i-103-obreb-wolka-minska-oraz-na-dzialce-o-nr-353-1-obreb.pdf",
+     "title": "Obwieszczenie w spr. pozwoleń wodnoprawnych na wykonanie, przebudowę i likwidacje urządzenia wodnego, tj. rowu przydrożnego na działkach o nr ew. 65, 60/3,61, 62/1, 62/2, 63, 64,100, 101, 102 i 103 obręb Wólka Mińska oraz na działce o nr 353/1 obręb Karolina, gmina Mińsk Mazowiecki (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15622,obwieszczenie-o-wydaniu-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-montaz-zbiornika-na-adblue-wraz-z-dystrybutorem-na-istniejacej-stacji-paliw-circle-kw-grebiszewie-na-dzialkach-ewid-nr-144-2-143-obreb-grebiszew-ul-kolbielska.pdf",
+     "title": "Obwieszczenie o wydaniu decyzji o środowiskowych uwarunkowaniach dla zadania  ,,Montaż zbiornika na AdBlue wraz z dystrybutorem na istniejącej stacji paliw Circle Kw Grębiszewie, na działkach ewid. nr 144/2, 143, obręb Grębiszew, ul. Kołbielska\". (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15489,obwieszczenie-o-wystapieniu-o-opinie-w-postepowaniu-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-przebudowie-nadbudowie-oraz-zmianie-sposobu-uzytkowania-zespolu-budynkow-produkcyjno-magazynowych-z.pdf",
+     "title": "Obwieszczenie o wystąpieniu o opinię w postępowaniu w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na przebudowie, nadbudowie oraz zmianie sposobu użytkowania zespołu budynków produkcyjno-magazynowych z częścią biurowo-socjalną wraz z rozbudową o budynek produkcyjno-magazynowy z częścią biurowo-socjalną (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15488,obwieszczenie-o-wszczeciu-postepowania-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-przebudowie-nadbudowie-oraz-zmianie-sposobu-uzytkowania-zespolu-budynkow-produkcyjno-magazynowych-z-czescia-biurowo.pdf",
+     "title": "Obwieszczenie o wszczęciu postępowania sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na przebudowie, nadbudowie oraz zmianie sposobu użytkowania zespołu budynków produkcyjno-magazynowych z częścią biurowo-socjalną wraz z rozbudową o budynek produkcyjno-magazynowy z częścią biurowo-socjalną (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15482,obwieszczenie-o-zawieszeniu-postepowania-w-sprawie-wydania-decyzji-o-srodowiskowych-uwarunkowaniach-dla-zadania-polegajacego-na-wymianie-na-dwa-podziemne-zbiorniki-paliw-plynnych-i-zbiornika-na-gaz-lpg-na-terenie-istniejacej-stacji-paliw-na.pdf",
+     "title": "Obwieszczenie o zawieszeniu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla zadania polegającego na wymianie na dwa podziemne zbiorniki paliw płynnych i zbiornika na gaz LPG na terenie istniejącej Stacji Paliw na działkach o numerach ewidencyjnych 2/1, 2/3, 3/5 w miejscowości Maliszew (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15481,obwieszczenie-o-wystapieniu-o-uzgodnienie-warunkow-realizacji-przedsiewziecia-pn-wylesienie-majace-na-celu-zmiane-sposobu-uzytkowania-terenu-polegajace-na-wycieciu-drzew-na-czesci-dzialki-38-1-w-miejscowosci-anielew-gm-minsk-mazowiecki-dla.pdf",
+     "title": "Obwieszczenie o wystąpieniu o uzgodnienie warunków realizacji przedsięwzięcia pn.  ,,Wylesienie mające na celu zmianę sposobu użytkowania terenu polegające na wycięciu drzew na części działki 38/1 w miejscowości Anielew, gm. Mińsk mazowiecki dla potrzeb budowy 2 domów jednorodzinnych z poddaszem użytkowym, z dwustanowiskowym garażem w bryle\", (PDF)",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.minskmazowiecki.pl/plik,15480,obwieszczenie-o-przeprowadzeniu-oceny-oddzialywania-na-srodowisko-dla-zadania-wylesienie-majace-na-celu-zmiane-sposobu-uzytkowania-terenu-polegajace-na-wycieciu-drzew-na-czesci-dzialki-38-1-w-miejscowosci-anielew-gm-minsk-mazowiecki-dla.pdf",
+     "title": "Obwieszczenie o przeprowadzeniu oceny oddziaływania na środowisko dla  zadania ,,Wylesienie mające na celu zmianę sposobu użytkowania terenu polegające na wycięciu drzew na części działki 38/1 w miejscowości Anielew, gm. Mińsk mazowiecki dla potrzeb budowy 2 domów jednorodzinnych z poddaszem użytkowym, z dwustanowiskowym garażem w bryle\", (PDF)",
+     "checked": "2027-01-02",
      "mode": "tekst"
     }
    ],
@@ -4029,31 +4101,31 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21930,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-im-J-Ejsmonda-w-Olszt.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21996,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/22966,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-quotWrzosquot-Olsztyn.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
@@ -4077,7 +4149,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
      "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21995,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-BOR-w-Wipsowie-obwod-.print",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
@@ -4095,7 +4167,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
      "title": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21999,Plan-polowan-zbiorowych-w-sezonie-2026-2027-Kolo-Lowieckie-Wrzos-Lidzbark-Warmin.print",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
@@ -4107,7 +4179,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17437,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowiecki-nr-54-Knieja-Olsztyn.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
@@ -4119,7 +4191,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17633,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-quotWrzosquot-Lidzbar.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
@@ -4137,7 +4209,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/17695,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-lowieckie-nr-59-w-Olsztynie-im-.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
@@ -4149,7 +4221,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/18492,Plan-polowan-zbiorowych-w-sezonie-2025-2026-Kolo-Lowieckie-Wrzos-w-Olsztynie-obw.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
@@ -4161,7 +4233,7 @@
     {
      "url": "https://bip.jeziorany.com.pl/gj/ochrona-srodowiska/plany-polowan-zbiorowych/21837,Plan-polowan-zbiorowych-KOLA-LOWIECKIEGO-KNIEJA-OLSZTYN-w-sezonie-lowieckim-2026.pdf",
      "title": "Generuj PDF z tej stronie",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     }
    ],
@@ -4779,203 +4851,411 @@
    "lon": 20.7902,
    "geo": "Miejska Wieś, gmina Jeziorany, powiat olsztyński, województwo warmińsko-mazurskie, 11-320, Polska"
   },
-  "krzywcza": {
-   "name": "Krzywcza",
+  "celestynow": {
+   "name": "Celestynów",
    "start": [
-    "https://krzywcza.pl/",
-    "https://bip.krzywcza.pl/"
+    "https://www.celestynow.pl/strona-3344-lowiectwo.html",
+    "https://www.celestynow.pl/aktualnosc-1670-plan_polowan.html"
    ],
-   "unread": [],
-   "added": "2026-12-30",
-   "first_data": null,
+   "unread": [
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/świerk%202026%20i%202027.pdf",
+     "title": "Koło Łowieckie Nr 244 \"Świerk\" Plan łowiecki KŁ Świerk na 2026/2027",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/terminy%20polowan%20zbiorowych%20celestynów%20Bażant.pdf",
+     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\" plan polowań Koła Łowieckiego Bażant",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20Drop%2026-27%20417.pdf",
+     "title": "Koło Łowieckie Nr 103 „Drop” Plan polowań",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20zbiorowych%20DROP%20obw%20417_1.pdf",
+     "title": "Koło Łowieckie Nr 103 „Drop”",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Polowania%20bażant.pdf",
+     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\"",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20417.pdf",
+     "title": "Koło Łowieckie Nr 103 „Drop” Plan polowań Drop",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/PlanPolowanZbiorowych(27)Świerk.pdf",
+     "title": "Koło Łowieckie Nr 244 \"Świerk\" Plan polowań koło Świerk",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://cms.celestynow.maxus.pl//upload/plan%C5%82owiecki20202012.pdf",
+     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\"",
+     "reason": "blad_pobierania"
+    },
+    {
+     "url": "https://www.celestynow.pl/uploads/pub/strony/strona_3343/text/OBWIESZCZENIE%20skład%20KO.pdf",
+     "title": "Obwieszczenie o powołaniu Komisji Okręgowej Obwieszczenie o składzie KO",
+     "reason": "zablokowane"
+    }
+   ],
+   "added": "2026-12-24",
+   "first_data": "2026-12-24",
    "status": "ok",
    "docs": {
-    "found": 29,
-    "read": 29,
-    "empty": 29,
+    "found": 24,
+    "read": 15,
+    "empty": 14,
+    "reasons": {
+     "blad_pobierania": 8,
+     "zablokowane": 1
+    }
+   },
+   "pages": [
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1670-plan_polowan.html"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html"
+    }
+   ],
+   "blocked": [
+    "https://www.celestynow.pl/uploads/pub/strony/strona_3343/text/OBWIESZCZENIE%20skład%20KO.pdf"
+   ],
+   "fallback_for": "karczew",
+   "latest": "2025-01-18",
+   "sources": [
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\" plan koła Bażant",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1377/text/skan%20obwieszczenia.pdf",
+     "title": "Treść obwieszczenia",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1524/text/ZMIANA%20GODZINY%20DYSKUSJI.pdf",
+     "title": "Obwieszczenie Wójta Gminy Celestynów o zmianie godziny dyskusji publicznej zorganizowanej w związku z wyłożeniem do publicznego wglądu projektu miejscowego planu zagospodarowania przestrzennego dla częśći miejscowości Lasek, gm. Celestynów.",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1375/text/OBWIESZCZENIE_2.pdf",
+     "title": "Ogłoszenie Sądu Rejonowego w Piasecznie w sprawie z wniosku Polskich Sieci Elektroenergetycznych SA o wydaniu zezwolenia na złożenie przedmiotu świadczenia  do depozytu sądowego tytułem odszkodowania za ograniczenie sposobu korzystania z nieruchomości w miejscowości Tabor. (Sygn. akt I Ns 513/25)",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1374/text/Obwieszczenie_1.pdf",
+     "title": "Ogłoszenie Sądu Rejonowego w Piasecznie w sprawie z wniosku Polskich Sieci Elektroenergetycznych SA o wydaniu zezwolenia na złożenie przedmiotu świadczenia  do depozytu sądowego tytułem odszkodowania za ograniczenie sposobu korzystania z nieruchomości w miejscowości Tabor. (Sygn. akt I Ns 351/25)",
+     "checked": "2026-12-24",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/strona-3321-ekologia.html",
+     "title": "https://www.celestynow.pl/strona-3321-ekologia.html",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
+     "title": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
+     "title": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosci-31-zdrowie.html",
+     "title": "https://www.celestynow.pl/aktualnosci-31-zdrowie.html",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html",
+     "title": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosci-lista-strona-4.html",
+     "title": "https://www.celestynow.pl/aktualnosci-lista-strona-4.html",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1289/text/Skan_2025_05_22_12_22_15_180.pdf",
+     "title": "Tekst obwieszczenia",
+     "checked": "2026-12-31",
+     "mode": "skan"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosci-lista-strona-3.html",
+     "title": "https://www.celestynow.pl/aktualnosci-lista-strona-3.html",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosci-lista-strona-27.html",
+     "title": "https://www.celestynow.pl/aktualnosci-lista-strona-27.html",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://www.celestynow.pl/aktualnosc-1441-polowania_zbiorowe.html",
+     "title": "https://www.celestynow.pl/aktualnosc-1441-polowania_zbiorowe.html",
+     "checked": "2027-01-02",
+     "mode": "tekst"
+    }
+   ],
+   "hunts": [
+    {
+     "data": "2023-12-01",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "niska",
+     "uwaga": "W dokumencie wpisano rok 2023 (1.12.2023r.), co nie zgadza się z sezonem 2024/2025. Może to być błąd w dokumencie, ale podano datę dokładnie tak, jak jest zapisana. Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Jacek Bober.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-10-20",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Cieślak.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-10-26",
+     "godziny": "7:30",
+     "miejsce": "Cezaryn",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Michał Ragus. W uwagach: Hubertus Nadwiślański.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-11-03",
+     "godziny": "6:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Krzysztof Stoń. W uwagach: Hubertus WKŁ 194 Bażant. Godzina 6:30 jest wyróżniona pogrubieniem.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-11-10",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Grzegorz Kępa.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-11-17",
+     "godziny": "7:30",
+     "miejsce": "Parking leśny przy S17",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Łukasz Krzemiński.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-11-24",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Grządka.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-12-08",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Artur Bajerowski.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-12-22",
+     "godziny": "7:30",
+     "miejsce": "Parking leśny przy S17",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Kacper Siwik. W uwagach: Polowanie Wigilijne.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2024-12-29",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Maciej Niezgoda.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-01-05",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Cieślak.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-01-12",
+     "godziny": "7:30",
+     "miejsce": "Parking leśny przy S17",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "389",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Piotr Konowrocki.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    },
+    {
+     "data": "2025-01-18",
+     "godziny": "7:30",
+     "miejsce": "Stasin",
+     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
+     "obwod": "106, 480",
+     "pewnosc": "wysoka",
+     "uwaga": "Zwierzyna: lis, bażant. Prowadzący: Krzysztof Stoń.",
+     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
+     "sezon": "2024/2025",
+     "odczyt": "skan"
+    }
+   ]
+  },
+  "sawin": {
+   "name": "Sawin (w tym Bachus)",
+   "start": [
+    "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2"
+   ],
+   "unread": [],
+   "added": "0000-00-00",
+   "first_data": "0000-00-00",
+   "status": "blad_pobierania",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
     "reasons": {}
    },
    "pages": [],
    "blocked": [],
-   "fallback_for": "bircza",
+   "fallback_for": null,
    "latest": "",
-   "sources": [
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/07/Obwieszczenie-RP.ZUZ_.4210.1.180.2026.MH_.pdf",
-     "title": "Obwieszczenie RP.ZUZ.4210.1.180.2026.MH            .pdf                        \n          \n          79,90 KB",
-     "checked": "2026-12-30",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/09/Obwieszczenie-z-dnia-10-wrzesnia-2026-r.pdf",
-     "title": "Obwieszczenie z dnia 10 września 2026 r            .pdf                        \n          \n          159,46 KB",
-     "checked": "2026-12-30",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/09/obwieszczenie-o-wydaniu-postanowienia-o-koniecznosci-oos.pdf",
-     "title": "obwieszczenie o wydaniu postanowienia o koniecznosci oos            .pdf                        \n          \n          398,07 KB",
-     "checked": "2026-12-30",
-     "mode": "skan"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/09/obwieszczeniu-o-wydaniu-postanowienia-o-zawieszeniu.pdf",
-     "title": "obwieszczeniu o wydaniu postanowienia o zawieszeniu            .pdf                        \n          \n          270,59 KB",
-     "checked": "2026-12-30",
-     "mode": "skan"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/10/Obwieszczenie_RP.ZUZ_.4210.1.364.2026.SD_.pdf",
-     "title": "Obwieszczenie_RP.ZUZ.4210.1.364.2026.SD            .pdf                        \n          \n          56,69 KB",
-     "checked": "2026-12-30",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/10/Obwieszczenie-z-dnia-20.10.2026-r.pdf",
-     "title": "Obwieszczenie z dnia 20.10.2026 r.            .pdf                        \n          \n          111,58 KB",
-     "checked": "2026-12-30",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/11/Obwieszczenie-ZPIOS.602.1.2026.GKO_.pdf",
-     "title": "Obwieszczenie ZPIOŚ.602.1.2026.GKO            .pdf                        \n          \n          635,21 KB",
-     "checked": "2026-12-30",
-     "mode": "skan"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/11/Obwieszczenie_o_wydaniu_decyzji_znak_RP.ZUZ_.4210.1.364.2026.SD_.pdf",
-     "title": "Pobierz",
-     "checked": "2026-12-30",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/12/Obwieszczenie-2.pdf",
-     "title": "Obwieszczenie            .pdf                        \n          \n          391,07 KB",
-     "checked": "2026-12-30",
-     "mode": "skan"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/12/obwieszczenie.pdf",
-     "title": "obwieszczenie            .pdf                        \n          \n          355,74 KB",
-     "checked": "2026-12-30",
-     "mode": "skan"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/04/OBW-240426-01-00-Obwieszczenie-RDOS-WOOS.442.2.2024.AW_.6.pdf",
-     "title": "Pobierz",
-     "checked": "2026-12-30",
-     "mode": "skan"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/04/OBW-240426-01-01-Zalacznik-do-Obwieszczenia-WOOS.442.2.2024.AW_.6-RDOS.pdf",
-     "title": "OBW-240426-01 – 01-Załącznik-do-Obwieszczenia-WOOŚ.442.2.2024.AW.6-RDOŚ            .pdf                        \n          \n          285,05 KB",
-     "checked": "2026-12-30",
-     "mode": "skan"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/04/OBW-240426-01-02-Zalacznik-do-Obwieszczenia-WOOS.442.2.2024.AW_.6-RDOS.pdf",
-     "title": "OBW-240426-01 – 02-Załącznik-do-Obwieszczenia-WOOŚ.442.2.2024.AW.6-RDOŚ            .pdf                        \n          \n          298,92 KB",
-     "checked": "2026-12-31",
-     "mode": "skan"
-    },
-    {
-     "url": "https://krzywcza.pl/wp-content/uploads/2026/11/Obwieszczenie_o_wydaniu_decyzji_znak_RP.ZUZ_.4210.1.364.2026.SD_.pdf",
-     "title": "Pobierz",
-     "checked": "2026-12-31",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://krzywcza.pl/wp-content/uploads/2025/12/Obwieszczenie-o-wynikach-Srednia.pdf",
-     "title": "Pobierz",
-     "checked": "2026-12-31",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://krzywcza.pl/wp-content/uploads/2025/11/Obwieszczenie-Informacja-o-terminach-i-sposobie-zglaszania-kandydatur-w-wyborach.pdf",
-     "title": "Pobierz",
-     "checked": "2026-12-31",
-     "mode": "skan"
-    },
-    {
-     "url": "https://krzywcza.pl/wp-content/uploads/2025/11/Obwieszczenie-Informacja-o-terminie-i-miejscu-glosowania-w-wyborach-soltysa-Sredniej.pdf",
-     "title": "Pobierz",
-     "checked": "2026-12-31",
-     "mode": "skan"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.01-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Babice            .pdf                        \n          \n          188,79 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.02-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Bachów            .pdf                        \n          \n          189,57 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.03-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Chyrzyna            .pdf                        \n          \n          189,26 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.04-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Krzywcza            .pdf                        \n          \n          189,48 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.05-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Kupna            .pdf                        \n          \n          189,31 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.06-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Reczpol            .pdf                        \n          \n          188,95 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.07-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Ruszelczyce            .pdf                        \n          \n          190,77 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.08-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Skopów            .pdf                        \n          \n          189,89 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.09-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Średnia            .pdf                        \n          \n          189,72 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.10-Obwieszczenie-o-wyborze.pdf",
-     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Wola Krzywiecka            .pdf                        \n          \n          189,64 KB",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://krzywcza.pl/wp-content/uploads/2023/08/Obwieszczenie-Wojewody-z-dn.-18.08.2023.pdf",
-     "title": "Pobierz",
-     "checked": "2027-01-01",
-     "mode": "skan"
-    },
-    {
-     "url": "https://krzywcza.pl/wp-content/uploads/2022/03/OBW-220331-01-ObwieszczenieWG.pdf",
-     "title": "Pobierz",
-     "checked": "2027-01-01",
-     "mode": "skan"
-    }
+   "sources": [],
+   "hunts": [],
+   "neighbors": {
+    "powiat": "chełmski",
+    "ids": [
+     "chelm-gmina-wiejska",
+     "ruda-huta",
+     "wierzbica-powiat-chelmski"
+    ]
+   },
+   "lat": 51.2724,
+   "lon": 23.4367,
+   "geo": "Sawin, gmina Sawin, powiat chełmski, województwo lubelskie, 22-107, Polska"
+  },
+  "bachus": {
+   "name": "Bachus",
+   "start": [
+    "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2",
+    "https://samorzad.gov.pl/web/gmina-sawin/strona-glowna",
+    "https://ugsawin.bip.lubelskie.pl/?id=6",
+    "https://ugsawin.bip.gov.pl/",
+    "http://sawin.pl/urzad-gminy.html"
    ],
-   "hunts": []
+   "unread": [],
+   "added": "0000-00-00",
+   "first_data": "0000-00-00",
+   "status": "zablokowane",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [
+    "https://ugsawin.bip.lubelskie.pl/?id=6",
+    "https://ugsawin.bip.gov.pl/",
+    "https://ugsawin.bip.lubelskie.pl/sitemap.xml"
+   ],
+   "fallback_for": null,
+   "latest": "",
+   "sources": [],
+   "hunts": [],
+   "neighbors": {
+    "powiat": "chełmski",
+    "ids": [
+     "hansk",
+     "wierzbica",
+     "wola-uhruska"
+    ]
+   },
+   "lat": 51.3167,
+   "lon": 23.4,
+   "geo": "Bachus, gmina Sawin, powiat chełmski, województwo lubelskie, Polska"
   },
   "karczew": {
    "name": "Karczew",
@@ -5144,6 +5424,30 @@
    "sources": [],
    "hunts": []
   },
+  "wierzbica-powiat-chelmski": {
+   "name": "Wierzbica (powiat chełmski)",
+   "start": [
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025",
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-na-sezon-lowiecki-20222023"
+   ],
+   "unread": [],
+   "added": "2026-12-25",
+   "first_data": "2026-12-28",
+   "status": "blad_pobierania",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [],
+   "fallback_for": "sawin",
+   "latest": "",
+   "sources": [],
+   "hunts": []
+  },
   "hansk": {
    "name": "Hańsk",
    "start": [],
@@ -5153,6 +5457,29 @@
    "fallback_for": "bachus",
    "added": "2026-12-26",
    "first_data": null
+  },
+  "wierzbica": {
+   "name": "Wierzbica",
+   "start": [
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
+    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025"
+   ],
+   "unread": [],
+   "added": "2026-12-26",
+   "first_data": "2026-12-29",
+   "status": "blad_pobierania",
+   "docs": {
+    "found": 0,
+    "read": 0,
+    "empty": 0,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [],
+   "fallback_for": "bachus",
+   "latest": "",
+   "sources": [],
+   "hunts": []
   },
   "fredropol": {
    "name": "Fredropol",
@@ -5291,7 +5618,7 @@
     {
      "url": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
      "title": "https://ceglow.pl/aktualnosci/288-polowanie-zbiorowe-na-terenie-obwodu-377.html",
-     "checked": "2027-01-01",
+     "checked": "2027-01-02",
      "mode": "tekst"
     }
    ],
@@ -5359,7 +5686,7 @@
     {
      "data": "2025-01-12",
      "godziny": "7.00-15.30",
-     "miejsce": "obwód 377",
+     "miejsce": null,
      "kolo": null,
      "obwod": "377",
      "pewnosc": "wysoka",
@@ -5383,7 +5710,7 @@
     {
      "data": "2025-01-19",
      "godziny": "7.00-15.30",
-     "miejsce": "obwód 377",
+     "miejsce": null,
      "kolo": null,
      "obwod": "377",
      "pewnosc": "wysoka",
@@ -5900,39 +6227,6 @@
    "lat": 52.147,
    "lon": 21.7382,
    "geo": "Cegłów, gmina Cegłów, powiat miński, województwo mazowieckie, Polska"
-  },
-  "sawin": {
-   "name": "Sawin (w tym Bachus)",
-   "start": [
-    "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2"
-   ],
-   "unread": [],
-   "added": "0000-00-00",
-   "first_data": "0000-00-00",
-   "status": "blad_pobierania",
-   "docs": {
-    "found": 0,
-    "read": 0,
-    "empty": 0,
-    "reasons": {}
-   },
-   "pages": [],
-   "blocked": [],
-   "fallback_for": null,
-   "latest": "",
-   "sources": [],
-   "hunts": [],
-   "neighbors": {
-    "powiat": "chełmski",
-    "ids": [
-     "chelm-gmina-wiejska",
-     "ruda-huta",
-     "wierzbica-powiat-chelmski"
-    ]
-   },
-   "lat": 51.2724,
-   "lon": 23.4367,
-   "geo": "Sawin, gmina Sawin, powiat chełmski, województwo lubelskie, 22-107, Polska"
   },
   "halinow": {
    "name": "Halinów",
@@ -6506,47 +6800,6 @@
    "lon": 21.353,
    "geo": "Halinów, gmina Halinów, powiat miński, województwo mazowieckie, 05-074, Polska"
   },
-  "bachus": {
-   "name": "Bachus",
-   "start": [
-    "https://samorzad.gov.pl/web/gmina-sawin/plany-polowan2",
-    "https://samorzad.gov.pl/web/gmina-sawin/strona-glowna",
-    "https://ugsawin.bip.lubelskie.pl/?id=6",
-    "https://ugsawin.bip.gov.pl/",
-    "http://sawin.pl/urzad-gminy.html"
-   ],
-   "unread": [],
-   "added": "0000-00-00",
-   "first_data": "0000-00-00",
-   "status": "zablokowane",
-   "docs": {
-    "found": 0,
-    "read": 0,
-    "empty": 0,
-    "reasons": {}
-   },
-   "pages": [],
-   "blocked": [
-    "https://ugsawin.bip.lubelskie.pl/?id=6",
-    "https://ugsawin.bip.gov.pl/",
-    "https://ugsawin.bip.lubelskie.pl/sitemap.xml"
-   ],
-   "fallback_for": null,
-   "latest": "",
-   "sources": [],
-   "hunts": [],
-   "neighbors": {
-    "powiat": "chełmski",
-    "ids": [
-     "hansk",
-     "wierzbica",
-     "wola-uhruska"
-    ]
-   },
-   "lat": 51.3167,
-   "lon": 23.4,
-   "geo": "Bachus, gmina Sawin, powiat chełmski, województwo lubelskie, Polska"
-  },
   "otrebusy": {
    "name": "Otrębusy",
    "start": [
@@ -6672,10 +6925,7 @@
      "url": "https://gmina-hajnowka.pl/dla-mieszkancow/zycie-codzienne/bezpieczenstwo/3624-plan-polowan-zbiorowych-kola-lowieckie-zubr-w-hajnowce"
     },
     {
-     "url": "https://gmina-hajnowka.pl/dla-mieszkancow/zycie-codzienne/bezpieczenstwo/3632-plan-polowan-zbiorowych-sezonu-2025-26"
-    },
-    {
-     "url": "https://gmina-hajnowka.pl/dla-mieszkancow/zycie-codzienne/bezpieczenstwo/3632-plan-polowan-zbiorowych-sezonu-2025-26?tmpl=component&print=1&layout=default&page="
+     "url": "https://gmina-hajnowka.pl/dla-mieszkancow/zycie-codzienne/bezpieczenstwo/3624-plan-polowan-zbiorowych-kola-lowieckie-zubr-w-hajnowce?tmpl=component&print=1&layout=default&page="
     }
    ],
    "blocked": [],
@@ -7514,321 +7764,6 @@
      "zrodlo": "https://bip.barczewo.pl/download/attachment/6473/terminarz-polowan-zbiorowych-w-sezonie-lowieckim-20262027-w-kole-lowieckim-gluszec-w-olsztynie-prowadzonych-na-terenie-gminy-barczewopdf.pdf?v=1788250023",
      "sezon": "2026/2027",
      "odczyt": "tekst"
-    }
-   ]
-  },
-  "celestynow": {
-   "name": "Celestynów",
-   "start": [
-    "https://www.celestynow.pl/strona-3344-lowiectwo.html",
-    "https://www.celestynow.pl/aktualnosc-1670-plan_polowan.html"
-   ],
-   "unread": [
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/świerk%202026%20i%202027.pdf",
-     "title": "Koło Łowieckie Nr 244 \"Świerk\" Plan łowiecki KŁ Świerk na 2026/2027",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/terminy%20polowan%20zbiorowych%20celestynów%20Bażant.pdf",
-     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\" plan polowań Koła Łowieckiego Bażant",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20Drop%2026-27%20417.pdf",
-     "title": "Koło Łowieckie Nr 103 „Drop” Plan polowań",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20zbiorowych%20DROP%20obw%20417_1.pdf",
-     "title": "Koło Łowieckie Nr 103 „Drop”",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Polowania%20bażant.pdf",
-     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\"",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/Plan%20polowań%20417.pdf",
-     "title": "Koło Łowieckie Nr 103 „Drop” Plan polowań Drop",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/PlanPolowanZbiorowych(27)Świerk.pdf",
-     "title": "Koło Łowieckie Nr 244 \"Świerk\" Plan polowań koło Świerk",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://cms.celestynow.maxus.pl//upload/plan%C5%82owiecki20202012.pdf",
-     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\"",
-     "reason": "blad_pobierania"
-    },
-    {
-     "url": "https://www.celestynow.pl/uploads/pub/strony/strona_3343/text/OBWIESZCZENIE%20skład%20KO.pdf",
-     "title": "Obwieszczenie o powołaniu Komisji Okręgowej Obwieszczenie o składzie KO",
-     "reason": "zablokowane"
-    }
-   ],
-   "added": "2026-12-24",
-   "first_data": "2026-12-24",
-   "status": "ok",
-   "docs": {
-    "found": 24,
-    "read": 12,
-    "empty": 11,
-    "reasons": {
-     "blad_pobierania": 8,
-     "zablokowane": 1,
-     "kolejka": 3
-    }
-   },
-   "pages": [
-    {
-     "url": "https://www.celestynow.pl/aktualnosc-1670-plan_polowan.html"
-    },
-    {
-     "url": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html"
-    },
-    {
-     "url": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html"
-    }
-   ],
-   "blocked": [
-    "https://www.celestynow.pl/uploads/pub/strony/strona_3343/text/OBWIESZCZENIE%20skład%20KO.pdf"
-   ],
-   "fallback_for": "karczew",
-   "latest": "2025-01-18",
-   "sources": [
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "title": "Wojskowe Koło Łowieckie Nr 194 \"Bażant\" plan koła Bażant",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1377/text/skan%20obwieszczenia.pdf",
-     "title": "Treść obwieszczenia",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1524/text/ZMIANA%20GODZINY%20DYSKUSJI.pdf",
-     "title": "Obwieszczenie Wójta Gminy Celestynów o zmianie godziny dyskusji publicznej zorganizowanej w związku z wyłożeniem do publicznego wglądu projektu miejscowego planu zagospodarowania przestrzennego dla częśći miejscowości Lasek, gm. Celestynów.",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1375/text/OBWIESZCZENIE_2.pdf",
-     "title": "Ogłoszenie Sądu Rejonowego w Piasecznie w sprawie z wniosku Polskich Sieci Elektroenergetycznych SA o wydaniu zezwolenia na złożenie przedmiotu świadczenia  do depozytu sądowego tytułem odszkodowania za ograniczenie sposobu korzystania z nieruchomości w miejscowości Tabor. (Sygn. akt I Ns 513/25)",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1374/text/Obwieszczenie_1.pdf",
-     "title": "Ogłoszenie Sądu Rejonowego w Piasecznie w sprawie z wniosku Polskich Sieci Elektroenergetycznych SA o wydaniu zezwolenia na złożenie przedmiotu świadczenia  do depozytu sądowego tytułem odszkodowania za ograniczenie sposobu korzystania z nieruchomości w miejscowości Tabor. (Sygn. akt I Ns 351/25)",
-     "checked": "2026-12-24",
-     "mode": "skan"
-    },
-    {
-     "url": "https://www.celestynow.pl/strona-3321-ekologia.html",
-     "title": "https://www.celestynow.pl/strona-3321-ekologia.html",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
-     "title": "https://www.celestynow.pl/aktualnosci-30-bezpieczenstwo.html",
-     "checked": "2027-01-01",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
-     "title": "https://www.celestynow.pl/aktualnosc-1652-polowania_zbiorowe.html",
-     "checked": "2026-12-31",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://www.celestynow.pl/aktualnosci-31-zdrowie.html",
-     "title": "https://www.celestynow.pl/aktualnosci-31-zdrowie.html",
-     "checked": "2026-12-31",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html",
-     "title": "https://www.celestynow.pl/aktualnosc-1505-plan_polowan_zbiorowych_w_sezonie_2025.html",
-     "checked": "2026-12-31",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://www.celestynow.pl/aktualnosci-lista-strona-4.html",
-     "title": "https://www.celestynow.pl/aktualnosci-lista-strona-4.html",
-     "checked": "2026-12-31",
-     "mode": "tekst"
-    },
-    {
-     "url": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/news/news_1289/text/Skan_2025_05_22_12_22_15_180.pdf",
-     "title": "Tekst obwieszczenia",
-     "checked": "2026-12-31",
-     "mode": "skan"
-    }
-   ],
-   "hunts": [
-    {
-     "data": "2023-12-01",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "niska",
-     "uwaga": "W dokumencie wpisano rok 2023 (1.12.2023r.), co nie zgadza się z sezonem 2024/2025. Może to być błąd w dokumencie, ale podano datę dokładnie tak, jak jest zapisana. Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Jacek Bober.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-10-20",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Cieślak.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-10-26",
-     "godziny": "7:30",
-     "miejsce": "Cezaryn",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Michał Ragus. W uwagach: Hubertus Nadwiślański.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-11-03",
-     "godziny": "6:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Krzysztof Stoń. W uwagach: Hubertus WKŁ 194 Bażant. Godzina 6:30 jest wyróżniona pogrubieniem.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-11-10",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Grzegorz Kępa.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-11-17",
-     "godziny": "7:30",
-     "miejsce": "Parking leśny przy S17",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Łukasz Krzemiński.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-11-24",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Grządka.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-12-08",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Artur Bajerowski.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-12-22",
-     "godziny": "7:30",
-     "miejsce": "Parking leśny przy S17",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Kacper Siwik. W uwagach: Polowanie Wigilijne.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2024-12-29",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Maciej Niezgoda.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2025-01-05",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Sławomir Cieślak.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2025-01-12",
-     "godziny": "7:30",
-     "miejsce": "Parking leśny przy S17",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "389",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: jeleń, sarna, dzik, lis, bażant. Prowadzący: Piotr Konowrocki.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
-    },
-    {
-     "data": "2025-01-18",
-     "godziny": "7:30",
-     "miejsce": "Stasin",
-     "kolo": "Wojskowe Koło Łowieckie 194 Bażant",
-     "obwod": "106, 480",
-     "pewnosc": "wysoka",
-     "uwaga": "Zwierzyna: lis, bażant. Prowadzący: Krzysztof Stoń.",
-     "zrodlo": "https://www.celestynow.pl/celestynow_2024/web/uploads/pub/strony/strona_3344/text/out.pdf",
-     "sezon": "2024/2025",
-     "odczyt": "skan"
     }
    ]
   },
@@ -9348,7 +9283,7 @@
     {
      "url": "https://ruda-huta.pl/?action=print_pdf&id=12443",
      "title": "Pobierz PDF",
-     "checked": "2026-12-28",
+     "checked": "2027-01-02",
      "mode": "skan"
     },
     {
@@ -9360,31 +9295,31 @@
     {
      "url": "https://ruda-huta.pl/?action=print_pdf&id=1747",
      "title": "Pobierz PDF",
-     "checked": "2026-12-28",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
      "url": "https://ruda-huta.pl/?action=print_pdf&id=12448",
      "title": "Pobierz PDF",
-     "checked": "2026-12-28",
+     "checked": "2027-01-02",
      "mode": "skan"
     },
     {
      "url": "https://ruda-huta.pl/?action=print_pdf&id=12446",
      "title": "Pobierz PDF",
-     "checked": "2026-12-28",
+     "checked": "2027-01-02",
      "mode": "skan"
     },
     {
      "url": "https://ruda-huta.pl/?action=print_pdf&id=12441",
      "title": "Pobierz PDF",
-     "checked": "2026-12-28",
+     "checked": "2027-01-02",
      "mode": "skan"
     },
     {
      "url": "https://ruda-huta.pl/?action=print_pdf&id=12151",
      "title": "Pobierz PDF",
-     "checked": "2026-12-28",
+     "checked": "2027-01-02",
      "mode": "tekst"
     },
     {
@@ -9487,53 +9422,6 @@
     }
    ]
   },
-  "wierzbica-powiat-chelmski": {
-   "name": "Wierzbica (powiat chełmski)",
-   "start": [
-    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
-    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025",
-    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-na-sezon-lowiecki-20222023"
-   ],
-   "unread": [],
-   "added": "2026-12-25",
-   "first_data": "2026-12-28",
-   "status": "blad_pobierania",
-   "docs": {
-    "found": 0,
-    "read": 0,
-    "empty": 0,
-    "reasons": {}
-   },
-   "pages": [],
-   "blocked": [],
-   "fallback_for": "sawin",
-   "latest": "",
-   "sources": [],
-   "hunts": []
-  },
-  "wierzbica": {
-   "name": "Wierzbica",
-   "start": [
-    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-zbiorowych-w-sezonie-20252026-dla-kola-przepiorka-w-cycowie-zo-lublin",
-    "https://samorzad.gov.pl/web/gmina-wierzbica/plan-polowan-na-sezon-lowiecki-20242025"
-   ],
-   "unread": [],
-   "added": "2026-12-26",
-   "first_data": "2026-12-29",
-   "status": "blad_pobierania",
-   "docs": {
-    "found": 0,
-    "read": 0,
-    "empty": 0,
-    "reasons": {}
-   },
-   "pages": [],
-   "blocked": [],
-   "fallback_for": "bachus",
-   "latest": "",
-   "sources": [],
-   "hunts": []
-  },
   "wola-uhruska": {
    "name": "Wola Uhruska",
    "start": [
@@ -9630,6 +9518,204 @@
      "title": "Pobierz",
      "checked": "2026-12-26",
      "mode": "tekst"
+    }
+   ],
+   "hunts": []
+  },
+  "krzywcza": {
+   "name": "Krzywcza",
+   "start": [
+    "https://krzywcza.pl/",
+    "https://bip.krzywcza.pl/"
+   ],
+   "unread": [],
+   "added": "2026-12-30",
+   "first_data": null,
+   "status": "ok",
+   "docs": {
+    "found": 29,
+    "read": 29,
+    "empty": 29,
+    "reasons": {}
+   },
+   "pages": [],
+   "blocked": [],
+   "fallback_for": "bircza",
+   "latest": "",
+   "sources": [
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/07/Obwieszczenie-RP.ZUZ_.4210.1.180.2026.MH_.pdf",
+     "title": "Obwieszczenie RP.ZUZ.4210.1.180.2026.MH            .pdf                        \n          \n          79,90 KB",
+     "checked": "2026-12-30",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/09/Obwieszczenie-z-dnia-10-wrzesnia-2026-r.pdf",
+     "title": "Obwieszczenie z dnia 10 września 2026 r            .pdf                        \n          \n          159,46 KB",
+     "checked": "2026-12-30",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/09/obwieszczenie-o-wydaniu-postanowienia-o-koniecznosci-oos.pdf",
+     "title": "obwieszczenie o wydaniu postanowienia o koniecznosci oos            .pdf                        \n          \n          398,07 KB",
+     "checked": "2026-12-30",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/09/obwieszczeniu-o-wydaniu-postanowienia-o-zawieszeniu.pdf",
+     "title": "obwieszczeniu o wydaniu postanowienia o zawieszeniu            .pdf                        \n          \n          270,59 KB",
+     "checked": "2026-12-30",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/10/Obwieszczenie_RP.ZUZ_.4210.1.364.2026.SD_.pdf",
+     "title": "Obwieszczenie_RP.ZUZ.4210.1.364.2026.SD            .pdf                        \n          \n          56,69 KB",
+     "checked": "2026-12-30",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/10/Obwieszczenie-z-dnia-20.10.2026-r.pdf",
+     "title": "Obwieszczenie z dnia 20.10.2026 r.            .pdf                        \n          \n          111,58 KB",
+     "checked": "2026-12-30",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/11/Obwieszczenie-ZPIOS.602.1.2026.GKO_.pdf",
+     "title": "Obwieszczenie ZPIOŚ.602.1.2026.GKO            .pdf                        \n          \n          635,21 KB",
+     "checked": "2026-12-30",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/11/Obwieszczenie_o_wydaniu_decyzji_znak_RP.ZUZ_.4210.1.364.2026.SD_.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-30",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/12/Obwieszczenie-2.pdf",
+     "title": "Obwieszczenie            .pdf                        \n          \n          391,07 KB",
+     "checked": "2026-12-30",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2026/12/obwieszczenie.pdf",
+     "title": "obwieszczenie            .pdf                        \n          \n          355,74 KB",
+     "checked": "2026-12-30",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/04/OBW-240426-01-00-Obwieszczenie-RDOS-WOOS.442.2.2024.AW_.6.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-30",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/04/OBW-240426-01-01-Zalacznik-do-Obwieszczenia-WOOS.442.2.2024.AW_.6-RDOS.pdf",
+     "title": "OBW-240426-01 – 01-Załącznik-do-Obwieszczenia-WOOŚ.442.2.2024.AW.6-RDOŚ            .pdf                        \n          \n          285,05 KB",
+     "checked": "2026-12-30",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/04/OBW-240426-01-02-Zalacznik-do-Obwieszczenia-WOOS.442.2.2024.AW_.6-RDOS.pdf",
+     "title": "OBW-240426-01 – 02-Załącznik-do-Obwieszczenia-WOOŚ.442.2.2024.AW.6-RDOŚ            .pdf                        \n          \n          298,92 KB",
+     "checked": "2026-12-31",
+     "mode": "skan"
+    },
+    {
+     "url": "https://krzywcza.pl/wp-content/uploads/2026/11/Obwieszczenie_o_wydaniu_decyzji_znak_RP.ZUZ_.4210.1.364.2026.SD_.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-31",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://krzywcza.pl/wp-content/uploads/2025/12/Obwieszczenie-o-wynikach-Srednia.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-31",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://krzywcza.pl/wp-content/uploads/2025/11/Obwieszczenie-Informacja-o-terminach-i-sposobie-zglaszania-kandydatur-w-wyborach.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-31",
+     "mode": "skan"
+    },
+    {
+     "url": "https://krzywcza.pl/wp-content/uploads/2025/11/Obwieszczenie-Informacja-o-terminie-i-miejscu-glosowania-w-wyborach-soltysa-Sredniej.pdf",
+     "title": "Pobierz",
+     "checked": "2026-12-31",
+     "mode": "skan"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.01-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Babice            .pdf                        \n          \n          188,79 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.02-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Bachów            .pdf                        \n          \n          189,57 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.03-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Chyrzyna            .pdf                        \n          \n          189,26 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.04-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Krzywcza            .pdf                        \n          \n          189,48 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.05-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Kupna            .pdf                        \n          \n          189,31 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.06-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Reczpol            .pdf                        \n          \n          188,95 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.07-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Ruszelczyce            .pdf                        \n          \n          190,77 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.08-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Skopów            .pdf                        \n          \n          189,89 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.09-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Średnia            .pdf                        \n          \n          189,72 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://bip.krzywcza.pl/wp-content/uploads/2024/08/2024.08.25.6.10-Obwieszczenie-o-wyborze.pdf",
+     "title": "Obwieszczenie Wójta Gminy Krzywcza z dnia 26 sierpnia 2024 r. o wynikach wyborów Sołtysa wsi Wola Krzywiecka            .pdf                        \n          \n          189,64 KB",
+     "checked": "2027-01-01",
+     "mode": "tekst"
+    },
+    {
+     "url": "https://krzywcza.pl/wp-content/uploads/2023/08/Obwieszczenie-Wojewody-z-dn.-18.08.2023.pdf",
+     "title": "Pobierz",
+     "checked": "2027-01-01",
+     "mode": "skan"
+    },
+    {
+     "url": "https://krzywcza.pl/wp-content/uploads/2022/03/OBW-220331-01-ObwieszczenieWG.pdf",
+     "title": "Pobierz",
+     "checked": "2027-01-01",
+     "mode": "skan"
     }
    ],
    "hunts": []
